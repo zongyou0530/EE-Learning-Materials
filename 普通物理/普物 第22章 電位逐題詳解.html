@@ -918,7 +918,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -1636,7 +1636,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -2365,7 +2365,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -3082,7 +3082,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -3800,7 +3800,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -4529,7 +4529,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -5253,7 +5253,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -5971,7 +5971,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -6700,7 +6700,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -7428,7 +7428,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -8146,7 +8146,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -8875,7 +8875,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -9592,7 +9592,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -10310,7 +10310,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -11039,7 +11039,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -11763,7 +11763,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -12481,7 +12481,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -13210,7 +13210,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -13939,7 +13939,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -14657,7 +14657,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -15386,7 +15386,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -16103,7 +16103,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -16821,7 +16821,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -17550,7 +17550,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -18274,7 +18274,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -18992,7 +18992,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
@@ -19721,7 +19721,7 @@ window.MathJax = {
       <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
-      <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
+      <p class="sol-step">令多項式除法 \(x'^{2}\) / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>

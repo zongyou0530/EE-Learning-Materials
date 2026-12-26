@@ -328,7 +328,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -401,7 +401,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -420,7 +420,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -618,7 +618,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -715,7 +715,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -893,7 +893,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -966,7 +966,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -985,7 +985,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -1183,7 +1183,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -1280,7 +1280,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -1469,7 +1469,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -1542,7 +1542,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -1561,7 +1561,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -1759,7 +1759,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -1856,7 +1856,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -2033,7 +2033,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -2106,7 +2106,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -2125,7 +2125,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -2323,7 +2323,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -2420,7 +2420,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -2598,7 +2598,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -2671,7 +2671,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -2690,7 +2690,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -2888,7 +2888,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -2985,7 +2985,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -3174,7 +3174,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -3247,7 +3247,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -3266,7 +3266,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -3464,7 +3464,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -3561,7 +3561,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -3745,7 +3745,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -3818,7 +3818,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -3837,7 +3837,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -4035,7 +4035,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -4132,7 +4132,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -4310,7 +4310,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -4383,7 +4383,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -4402,7 +4402,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -4600,7 +4600,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -4697,7 +4697,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -4886,7 +4886,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -4959,7 +4959,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -4978,7 +4978,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -5176,7 +5176,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -5273,7 +5273,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -5461,7 +5461,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -5534,7 +5534,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -5553,7 +5553,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -5751,7 +5751,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -5848,7 +5848,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -6026,7 +6026,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -6099,7 +6099,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -6118,7 +6118,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -6316,7 +6316,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -6413,7 +6413,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -6602,7 +6602,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -6675,7 +6675,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -6694,7 +6694,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -6892,7 +6892,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -6989,7 +6989,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -7166,7 +7166,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -7239,7 +7239,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -7258,7 +7258,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -7456,7 +7456,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -7553,7 +7553,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -7731,7 +7731,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -7804,7 +7804,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -7823,7 +7823,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -8021,7 +8021,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -8118,7 +8118,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -8307,7 +8307,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -8380,7 +8380,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -8399,7 +8399,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -8597,7 +8597,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -8694,7 +8694,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -8878,7 +8878,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -8951,7 +8951,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -8970,7 +8970,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -9168,7 +9168,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -9265,7 +9265,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -9443,7 +9443,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -9516,7 +9516,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -9535,7 +9535,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -9733,7 +9733,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -9830,7 +9830,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -10019,7 +10019,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -10092,7 +10092,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -10111,7 +10111,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -10309,7 +10309,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -10406,7 +10406,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -10595,7 +10595,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -10668,7 +10668,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -10687,7 +10687,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -10885,7 +10885,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -10982,7 +10982,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -11160,7 +11160,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -11233,7 +11233,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -11252,7 +11252,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -11450,7 +11450,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -11547,7 +11547,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -11736,7 +11736,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -11809,7 +11809,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -11828,7 +11828,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -12026,7 +12026,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -12123,7 +12123,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -12300,7 +12300,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -12373,7 +12373,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -12392,7 +12392,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -12590,7 +12590,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -12687,7 +12687,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -12865,7 +12865,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -12938,7 +12938,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -12957,7 +12957,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -13155,7 +13155,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -13252,7 +13252,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -13441,7 +13441,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -13514,7 +13514,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -13533,7 +13533,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -13731,7 +13731,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -13828,7 +13828,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -14012,7 +14012,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -14085,7 +14085,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -14104,7 +14104,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -14302,7 +14302,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -14399,7 +14399,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -14577,7 +14577,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -14650,7 +14650,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -14669,7 +14669,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -14867,7 +14867,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -14964,7 +14964,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>
@@ -15153,7 +15153,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = \(\mathbf{E}_{\mathrm{1}}\) + \(\mathbf{E}_{\mathrm{2}}\) 與電位 <i>V</i> = \(V_{1}\) + \(V_{2}\)）。電場能量密度 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（\(u_{E}\) ∝ \(E^{2}\)），當電場加倍時，能量密度變為 4 倍。</p>
@@ -15226,7 +15226,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 8 題</span><h3 class="prob-title">平行板電容器充電作功計算（23.2）</h3></div>
       <p class="prob-q">未帶電的電容器其正方形平行板的邊長 5.0 cm 間隔 1.2 mm。(a) 將 7.2 μC 的電荷從一平板移轉到另一平板需作多少功？(b) 如果要再多移轉 7.2 μC，需要再作多少功？</p>
-      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = (0.050 m)<sup>2</sup> = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">先求電容 <i>C</i>：</span>面積 <i>A</i> = \((0.050 m)^{2}\) = 2.5 × \(10^{−3}\) \(m^{2}\)，間距 <i>d</i> = 1.2 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12})(2.5 \times 10^{-3})}{1.2 \times 10^{-3}} = 1.844 \times 10^{-11} F = 18.44 pF\]</div>
       <p class="sol-step"><span class="sol-label">(a) 移轉第一份 <i>Q</i> = 7.2 μC 所需之功：</span></p>
       <div class="math-display">\[W_{a} = U_{1} = \frac{Q^{2}}{2C} = \frac{(7.2 \times 10^{-6})^{2}}{2 \times (1.844 \times 10^{-11})} = 1.406 J \approx 1.4 J\]</div>
@@ -15245,7 +15245,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 10 題</span><h3 class="prob-title">圓形平行板電容器的電容（23.2）</h3></div>
       <p class="prob-q">某平行板電容器其圓形平板的半徑為 20 cm，間距 1.5 mm，求其電容。</p>
-      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>(0.20)<sup>2</sup> = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
+      <p class="sol-step"><span class="sol-label">已知條件：</span><i>R</i> = 0.20 m，<i>A</i> = \(πR^{2}\) = <i>π</i>\((0.20)^{2}\) = 0.1257 \(m^{2}\)，<i>d</i> = 1.5 × \(10^{−3}\) m。</p>
       <div class="math-display">\[C = \frac{\varepsilon _{0} A}{d} = \frac{(8.85 \times 10^{-12}) \times 0.12566}{1.5 \times 10^{-3}} = 7.42 \times 10^{-10} F \approx 740 pF\]</div>
       <p class="ans">答案：740 pF（0.74 nF）</p>
     </article>
@@ -15443,7 +15443,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/\(m^{3}\)，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/\(ε_{0}\) = <i>Q</i>/(\(ε_{0}\)<i>A</i>)，其中 <i>A</i> = \((0.10 m)^{2}\) = 0.010 \(m^{2}\)。由 \(u_{E}\) = \(\frac{1}{2}\)\(ε_{0}\)\(E^{2}\) 得：</p>
       <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
@@ -15540,7 +15540,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 31 題</span><h3 class="prob-title">非均勻電場立方體區域內的總靜電能</h3></div>
       <p class="prob-q">邊長為 1.0 m 的正立方體區域位於 <i>x</i> = 0 和 <i>x</i> = 1 m 間，此區域中具有電場 <i>E</i> = \(E_{0}\) (<i>x</i>/\(x_{0}\))，其中 \(E_{0}\) = 24 kV/m 且 \(x_{0}\) = 6.0 m，求此區域的總能量。</p>
-      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = (1.0 m)<sup>2</sup> = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
+      <p class="sol-step"><span class="sol-label">體積積分：</span>於 <i>x</i> 處取厚度 d<i>x</i>、截面積 <i>A</i> = \((1.0 m)^{2}\) = 1.0 \(m^{2}\) 的薄片微元 d<i>V</i> = <i>A</i> d<i>x</i>：</p>
       <div class="math-display">\[U = \int _{0}^{1.0} \frac{1}{2} \varepsilon _{0} (\frac{E_{0} x}{x_{0}})^{2} A dx = \frac{1}{2} \varepsilon _{0} A (\frac{E_{0}}{x_{0}})^{2} [ \frac{x^{3}}{3} ]_{0}^{1.0} = \frac{1}{2} (8.85 \times 10^{-12})(1.0)(\frac{24 \times 10^{3}}{6.0})^{2} \times \frac{1.0}{3} = 2.36 \times 10^{-5} J = 23.6 \mu J\]</div>
       <p class="ans">答案：24 μJ（23.6 μJ）</p>
     </article>

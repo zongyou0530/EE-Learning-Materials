@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="普通物理 Chapter 22 電位與 Chapter 23 靜電能和電容器公式整理，含 LaTeX 公式與例題推導位置。">
+  <title>普通物理 Ch.22–23 公式整理</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f4f1e9;
+      --paper-2: #fbfaf6;
+      --ink: #202a32;
+      --muted: #68747a;
+      --line: #dcd8ce;
+      --accent: #315f70;
+      --accent-soft: #e6eef0;
+      --warm: #b27c43;
+      --shadow: 0 18px 50px rgba(32,42,50,.07);
+      --serif: "Source Han Serif TC", "思源宋體", "Noto Serif TC", "Songti TC", serif;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 28px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 16px; line-height: 1.95; letter-spacing: .015em; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .hero { position: relative; overflow: hidden; padding: 72px 28px 58px; background: #17242c; color: #f6f3eb; }
+    .hero::before { content: ""; position: absolute; width: 460px; height: 460px; right: 6%; top: -290px; border: 1px solid rgba(218,231,231,.22); border-radius: 50%; box-shadow: 0 0 0 46px rgba(218,231,231,.035), 0 0 0 92px rgba(218,231,231,.025); }
+    .hero-inner { width: min(1160px, 100%); margin: auto; position: relative; z-index: 1; }
+    .eyebrow { margin: 0 0 18px; color: #a9c3ca; font-family: var(--mono); font-size: 11px; letter-spacing: .19em; text-transform: uppercase; }
+    .hero h1 { max-width: 820px; margin: 0; font-size: clamp(31px, 5vw, 54px); line-height: 1.35; font-weight: 600; letter-spacing: .025em; }
+    .hero-sub { margin: 18px 0 0; color: #c3cccb; font-size: 15px; letter-spacing: .06em; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 29px; }
+    .hero-meta span { border: 1px solid rgba(221,234,234,.24); border-radius: 999px; padding: 5px 12px; color: #d8e1df; font-size: 12px; letter-spacing: .06em; }
+    .layout { width: min(1250px, 100%); margin: 0 auto; padding: 38px 25px 80px; display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 34px; align-items: start; }
+    .sidebar { position: sticky; top: 22px; max-height: calc(100vh - 44px); overflow: auto; padding: 18px 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(251,250,246,.78); box-shadow: 0 8px 30px rgba(32,42,50,.035); }
+    .sidebar-title { margin: 0 0 12px; padding: 0 8px 11px; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--muted); }
+    .toc { display: flex; flex-direction: column; gap: 2px; }
+    .toc a { display: block; padding: 5px 8px; border-radius: 7px; color: #536168; text-decoration: none; font-size: 12px; line-height: 1.55; transition: background .18s, color .18s; }
+    .toc a:hover { background: var(--accent-soft); color: var(--accent); }
+    .toc-level-1 { margin-top: 6px; font-weight: 700; color: var(--ink) !important; }
+    .toc-level-2 { padding-left: 18px !important; font-size: 11px !important; }
+    main { min-width: 0; }
+    .content { padding: clamp(24px, 4vw, 54px); border: 1px solid #e3dfd5; border-radius: 18px; background: var(--paper-2); box-shadow: var(--shadow); min-width: 0; }
+    h1, h2, h3, h4 { color: #1d3039; line-height: 1.5; scroll-margin-top: 22px; }
+    .content > h1 { margin: 48px 0 18px; padding: 18px 20px; background: #e9eff0; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; font-size: clamp(25px, 3vw, 32px); }
+    .content > h1:first-child { margin-top: 0; }
+    h2 { margin: 42px 0 17px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 22px; font-weight: 700; }
+    h3 { margin: 30px 0 12px; font-size: 18px; font-weight: 700; }
+    p { margin: 10px 0 15px; }
+    ul, ol { padding-left: 1.55em; margin: 10px 0 19px; }
+    li { padding-left: .2em; margin: 4px 0; }
+    blockquote { margin: 0 0 30px; padding: 20px 24px; border-left: 3px solid var(--warm); border-radius: 0 12px 12px 0; background: #f4eee3; color: #48535a; }
+    blockquote p:last-child { margin-bottom: 0; }
+    strong, b { color: #243f4b; font-weight: 700; }
+    code { font-family: var(--mono); font-size: .86em; padding: .12em .36em; border-radius: 5px; background: #edf0ee; color: #42555c; }
+    table { width: 100%; margin: 20px 0 27px; border-collapse: collapse; display: block; overflow-x: auto; font-size: 14px; line-height: 1.7; }
+    thead { background: #e9eff0; }
+    th, td { padding: 10px 13px; border: 1px solid var(--line); text-align: left; vertical-align: top; min-width: 100px; }
+    th { color: #2d4e5a; font-weight: 700; white-space: nowrap; }
+    tr:nth-child(even) td { background: rgba(235,233,225,.35); }
+    hr { margin: 32px 0; border: 0; border-top: 1px solid var(--line); }
+    .math-display { overflow-x: auto; margin: 17px 0 22px; padding: 16px 18px; border: 1px solid #e2e8e6; border-radius: 11px; background: #f7f8f5; text-align: center; }
+    .math-display mjx-container[display="true"] { margin: .35em 0 !important; max-width: 100%; }
+    .math-inline { white-space: normal; }
+    mjx-container { color: #203b47; }
+    .footnote { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .top-link { position: fixed; right: 22px; bottom: 22px; z-index: 5; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 1px solid #c9d2d0; border-radius: 50%; background: rgba(251,250,246,.92); color: var(--accent); text-decoration: none; box-shadow: 0 5px 20px rgba(0,0,0,.08); }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; padding: 18px 14px 50px; } .sidebar { position: relative; top: auto; max-height: 260px; } .content { padding: 25px 20px; } .hero { padding: 52px 22px 42px; } }
+    @media (max-width: 560px) { body { font-size: 15px; } .hero h1 { font-size: 30px; } .content > h1 { font-size: 23px; padding: 14px; } h2 { font-size: 19px; } h3 { font-size: 17px; } .math-display { padding: 12px 8px; } }
+    @media print {
+      @page { size: A4; margin: 16mm 15mm; }
+      body { background: #fff; font-size: 11pt; color: #111; }
+      .hero { padding: 28px 0 22px; background: #fff !important; color: #111; border-bottom: 2px solid #344b55; }
+      .hero::before, .sidebar, .top-link { display: none !important; }
+      .eyebrow, .hero-sub, .hero-meta span { color: #44535a; }
+      .hero-meta span { border-color: #bbb; }
+      .layout { display: block; width: 100%; padding: 18px 0; }
+      .content { border: 0; border-radius: 0; padding: 0; box-shadow: none; }
+      h1, h2, h3 { break-after: avoid; }
+      .math-display { break-inside: avoid; background: #fafafa; }
+      table { font-size: 9pt; }
+      a { color: #111; text-decoration: none; }
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+      options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] },
+      chtml: { scale: 1.02 }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<link rel="stylesheet" href="../assets/study-design.css"></head>
+<body id="top">
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">PHYSICS · FORMULA REFERENCE</p>
+      <h1>普通物理 Ch.22–23 公式整理</h1>
+      <p class="hero-sub">Essential University Physics · Volume 2 · Fourth Edition</p>
+      <div class="hero-meta"><span>CHAPTER 22 · ELECTRIC POTENTIAL</span><span>CHAPTER 23 · ELECTROSTATIC ENERGY & CAPACITORS</span><span>28 個主題公式</span></div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="sidebar-title">章節導覽 / CONTENTS</p>
+      <nav class="toc"><a class="toc-level-2" href="#符號與常數">符號與常數</a>
+<a class="toc-level-1" href="#chapter-22-electric-potential-電位">Chapter 22｜Electric Potential（電位）</a>
+<a class="toc-level-2" href="#22-1-electric-potential-difference-電位差">22.1 Electric Potential Difference（電位差）</a>
+<a class="toc-level-2" href="#22-2-calculating-potential-difference-計算電位差">22.2 Calculating Potential Difference（計算電位差）</a>
+<a class="toc-level-2" href="#22-3-potential-difference-and-the-electric-field-電位差與電場">22.3 Potential Difference and the Electric Field（電位差與電場）</a>
+<a class="toc-level-2" href="#22-4-charged-conductors-帶電導體">22.4 Charged Conductors（帶電導體）</a>
+<a class="toc-level-1" href="#chapter-23-electrostatic-energy-and-capacitors-靜電能與電容器">Chapter 23｜Electrostatic Energy and Capacitors（靜電能與電容器）</a>
+<a class="toc-level-2" href="#23-1-electrostatic-energy-靜電能">23.1 Electrostatic Energy（靜電能）</a>
+<a class="toc-level-2" href="#23-2-capacitors-電容器">23.2 Capacitors（電容器）</a>
+<a class="toc-level-2" href="#23-3-using-capacitors-電容器的組合">23.3 Using Capacitors（電容器的組合）</a>
+<a class="toc-level-2" href="#23-4-energy-in-the-electric-field-電場中的能量">23.4 Energy in the Electric Field（電場中的能量）</a>
+<a class="toc-level-1" href="#最容易混淆的公式比較">最容易混淆的公式比較</a>
+<a class="toc-level-2" href="#1-電位-電位差-電位能">1. 電位、電位差、電位能</a>
+<a class="toc-level-2" href="#2-電場-電位不是同一件事">2. 電場、電位不是同一件事</a>
+<a class="toc-level-2" href="#3-電容器公式的選擇">3. 電容器公式的選擇</a>
+<a class="toc-level-1" href="#例題與推導位置索引">例題與推導位置索引</a>
+<a class="toc-level-2" href="#chapter-22">Chapter 22</a>
+<a class="toc-level-2" href="#chapter-23">Chapter 23</a>
+<a class="toc-level-1" href="#本次帶電圓盤習題-要怎麼連回課本">本次帶電圓盤習題：要怎麼連回課本？</a>
+<a class="toc-level-1" href="#考前建議-優先熟悉哪些">考前建議：優先熟悉哪些？</a>
+<a class="toc-level-2" href="#chapter-22-優先順序">Chapter 22 優先順序</a>
+<a class="toc-level-2" href="#chapter-23-優先順序">Chapter 23 優先順序</a>
+<a class="toc-level-2" href="#資料來源與版本說明">資料來源與版本說明</a></nav>
+    </aside>
+    <main>
+      <article class="content"><blockquote>
+<p><strong>教材基準：</strong> Richard Wolfson, <em>Essential University Physics</em>, Volume 2, 4th Edition（Pearson）。</p>
+<p><strong>章節範圍：</strong> Chapter 22 — Electric Potential；Chapter 23 — Electrostatic Energy and Capacitors。</p>
+<p><strong>閱讀方式：</strong> 每條公式旁標示課本公式編號、相關例題，以及它是「課本公式」、「例題推導結果」或「由課本公式整理出的等價式」。例題編號以英文版第 4 版為準；不同版本／地區版的頁碼可能不同。</p>
+</blockquote>
+<hr />
+<h2 id="符號與常數">符號與常數</h2>
+<table>
+<thead>
+<tr>
+  <th>符號</th>
+  <th>意義</th>
+  <th>SI 單位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>\(q,Q\)</td>
+  <td>電荷量；電容器中的 \(Q\) 通常指任一極板電荷量的大小</td>
+  <td>C</td>
+</tr>
+<tr>
+  <td>\(V,\Delta V\)</td>
+  <td>電位、電位差</td>
+  <td>V</td>
+</tr>
+<tr>
+  <td>\(U,\Delta U\)</td>
+  <td>電位能、電位能變化</td>
+  <td>J</td>
+</tr>
+<tr>
+  <td>\(E,\vec E\)</td>
+  <td>電場大小、電場向量</td>
+  <td>N/C 或 V/m</td>
+</tr>
+<tr>
+  <td>\(r\)</td>
+  <td>距離</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>\(k\)</td>
+  <td>庫侖常數，\(k=1/(4\pi\varepsilon_0)\)</td>
+  <td>N·m²/C²</td>
+</tr>
+<tr>
+  <td>\(\varepsilon_0\)</td>
+  <td>真空介電常數</td>
+  <td>F/m</td>
+</tr>
+<tr>
+  <td>\(\sigma\)</td>
+  <td>面電荷密度，\(Q/A\)</td>
+  <td>C/m²</td>
+</tr>
+<tr>
+  <td>\(\lambda\)</td>
+  <td>線電荷密度，\(Q/L\)</td>
+  <td>C/m</td>
+</tr>
+<tr>
+  <td>\(C\)</td>
+  <td>電容</td>
+  <td>F</td>
+</tr>
+<tr>
+  <td>\(\kappa\)</td>
+  <td>相對介電常數（介電常數）</td>
+  <td>無單位</td>
+</tr>
+<tr>
+  <td>\(u_E\)</td>
+  <td>電場能量密度</td>
+  <td>J/m³</td>
+</tr>
+</tbody>
+</table>
+<p>常用常數：</p>
+<div class="math-display">\[k=8.99\times10^9\;\mathrm{N\cdot m^2/C^2},\qquad
+ \varepsilon_0=8.85\times10^{-12}\;\mathrm{F/m}\]</div>
+<div class="math-display">\[1\;\mathrm{V}=1\;\mathrm{J/C},\qquad
+1\;\mathrm{F}=1\;\mathrm{C/V},\qquad
+1\;\mathrm{eV}=1.602\times10^{-19}\;\mathrm J\]</div>
+<hr />
+<h1 id="chapter-22-electric-potential-電位">Chapter 22｜Electric Potential（電位）</h1>
+<h2 id="22-1-electric-potential-difference-電位差">22.1 Electric Potential Difference（電位差）</h2>
+<h3 id="1-電位差的定義與電位能">1. 電位差的定義與電位能</h3>
+<div class="math-display">\[\boxed{\Delta V_{AB}=\frac{\Delta U_{AB}}{q}}\]</div>
+<p><strong>意義：</strong> 電位差等於單位電荷的電位能變化。</p>
+<div class="math-display">\[\boxed{\Delta U_{AB}=q\Delta V_{AB}}\]</div>
+<ul>
+<li>電場力作功：\(W_{\text{field}}=-\Delta U=-q\Delta V\)。</li>
+<li>若外力緩慢搬動電荷、動能沒有改變：\(W_{\text{ext}}=\Delta U=q\Delta V\)。</li>
+<li><strong>方向提醒：</strong> 正電荷往高電位移動，電位能增加；負電荷則相反。</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Section 22.1 的定義推導；Example 22.1（X 光管中的電位差、作功與能量）。</p>
+<h3 id="2-電位差與電場的線積分">2. 電位差與電場的線積分</h3>
+<div class="math-display">\[\boxed{\Delta V_{AB}=-\int_A^B\vec E\cdot d\vec r}
+\tag{22.1a}\]</div>
+<p>微小位移時：</p>
+<div class="math-display">\[dV=-\vec E\cdot d\vec r=-E\,dr\cos\theta\]</div>
+<p><strong>均勻電場</strong>可簡化為：</p>
+<div class="math-display">\[\boxed{\Delta V_{AB}=-\vec E\cdot\Delta\vec r}
+\tag{22.1b}\]</div>
+<p>若位移與電場平行：\(\Delta V=-E\Delta r\)；若位移與電場反向：\(\Delta V=+E\Delta r\)；若垂直：\(\Delta V=0\)。</p>
+<p><strong>推導／例題位置：</strong> Example 22.1（均勻電場中的電位差）；Example 22.2（均勻帶電平面附近的電位差）。非均勻電場或彎曲路徑使用式 (22.1a)。</p>
+<h3 id="3-電子伏特-electronvolt">3. 電子伏特（electronvolt）</h3>
+<div class="math-display">\[\boxed{1\;\mathrm{eV}=1.602\times10^{-19}\;\mathrm J}\]</div>
+<p>若電荷量為 \(q=ne\)，通過電位差 \(\Delta V\)，能量變化大小為 \(|q\Delta V|\)。當 \(q=ne\)、\(\Delta V\) 以伏特表示時，能量大小的數值可直接換算成 \(|n\Delta V|\;\mathrm{eV}\)。</p>
+<p><strong>推導／例題位置：</strong> Section 22.1「The Volt and the Electronvolt」；Example 22.1。</p>
+<hr />
+<h2 id="22-2-calculating-potential-difference-計算電位差">22.2 Calculating Potential Difference（計算電位差）</h2>
+<h3 id="4-點電荷的電位差">4. 點電荷的電位差</h3>
+<div class="math-display">\[\boxed{\Delta V_{AB}=kq\left(\frac{1}{r_B}-\frac{1}{r_A}\right)}
+\tag{22.2}\]</div>
+<p>其中 \(r_A,r_B\) 是 A、B 到點電荷 \(q\) 的距離。</p>
+<h3 id="5-點電荷的電位-無限遠取零">5. 點電荷的電位（無限遠取零）</h3>
+<div class="math-display">\[\boxed{V(r)=\frac{kq}{r}}
+\tag{22.3}\]</div>
+<ul>
+<li>\(q&gt;0\)：電位為正。</li>
+<li>\(q&lt;0\)：電位為負。</li>
+<li>對孤立電荷，通常選擇 \(V(\infty)=0\)。</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Section 22.2 由電場積分推得式 (22.2)，再令起點在無限遠得到式 (22.3)；Example 22.3（帶電球體／科學博物館情境）。球對稱電荷分布的外部電位也可用此式。</p>
+<h3 id="6-無限長直線電荷的電位差">6. 無限長直線電荷的電位差</h3>
+<div class="math-display">\[\boxed{\Delta V_{AB}=\frac{\lambda}{2\pi\varepsilon_0}
+\ln\left(\frac{r_A}{r_B}\right)}
+\tag{22.4}\]</div>
+<ul>
+<li>\(\lambda\)：線電荷密度。</li>
+<li>\(r_A,r_B\)：A、B 到帶電直線的垂直距離。</li>
+<li>這是兩點之間的<strong>電位差</strong>；無限長線電荷不能直接把無限遠當成有限的零電位點，因為積分會發散。</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Example 22.4（高壓輸電線）。</p>
+<h3 id="7-多個離散點電荷的電位-疊加原理">7. 多個離散點電荷的電位（疊加原理）</h3>
+<div class="math-display">\[\boxed{V(P)=\sum_i\frac{kq_i}{r_i}}
+\tag{22.5}\]</div>
+<p>每個 \(r_i\) 是第 \(i\) 個電荷到觀測點 P 的距離。</p>
+<p><strong>重點：</strong> 電位是純量，直接帶正負號相加，不需要像電場那樣分解向量。</p>
+<p><strong>推導／例題位置：</strong> Section 22.2「Finding Potential Differences Using Superposition」；Example 22.5（電偶極電位）。</p>
+<h3 id="8-電偶極的電位">8. 電偶極的電位</h3>
+<p><strong>精確疊加形式：</strong></p>
+<div class="math-display">\[V(P)=k\left(\frac{+q}{r_+}+\frac{-q}{r_-}\right)
+=kq\left(\frac{1}{r_+}-\frac{1}{r_-}\right)\]</div>
+<p>其中 \(r_+,r_-\) 分別為觀測點到正、負電荷的距離。</p>
+<p><strong>遠距離近似</strong>（觀測距離遠大於兩電荷間距）：</p>
+<div class="math-display">\[\boxed{V(r,\theta)=\frac{kp\cos\theta}{r^2}}
+\tag{22.6}\]</div>
+<div class="math-display">\[p=qd\]</div>
+<p>\(p\) 為電偶極矩大小，\(d\) 為正負電荷間距；\(\theta\) 從電偶極軸方向量起。</p>
+<p><strong>推導／例題位置：</strong> Example 22.5（The Dipole Potential）。式 (22.6) 是遠距離近似，不能當成任意距離都精確成立。</p>
+<h3 id="9-連續電荷分布的電位">9. 連續電荷分布的電位</h3>
+<div class="math-display">\[\boxed{V=\int\frac{k\,dq}{r}}
+\tag{22.7}\]</div>
+<p>其中 \(r\) 是微小電荷 \(dq\) 到觀測點的距離；積分範圍涵蓋整個電荷分布。</p>
+<p>常見電荷元素：</p>
+<ul>
+<li>線分布：\(dq=\lambda\,dl\)</li>
+<li>面分布：\(dq=\sigma\,dA\)</li>
+<li>體分布：\(dq=\rho\,d\tau\)</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Example 22.6（帶電圓環）；Example 22.7（均勻帶電圓盤）。</p>
+<h3 id="10-均勻帶電圓環軸上的電位">10. 均勻帶電圓環軸上的電位</h3>
+<div class="math-display">\[\boxed{V(x)=\frac{kQ}{\sqrt{x^2+a^2}}}\]</div>
+<ul>
+<li>\(a\)：圓環半徑。</li>
+<li>\(x\)：觀測點與圓環中心的軸向距離。</li>
+<li>圓環每一小段電荷到軸上觀測點的距離都相同，所以可以直接將總電荷 \(Q\) 加總。</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Example 22.6（A Charged Ring），由式 (22.7) 推得。</p>
+<h3 id="11-均勻帶電圓盤軸上的電位">11. 均勻帶電圓盤軸上的電位</h3>
+<p>先令圓盤半徑為 \(a\)，總電荷為 \(Q\)，面電荷密度為：</p>
+<div class="math-display">\[\sigma=\frac{Q}{\pi a^2}\]</div>
+<p>當觀測點在圓盤一側（\(x\ge 0\)）時：</p>
+<div class="math-display">\[\boxed{V(x)=\frac{2kQ}{a^2}\left(\sqrt{x^2+a^2}-x\right)}\]</div>
+<p>改用面電荷密度表示：</p>
+<div class="math-display">\[\boxed{V(x)=2\pi k\sigma\left(\sqrt{x^2+a^2}-x\right)}\]</div>
+<p>若要寫成軸線兩側通用形式，根號外的距離項應為 \(|x|\)：</p>
+<div class="math-display">\[V(x)=\frac{2kQ}{a^2}\left(\sqrt{x^2+a^2}-|x|\right)\]</div>
+<p><strong>推導／例題位置：</strong> Example 22.7（A Charged Disk）。流程：把圓盤切成許多同心薄圓環，取 \(dq=\sigma(2\pi r\,dr)\)，再套用式 (22.7) 積分。</p>
+<hr />
+<h2 id="22-3-potential-difference-and-the-electric-field-電位差與電場">22.3 Potential Difference and the Electric Field（電位差與電場）</h2>
+<h3 id="12-電場由電位求得">12. 電場由電位求得</h3>
+<div class="math-display">\[\boxed{\vec E=-\nabla V}
+\tag{22.9}\]</div>
+<p>直角座標分量：</p>
+<div class="math-display">\[E_x=-\frac{\partial V}{\partial x},\qquad
+E_y=-\frac{\partial V}{\partial y},\qquad
+E_z=-\frac{\partial V}{\partial z}\]</div>
+<p>若電位只依賴單一座標 \(x\)：</p>
+<div class="math-display">\[\boxed{E_x=-\frac{dV}{dx}}\]</div>
+<p><strong>符號與方向：</strong> 負號代表電場指向電位下降最快的方向。電位越快速變化，電場越強。</p>
+<p><strong>推導／例題位置：</strong> Section 22.3 由 \(dV=-\vec E\cdot d\vec r\) 推得式 (22.9)；Example 22.8（Field from Potential: A Charged Disk）用圓盤電位對 \(x\) 微分求電場。</p>
+<h3 id="13-均勻帶電圓盤軸上的電場">13. 均勻帶電圓盤軸上的電場</h3>
+<p>由 Example 22.7 的電位式微分，當 \(x&gt;0\) 時：</p>
+<div class="math-display">\[\boxed{E_x=\frac{2kQ}{a^2}
+\left(1-\frac{x}{\sqrt{x^2+a^2}}\right)}\]</div>
+<p>改用面電荷密度：</p>
+<div class="math-display">\[\boxed{E_x=2\pi k\sigma
+\left(1-\frac{x}{\sqrt{x^2+a^2}}\right)}\]</div>
+<ul>
+<li>上面公式是圓盤正電且觀測點在 \(x&gt;0\) 一側時的軸向電場大小／正方向分量。</li>
+<li>若電荷為負，方向相反。</li>
+<li>若觀測點在圓盤另一側，電場方向也要反轉。</li>
+</ul>
+<p><strong>推導／例題位置：</strong> Example 22.8，直接由式 (22.9) 對 Example 22.7 的圓盤電位微分。注意：圓盤電位是 Example 22.7，圓盤電場才是 Example 22.8。</p>
+<h3 id="14-等位面-equipotentials">14. 等位面（Equipotentials）</h3>
+<p>等位面上的任意兩點電位相同：</p>
+<div class="math-display">\[\Delta V=0\]</div>
+<p>沿等位面移動電荷不需作功；電場線必定與等位面垂直。等位面越密集，代表電位隨距離變化越快，電場越強。</p>
+<p><strong>推導／例題位置：</strong> Section 22.3；本節以圖示與概念說明為主。</p>
+<hr />
+<h2 id="22-4-charged-conductors-帶電導體">22.4 Charged Conductors（帶電導體）</h2>
+<h3 id="15-靜電平衡導體的基本性質">15. 靜電平衡導體的基本性質</h3>
+<div class="math-display">\[\boxed{E_{\text{inside}}=0}\]</div>
+<div class="math-display">\[\boxed{V_{\text{inside}}=V_{\text{surface}}=\text{constant}}\]</div>
+<p>導體表面上的電場沒有切向分量，電場方向垂直於導體表面。</p>
+<h3 id="16-導體表面電場">16. 導體表面電場</h3>
+<div class="math-display">\[\boxed{E_{\perp}=\frac{\sigma}{\varepsilon_0}}\]</div>
+<p>此處 \(\sigma\) 是導體表面的面電荷密度，\(E_{\perp}\) 是表面外側的法向電場大小。</p>
+<h3 id="17-孤立帶電球形導體">17. 孤立帶電球形導體</h3>
+<p>球半徑 \(R\)、總電荷 \(Q\)，且以無限遠為零電位：</p>
+<p><strong>球外（\(r\ge R\)）：</strong></p>
+<div class="math-display">\[E(r)=\frac{kQ}{r^2},\qquad V(r)=\frac{kQ}{r}\]</div>
+<p><strong>球內導體材料（\(r\le R\)）：</strong></p>
+<div class="math-display">\[E(r)=0,\qquad V(r)=\frac{kQ}{R}\]</div>
+<p><strong>表面：</strong></p>
+<div class="math-display">\[V(R)=\frac{kQ}{R},\qquad
+\sigma=\frac{Q}{4\pi R^2}\]</div>
+<h3 id="18-以導線連接-相距很遠的兩個導體球">18. 以導線連接、相距很遠的兩個導體球</h3>
+<p>達到靜電平衡時，兩球電位相同：</p>
+<div class="math-display">\[\frac{kQ_1}{R_1}=\frac{kQ_2}{R_2}\]</div>
+<p>由 \(Q=4\pi R^2\sigma\) 可得：</p>
+<div class="math-display">\[\boxed{\frac{\sigma_1}{\sigma_2}=\frac{R_2}{R_1}}\]</div>
+<p>半徑較小的球，表面電荷密度較大，表面電場也較強。</p>
+<p><strong>推導／例題位置：</strong> Section 22.4；Conceptual Example 22.2（不規則導體）。球體表面電位引用 Example 22.3 的點電荷電位結果。此處沒有新的獨立計算型 worked example。</p>
+<hr />
+<h1 id="chapter-23-electrostatic-energy-and-capacitors-靜電能與電容器">Chapter 23｜Electrostatic Energy and Capacitors（靜電能與電容器）</h1>
+<h2 id="23-1-electrostatic-energy-靜電能">23.1 Electrostatic Energy（靜電能）</h2>
+<h3 id="19-把點電荷組合起來所需的靜電位能">19. 把點電荷組合起來所需的靜電位能</h3>
+<p>兩個點電荷 \(q_1,q_2\)，相距 \(r_{12}\)：</p>
+<div class="math-display">\[\boxed{U=\frac{kq_1q_2}{r_{12}}}\]</div>
+<p>多個點電荷系統：</p>
+<div class="math-display">\[\boxed{U=\sum_{i&lt;j}\frac{kq_iq_j}{r_{ij}}}\]</div>
+<ul>
+<li>同號電荷：該對電荷的位能為正。</li>
+<li>異號電荷：該對電荷的位能為負。</li>
+<li>總靜電能是所有不同電荷對的位能相加；每一對只算一次。</li>
+</ul>
+<p>也可寫成：</p>
+<div class="math-display">\[U=\frac12\sum_i q_iV_i\]</div>
+<p>其中 \(V_i\) 是其他電荷在第 \(i\) 個電荷位置產生的電位，<strong>不包含該電荷自己的電位</strong>。</p>
+<p><strong>推導位置：</strong> Section 23.1。將電荷從無限遠依序搬到指定位置，每搬入一個電荷，所需外力作功為 \(W=qV\)，把每一步作功相加即得總靜電能。此小節先以文字與三電荷配置說明，沒有單獨編號的 Worked Example。</p>
+<hr />
+<h2 id="23-2-capacitors-電容器">23.2 Capacitors（電容器）</h2>
+<h3 id="20-電容定義">20. 電容定義</h3>
+<div class="math-display">\[\boxed{C=\frac{Q}{V}}
+\tag{23.1}\]</div>
+<p>等價整理：</p>
+<div class="math-display">\[\boxed{Q=CV},\qquad \boxed{V=\frac{Q}{C}}\]</div>
+<ul>
+<li>\(Q\) 是其中一片極板上電荷量的<strong>大小</strong>；另一片極板帶 \(-Q\)。</li>
+<li>整個電容器的淨電荷仍為零。</li>
+<li>電容單位：\(1\;\mathrm F=1\;\mathrm{C/V}\)。</li>
+</ul>
+<h3 id="21-平行板電容器">21. 平行板電容器</h3>
+<p>兩塊平行導體板面積 \(A\)，間距 \(d\)，板間為真空或近似空氣：</p>
+<div class="math-display">\[\boxed{C=\frac{\varepsilon_0A}{d}}
+\tag{23.2}\]</div>
+<p>搭配平行板間的近似均勻電場：</p>
+<div class="math-display">\[\sigma=\frac{Q}{A},\qquad
+E=\frac{\sigma}{\varepsilon_0}=\frac{Q}{\varepsilon_0A}\]</div>
+<div class="math-display">\[\boxed{V=Ed},\qquad
+\boxed{E=\frac{V}{d}}\]</div>
+<p>因此也可從 \(Q=CV\) 看出：</p>
+<div class="math-display">\[Q=\frac{\varepsilon_0A}{d}V\]</div>
+<p><strong>推導／例題位置：</strong> Section 23.2 由平行板間的電場及電位差推得式 (23.2)；Example 23.1（平行板電容器）計算電容、極板電荷與儲能。</p>
+<h3 id="22-含介電質的平行板電容器">22. 含介電質的平行板電容器</h3>
+<p>若兩板之間完全填滿介電質，介電常數為 \(\kappa\)：</p>
+<div class="math-display">\[\boxed{C=\kappa\frac{\varepsilon_0A}{d}=\kappa C_0}
+\tag{23.4}\]</div>
+<p>其中 \(C_0\) 是未放入介電質時的電容。</p>
+<p><strong>若電容器與電池斷開（極板電荷 Q 固定）：</strong></p>
+<div class="math-display">\[Q=\text{constant},\qquad
+C'=\kappa C_0\]</div>
+<div class="math-display">\[V'=\frac{V_0}{\kappa},\qquad
+E'=\frac{E_0}{\kappa}\]</div>
+<p><strong>若電容器仍接著理想電池（電壓 V 固定）：</strong></p>
+<div class="math-display">\[V=\text{constant},\qquad
+Q'=\kappa Q_0\]</div>
+<p>也就是說，放入介電質後電容增加 \(\kappa\) 倍；究竟是電壓下降還是電荷增加，要看電容器是否仍接著電池。</p>
+<p><strong>推導／例題位置：</strong> Section 23.2「Dielectrics」及式 (23.4)。Example 23.2（比較不同電容器的最大電荷與儲能）會用到電容、電荷與能量關係；介電質效應本身主要由本節文字說明。</p>
+<h3 id="23-工作電壓與介電崩潰">23. 工作電壓與介電崩潰</h3>
+<p>平行板間：</p>
+<div class="math-display">\[E=\frac{V}{d}\]</div>
+<p>若介電質的崩潰電場為 \(E_{\text{breakdown}}\)，則理想平行板模型下的極限電壓：</p>
+<div class="math-display">\[\boxed{V_{\max}=E_{\text{breakdown}}d}\]</div>
+<p>實際使用仍須低於額定工作電壓，並保留安全裕度。</p>
+<p><strong>推導位置：</strong> Section 23.2「Working Voltage」，由均勻電場關係 \(E=V/d\) 整理。</p>
+<hr />
+<h2 id="23-3-using-capacitors-電容器的組合">23.3 Using Capacitors（電容器的組合）</h2>
+<h3 id="24-電容器並聯">24. 電容器並聯</h3>
+<div class="math-display">\[\boxed{C_{\mathrm{eq}}=C_1+C_2+\cdots+C_n}
+\tag{23.5}\]</div>
+<p>並聯特性：</p>
+<div class="math-display">\[V_1=V_2=\cdots=V_{\mathrm{total}}\]</div>
+<div class="math-display">\[Q_{\mathrm{total}}=Q_1+Q_2+\cdots+Q_n\]</div>
+<p><strong>記法：</strong> 並聯兩端電壓相同；等效電容直接相加。</p>
+<h3 id="25-電容器串聯">25. 電容器串聯</h3>
+<div class="math-display">\[\boxed{\frac{1}{C_{\mathrm{eq}}}=
+\frac{1}{C_1}+\frac{1}{C_2}+\cdots+\frac{1}{C_n}}
+\tag{23.6a}\]</div>
+<p>兩個電容器串聯的特例：</p>
+<div class="math-display">\[\boxed{C_{\mathrm{eq}}=\frac{C_1C_2}{C_1+C_2}}
+\tag{23.6b}\]</div>
+<p>串聯特性：</p>
+<div class="math-display">\[Q_1=Q_2=\cdots=Q_n\]</div>
+<div class="math-display">\[V_{\mathrm{total}}=V_1+V_2+\cdots+V_n\]</div>
+<p>每個電容器的電壓：</p>
+<div class="math-display">\[V_i=\frac{Q}{C_i}\]</div>
+<p><strong>記法：</strong> 串聯各電容器的電荷量大小相同；等效電容倒數相加。</p>
+<p><strong>推導／例題位置：</strong> Section 23.3；Conceptual Example 23.1 說明串、並聯差異；Example 23.3（混合串並聯電容器）示範逐段化簡與額定工作電壓判斷。</p>
+<hr />
+<h2 id="23-4-energy-in-the-electric-field-電場中的能量">23.4 Energy in the Electric Field（電場中的能量）</h2>
+<h3 id="26-電容器儲存的能量">26. 電容器儲存的能量</h3>
+<div class="math-display">\[\boxed{U=\frac12CV^2}
+\tag{23.3}\]</div>
+<p>使用 \(Q=CV\) 可改寫成另外兩種常用形式：</p>
+<div class="math-display">\[\boxed{U=\frac12QV}\]</div>
+<div class="math-display">\[\boxed{U=\frac{Q^2}{2C}}\]</div>
+<p>三式完全等價，依題目已知量選最方便的一式。</p>
+<p><strong>推導：</strong> 充電過程中，電容器電壓隨累積電荷增加：</p>
+<div class="math-display">\[dW=V\,dQ,\qquad dQ=C\,dV\]</div>
+<div class="math-display">\[U=W=\int_0^V CV\,dV=\frac12CV^2\]</div>
+<p><strong>推導／例題位置：</strong> Section 23.2「Energy Storage in Capacitors」推導式 (23.3)；Example 23.1 計算電容器儲能，Example 23.2 比較不同電容器可儲存的電荷與能量。</p>
+<h3 id="27-電場能量密度">27. 電場能量密度</h3>
+<div class="math-display">\[\boxed{u_E=\frac12\varepsilon_0E^2}
+\tag{23.7}\]</div>
+<p><strong>意義：</strong> 每單位體積的電場儲存能量。電場越強，能量密度按 \(E^2\) 增加。</p>
+<h3 id="28-電場中的總能量">28. 電場中的總能量</h3>
+<div class="math-display">\[\boxed{U=\int u_E\,d\tau}
+\tag{23.8}\]</div>
+<p>代入能量密度：</p>
+<div class="math-display">\[\boxed{U=\frac12\varepsilon_0\int E^2\,d\tau}\]</div>
+<p>若電場在體積 \(\mathcal V\) 內均勻：</p>
+<div class="math-display">\[\boxed{U=u_E\mathcal V=\frac12\varepsilon_0E^2\mathcal V}\]</div>
+<p><strong>推導／例題位置：</strong> Section 23.4；Example 23.4（雷雨雲中的電能）先算能量密度，再乘體積；Example 23.5（收縮帶電球）對變動電場的空間積分，使用式 (23.8)。</p>
+<hr />
+<h1 id="最容易混淆的公式比較">最容易混淆的公式比較</h1>
+<h2 id="1-電位-電位差-電位能">1. 電位、電位差、電位能</h2>
+<table>
+<thead>
+<tr>
+  <th>名稱</th>
+  <th>公式</th>
+  <th>單位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>電位差</td>
+  <td>\(\Delta V=\Delta U/q\)</td>
+  <td>V</td>
+</tr>
+<tr>
+  <td>電位能變化</td>
+  <td>\(\Delta U=q\Delta V\)</td>
+  <td>J</td>
+</tr>
+<tr>
+  <td>點電荷電位（無限遠為零）</td>
+  <td>\(V=kq/r\)</td>
+  <td>V</td>
+</tr>
+<tr>
+  <td>電場與電位</td>
+  <td>\(\vec E=-\nabla V\)</td>
+  <td>N/C 或 V/m</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-電場-電位不是同一件事">2. 電場、電位不是同一件事</h2>
+<ul>
+<li>電位 \(V\)：某點每單位電荷的電位能，是純量。</li>
+<li>電位差 \(\Delta V\)：兩點的電位相減。</li>
+<li>電場 \(\vec E\)：電位隨位置變化的負梯度，是向量。</li>
+<li>不能只知道某一點的 \(V\) 就直接得知該點的 \(E\)；還要知道電位如何隨位置改變。</li>
+</ul>
+<h2 id="3-電容器公式的選擇">3. 電容器公式的選擇</h2>
+<table>
+<thead>
+<tr>
+  <th>題目已知／要求</th>
+  <th>優先使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>極板幾何尺寸</td>
+  <td>\(C=\varepsilon_0A/d\)</td>
+</tr>
+<tr>
+  <td>電容與電壓求電荷</td>
+  <td>\(Q=CV\)</td>
+</tr>
+<tr>
+  <td>電容與電壓求能量</td>
+  <td>\(U=\frac12CV^2\)</td>
+</tr>
+<tr>
+  <td>電荷與電壓求能量</td>
+  <td>\(U=\frac12QV\)</td>
+</tr>
+<tr>
+  <td>電荷與電容求能量</td>
+  <td>\(U=Q^2/(2C)\)</td>
+</tr>
+<tr>
+  <td>多顆並聯</td>
+  <td>\(C_{\mathrm{eq}}=\sum C_i\)</td>
+</tr>
+<tr>
+  <td>多顆串聯</td>
+  <td>\(1/C_{\mathrm{eq}}=\sum 1/C_i\)</td>
+</tr>
+<tr>
+  <td>有介電質</td>
+  <td>\(C=\kappa C_0\)</td>
+</tr>
+<tr>
+  <td>電場能量密度</td>
+  <td>\(u_E=\frac12\varepsilon_0E^2\)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="例題與推導位置索引">例題與推導位置索引</h1>
+<h2 id="chapter-22">Chapter 22</h2>
+<table>
+<thead>
+<tr>
+  <th>課本位置</th>
+  <th>主要觀念／公式</th>
+  <th>這個例題在做什麼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Example 22.1</td>
+  <td>\(\Delta V=-\vec E\cdot\Delta\vec r\)、\(\Delta U=q\Delta V\)</td>
+  <td>均勻電場、電位差、作功與能量</td>
+</tr>
+<tr>
+  <td>Example 22.2</td>
+  <td>均勻帶電平面附近的電位差</td>
+  <td>使用均勻電場與電位差的關係</td>
+</tr>
+<tr>
+  <td>Example 22.3</td>
+  <td>\(V=kQ/r\)</td>
+  <td>球形帶電物體外部電位與作功</td>
+</tr>
+<tr>
+  <td>Example 22.4</td>
+  <td>\(\Delta V=\frac{\lambda}{2\pi\varepsilon_0}\ln(r_A/r_B)\)</td>
+  <td>長直輸電線的電位差</td>
+</tr>
+<tr>
+  <td>Example 22.5</td>
+  <td>點電荷疊加、電偶極電位</td>
+  <td>先精確疊加，再導出遠距離近似</td>
+</tr>
+<tr>
+  <td>Example 22.6</td>
+  <td>\(V=kQ/\sqrt{x^2+a^2}\)</td>
+  <td>帶電圓環軸上電位</td>
+</tr>
+<tr>
+  <td>Example 22.7</td>
+  <td>\(V=\frac{2kQ}{a^2}(\sqrt{x^2+a^2}-x)\)</td>
+  <td>積分求帶電圓盤軸上電位</td>
+</tr>
+<tr>
+  <td>Example 22.8</td>
+  <td>\(E_x=-dV/dx\)</td>
+  <td>將 Example 22.7 的圓盤電位微分，求圓盤軸上電場</td>
+</tr>
+<tr>
+  <td>Conceptual Example 22.2</td>
+  <td>\(E_\perp=\sigma/\varepsilon_0\) 等導體表面概念</td>
+  <td>不規則導體、尖端電場較強</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chapter-23">Chapter 23</h2>
+<table>
+<thead>
+<tr>
+  <th>課本位置</th>
+  <th>主要觀念／公式</th>
+  <th>這個例題在做什麼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Section 23.1</td>
+  <td>\(U=\sum_{i&lt;j}kq_iq_j/r_{ij}\)</td>
+  <td>由逐一搬入電荷的外力作功建立靜電能</td>
+</tr>
+<tr>
+  <td>Example 23.1</td>
+  <td>\(C=\varepsilon_0A/d\)、\(Q=CV\)、\(U=\frac12CV^2\)</td>
+  <td>平行板電容器的電容、電荷與能量</td>
+</tr>
+<tr>
+  <td>Example 23.2</td>
+  <td>\(Q=CV\)、\(U=\frac12CV^2\)</td>
+  <td>比較不同額定電壓與電容值能存多少電荷、能量</td>
+</tr>
+<tr>
+  <td>Conceptual Example 23.1</td>
+  <td>串並聯等效電容</td>
+  <td>解釋串聯與並聯的等效電容趨勢</td>
+</tr>
+<tr>
+  <td>Example 23.3</td>
+  <td>式 (23.5)、(23.6a)、(23.6b)</td>
+  <td>混合串並聯電容器逐步化簡</td>
+</tr>
+<tr>
+  <td>Example 23.4</td>
+  <td>\(u_E=\frac12\varepsilon_0E^2\)、\(U=u_E\mathcal V\)</td>
+  <td>雷雨雲電場的能量估算</td>
+</tr>
+<tr>
+  <td>Example 23.5</td>
+  <td>\(U=\frac12\varepsilon_0\int E^2d\tau\)</td>
+  <td>帶電球收縮時電場能量的積分</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="本次帶電圓盤習題-要怎麼連回課本">本次帶電圓盤習題：要怎麼連回課本？</h1>
+<p>你前面做的數據題：圓盤軸上 \(x=1.27\,\mathrm m\)，\(V=544\,\mathrm{kV}\)，\(E=417\,\mathrm{kV/m}\)，求圓盤半徑與總電荷。</p>
+<p><strong>題號辨識：</strong> 在第 4 版課本中，這題是 <strong>Problem 22.36</strong>，標示為 <strong>Example 22.8 的延伸習題</strong>。它不是 Example 22.8 本身。Example 22.7 推導圓盤電位；Example 22.8 再由電位微分求圓盤電場；Problem 22.36 把兩個結果一起用來反求半徑與總電荷。</p>
+<p>先使用課本的 \(Q\) 版本：</p>
+<div class="math-display">\[V=\frac{2kQ}{a^2}\left(\sqrt{x^2+a^2}-x\right)\]</div>
+<div class="math-display">\[E=\frac{2kQ}{a^2}\left(1-\frac{x}{\sqrt{x^2+a^2}}\right)\]</div>
+<p>兩式相除，消去共同因子 \(2kQ/a^2\)：</p>
+<div class="math-display">\[\frac VE=\sqrt{x^2+a^2}\]</div>
+<p>所以：</p>
+<div class="math-display">\[\boxed{a=\sqrt{\left(\frac VE\right)^2-x^2}}\]</div>
+<p>求出 \(a\) 後，再代回任一原式求 \(Q\)。這個 \(V/E\) 關係是由 Example 22.7 與 Example 22.8 的公式相除整理而來，<strong>不是課本獨立列出的基本公式</strong>。</p>
+<hr />
+<h1 id="考前建議-優先熟悉哪些">考前建議：優先熟悉哪些？</h1>
+<h2 id="chapter-22-優先順序">Chapter 22 優先順序</h2>
+<ol>
+<li><strong>一定要會：</strong> \(\Delta V=-\int\vec E\cdot d\vec r\)、\(V=kq/r\)、\(V=\sum kq_i/r_i\)、\(V=\int k\,dq/r\)。</li>
+<li><strong>一定要懂：</strong> \(\vec E=-\nabla V\)，尤其是一維時 \(E_x=-dV/dx\)。</li>
+<li><strong>要能辨認並使用：</strong> 電偶極遠場電位、長直線電荷電位差、帶電圓環與圓盤軸上電位。</li>
+<li><strong>導體概念：</strong> 導體內部 \(E=0\)、表面等電位、表面電場垂直且 \(E_\perp=\sigma/\varepsilon_0\)。</li>
+</ol>
+<h2 id="chapter-23-優先順序">Chapter 23 優先順序</h2>
+<ol>
+<li><strong>一定要會：</strong> \(C=Q/V\)、\(C=\varepsilon_0A/d\)、\(U=\frac12CV^2=\frac12QV=Q^2/(2C)\)。</li>
+<li><strong>一定要會：</strong> 電容器串聯、並聯等效電容，以及兩種接法的電荷／電壓特性。</li>
+<li><strong>一定要懂：</strong> 介電質使電容增加；要先判斷電容器是否接著電池，再判斷固定的是 \(Q\) 還是 \(V\)。</li>
+<li><strong>一定要會：</strong> \(u_E=\frac12\varepsilon_0E^2\)、\(U=\int u_Ed\tau\)。</li>
+</ol>
+<hr />
+<h2 id="資料來源與版本說明">資料來源與版本說明</h2>
+<ul>
+<li>Pearson 官方書目與章節目錄： <a href="https://www.pearson.de/media/muster/toc/toc_9781292351162.pdf">Essential University Physics, Volume 2, Fourth Edition, Global Edition</a>。官方目錄確認 Chapter 22 為 Electric Potential，Chapter 23 為 Electrostatic Energy and Capacitors，並列出各節名稱。</li>
+<li>例題編號、公式編號與習題 22.36 對照：依 <em>Essential University Physics, Volume 2, Fourth Edition</em> 的章節內容整理。</li>
+<li>本檔是繁體中文課堂複習筆記；為方便解題，部分公式另列等價形式或由課本公式整理出的常用式，已在旁邊註明，不代表每一條都是課本獨立編號的公式。</li>
+</ul>
+</article>
+    </main>
+  </div>
+  <a class="top-link" href="#top" aria-label="回到頂部" title="回到頂部">↑</a>
+</body>
+</html>

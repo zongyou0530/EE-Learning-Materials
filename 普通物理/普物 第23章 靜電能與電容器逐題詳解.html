@@ -288,8 +288,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -320,15 +320,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -345,8 +345,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -478,7 +478,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -587,8 +587,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -609,17 +609,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -633,14 +633,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -693,7 +693,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -724,7 +724,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -739,7 +739,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -747,14 +747,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -822,7 +822,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -853,8 +853,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -885,15 +885,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -910,8 +910,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -1043,7 +1043,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -1152,8 +1152,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1174,17 +1174,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -1198,14 +1198,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -1258,7 +1258,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1289,7 +1289,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1304,7 +1304,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -1312,14 +1312,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -1387,7 +1387,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -1429,8 +1429,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -1461,15 +1461,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -1486,8 +1486,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -1619,7 +1619,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -1728,8 +1728,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1750,17 +1750,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -1774,14 +1774,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -1834,7 +1834,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1865,7 +1865,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -1880,7 +1880,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -1888,14 +1888,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -1963,7 +1963,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -1993,8 +1993,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -2025,15 +2025,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -2050,8 +2050,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -2183,7 +2183,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -2292,8 +2292,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -2314,17 +2314,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -2338,14 +2338,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -2398,7 +2398,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -2429,7 +2429,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -2444,7 +2444,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -2452,14 +2452,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -2527,7 +2527,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -2558,8 +2558,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -2590,15 +2590,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -2615,8 +2615,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -2748,7 +2748,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -2857,8 +2857,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -2879,17 +2879,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -2903,14 +2903,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -2963,7 +2963,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -2994,7 +2994,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -3009,7 +3009,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -3017,14 +3017,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -3092,7 +3092,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -3134,8 +3134,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -3166,15 +3166,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -3191,8 +3191,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -3324,7 +3324,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -3433,8 +3433,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -3455,17 +3455,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -3479,14 +3479,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -3539,7 +3539,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -3570,7 +3570,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -3585,7 +3585,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -3593,14 +3593,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -3668,7 +3668,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -3705,8 +3705,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -3737,15 +3737,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -3762,8 +3762,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -3895,7 +3895,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -4004,8 +4004,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4026,17 +4026,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -4050,14 +4050,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -4110,7 +4110,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4141,7 +4141,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4156,7 +4156,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -4164,14 +4164,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -4239,7 +4239,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -4270,8 +4270,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -4302,15 +4302,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -4327,8 +4327,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -4460,7 +4460,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -4569,8 +4569,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4591,17 +4591,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -4615,14 +4615,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -4675,7 +4675,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4706,7 +4706,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -4721,7 +4721,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -4729,14 +4729,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -4804,7 +4804,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 
@@ -4846,8 +4846,8 @@ window.MathJax = {
   <div class="meta-strip">
     <div class="meta-item"><span class="lbl">章節範圍</span><span class="val">第 23 章（P.434–436）</span></div>
     <div class="meta-item"><span class="lbl">總題數</span><span class="val">共 41 題（第 1–41 題）</span></div>
-    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = ½<i>CV</i><sup>2</sup></span></div>
-    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電容與儲能</span><span class="val"><i>C</i> = <i>Q</i>/<i>V</i> , <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup></span></div>
+    <div class="meta-item"><span class="lbl">電場能量密度</span><span class="val"><i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup></span></div>
   </div>
 
   <nav class="toc">
@@ -4878,15 +4878,15 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
-      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 3 題</span><h3 class="prob-title">電場能量密度是否適用疊加原理</h3></div>
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
       <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
@@ -4903,8 +4903,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = ½ <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = ½ <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
-      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{√2} \approx 0.707 V_{2}\]</div>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \frac{1}{2} <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \frac{1}{2} <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
   </section>
@@ -5036,7 +5036,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 13 題</span><h3 class="prob-title">由電場能量密度求電場強度（23.4）</h3></div>
       <p class="prob-q">均勻電場中的能量密度為 3.0 J/m<sup>3</sup>，則電場強度為何？</p>
-      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 3.0}{8.85 \times 10^{-12}}) = 8.23 \times 10^{5} V/m (N/C)\]</div>
+      <div class="math-display">\[u_{E} = \frac{1}{2} \varepsilon _{0} E^{2} \Rightarrow E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 3.0}{8.85 \times 10^{-12}}} = 8.23 \times 10^{5} V/m (N/C)\]</div>
       <p class="ans">答案：8.2 × 10<sup>5</sup> V/m（823 kV/m）</p>
     </article>
 
@@ -5145,8 +5145,8 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 21 題</span><h3 class="prob-title">證明均勻帶電實心球「內部」的靜電能（例題 23.5）</h3></div>
       <p class="prob-q">一個半徑為 <i>R</i> 的球，帶有電荷 <i>Q</i> 均勻分布在其體積內。用例題 21.3 的結果證明球內的靜電能是 <i>Q</i><sup>2</sup> / (40<i>πε</i><sub>0</sub><i>R</i>)（或 <i>kQ</i><sup>2</sup> / (10<i>R</i>)）。</p>
-      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
-      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \backslash text\{（得證）\}\]</div>
+      <p class="sol-step"><span class="sol-label">推導過程：</span>由例題 21.3（高斯定律），均勻帶電實心球內部（<i>r</i> ≤ <i>R</i>）之電場為 <i>E</i>(<i>r</i>) = <i>kQr</i> / <i>R</i><sup>3</sup> = <i>Qr</i> / (4<i>πε</i><sub>0</sub><i>R</i><sup>3</sup>)。將電場能量密度 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 對球體內部體積（球殼微元 d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）積分：</p>
+      <div class="math-display">\[U_{in} = \int _{0}^{R} \frac{1}{2} \varepsilon _{0} (\frac{Qr}{4\pi \varepsilon _{0}R^{3}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \int _{0}^{R} r^{4} dr = \frac{Q^{2}}{8\pi \varepsilon _{0}R^{6}} \cdot \frac{R^{5}}{5} = \frac{Q^{2}}{40\pi \varepsilon _{0}R} = \frac{kQ^{2}}{10R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -5167,17 +5167,17 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 23 題</span><h3 class="prob-title">依序移入三電荷之作功比較</h3></div>
       <p class="prob-q">某電荷 <i>Q</i><sub>0</sub> 位於原點，第二個電荷 <i>Q</i><sub><i>x</i></sub> = 2<i>Q</i><sub>0</sub> 從無限遠處移到 (<i>a</i>, 0)，第三個電荷 <i>Q</i><sub><i>y</i></sub> 從無限遠處移到 (0, <i>a</i>)。若移動 <i>Q</i><sub><i>y</i></sub> 所作的功為 <i>Q</i><sub><i>x</i></sub> 的兩倍，求 <i>Q</i><sub><i>y</i></sub>（以 <i>Q</i><sub>0</sub> 表示）。</p>
       <p class="sol-step"><span class="sol-label">分步計算作功：</span></p>
-      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{√2 a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + √2)\]</div>
+      <div class="math-display">\[W_{x} = \frac{k Q_{0} (2Q_{0})}{a} = \frac{2kQ_{0}^{2}}{a} W_{y} = Q_{y} [ \frac{kQ_{0}}{a} + \frac{k(2Q_{0})}{\sqrt{2} a} ] = \frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2})\]</div>
       <p class="sol-step">依題意 <i>W</i><sub><i>y</i></sub> = 2 <i>W</i><sub><i>x</i></sub>：</p>
-      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + √2) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + √2} Q_{0} = 4(√2 - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
+      <div class="math-display">\[\frac{k Q_{0} Q_{y}}{a} (1 + \sqrt{2}) = 2 \times \frac{2kQ_{0}^{2}}{a} \Rightarrow Q_{y} = \frac{4}{1 + \sqrt{2}} Q_{0} = 4(\sqrt{2} - 1) Q_{0} \approx 1.66 Q_{0}\]</div>
       <p class="ans">答案：<i>Q</i><sub><i>y</i></sub> = 4(√2 − 1) <i>Q</i><sub>0</sub> ≈ 1.66 <i>Q</i><sub>0</sub></p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 24 題</span><h3 class="prob-title">由能量密度求方形平行板上的電荷</h3></div>
       <p class="prob-q">兩間距很小的方形導體平板每邊長 10 cm，已知其電場能量密度為 4.5 kJ/m<sup>3</sup>，則平板上的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = ½<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
-      <div class="math-display">\[E = √(\frac{2 u_{E}}{\varepsilon _{0}}) = √(\frac{2 \times 4500}{8.85 \times 10^{-12}}) = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
+      <p class="sol-step"><span class="sol-label">推導與計算：</span>平行板間電場 <i>E</i> = <i>σ</i>/<i>ε</i><sub>0</sub> = <i>Q</i>/(<i>ε</i><sub>0</sub><i>A</i>)，其中 <i>A</i> = (0.10 m)<sup>2</sup> = 0.010 m<sup>2</sup>。由 <i>u</i><sub><i>E</i></sub> = \frac{1}{2}<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 得：</p>
+      <div class="math-display">\[E = \sqrt{\frac{2 u_{E}}{\varepsilon _{0}}} = \sqrt{\frac{2 \times 4500}{8.85 \times 10^{-12}}} = 3.188 \times 10^{7} V/m Q = \varepsilon _{0} E A = (8.85 \times 10^{-12})(3.188 \times 10^{7})(0.010) = 2.82 \times 10^{-6} C \approx 2.8 \mu C\]</div>
       <p class="ans">答案：2.8 μC</p>
     </article>
 
@@ -5191,14 +5191,14 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 26 題 [BIO]</span><h3 class="prob-title">醫療電擊器電容電壓與放電功率</h3></div>
       <p class="prob-q">醫療用的電擊器將 950 J 的能量儲存在一個 100 μF 的電容器內，則 (a) 電容器的電壓為何？(b) 如果電容器放電，並於 2.5 ms 內釋放 300 J 的能量，則此段時間內之放電功率為何？</p>
-      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = √(\frac{2U}{C}) = √(\frac{2 \times 950}{100 \times 10^{-6}}) = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
+      <div class="math-display">\[(a) U = \frac{1}{2} C V^{2} \Rightarrow V = \sqrt{\frac{2U}{C}} = \sqrt{\frac{2 \times 950}{100 \times 10^{-6}}} = 4359 V \approx 4.4 kV (b) P_{avg} = \frac{\Delta U}{\Delta t} = \frac{300 J}{2.5 \times 10^{-3} s} = 1.2 \times 10^{5} W = 120 kW\]</div>
       <p class="ans">答案：(a) 4.4 kV（4359 V）；(b) 120 kW</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">超級電容測試數據線性迴歸求電容值</h3></div>
       <p class="prob-q">工程師測試不同電壓下電容儲存的能量，找出一個物理量使儲存能量對它作圖可成直線，畫出最佳擬合線並利用斜率求出電容值。</p>
-      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (½<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = ½<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
+      <p class="sol-step"><span class="sol-label">線性化物理量：</span>由 <i>U</i> = (\frac{1}{2}<i>C</i>) <i>V</i><sup>2</sup> 可知，以儲存能量 <i>U</i> 對<strong>電壓平方 <i>V</i><sup>2</sup></strong> 作圖即為通過原點的直線，其斜率 <i>m</i> = \frac{1}{2}<i>C</i>（即 <i>C</i> = 2<i>m</i>）。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th class="num">電壓 <i>V</i> (V)</th><th class="num"><i>V</i><sup>2</sup> (V<sup>2</sup>)</th><th class="num">能量 <i>U</i> (kJ)</th></tr></thead>
@@ -5251,7 +5251,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 28 題</span><h3 class="prob-title">證明串聯電容器的分壓公式</h3></div>
       <p class="prob-q">已知電容器 <i>C</i><sub>1</sub> 和 <i>C</i><sub>2</sub> 串聯且此組合的電壓為 <i>V</i>，證明個別電容器的電壓為 <i>V</i><sub>1</sub> = <i>C</i><sub>2</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>) 和 <i>V</i><sub>2</sub> = <i>C</i><sub>1</sub><i>V</i>/(<i>C</i><sub>1</sub>+<i>C</i><sub>2</sub>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>串聯電容器所帶電荷相等（<i>Q</i><sub>1</sub> = <i>Q</i><sub>2</sub> = <i>Q</i>），且等效電容 <i>C</i><sub>eq</sub> = <i>C</i><sub>1</sub><i>C</i><sub>2</sub> / (<i>C</i><sub>1</sub> + <i>C</i><sub>2</sub>)。因此總電荷為 <i>Q</i> = <i>C</i><sub>eq</sub> <i>V</i>：</p>
-      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V_{1} = \frac{Q}{C_{1}} = \frac{C_{eq} V}{C_{1}} = \frac{C_{2} V}{C_{1} + C_{2}} , V_{2} = \frac{Q}{C_{2}} = \frac{C_{eq} V}{C_{2}} = \frac{C_{1} V}{C_{1} + C_{2}} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -5282,7 +5282,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 32 題</span><h3 class="prob-title">證明均勻帶電球殼電場儲存的能量為 U = kQ²/2R</h3></div>
       <p class="prob-q">電荷 <i>Q</i> 均勻分布於半徑為 <i>R</i> 的球表面上，證明儲存在其電場內的能量為 <i>U</i> = <i>kQ</i><sup>2</sup> / (2<i>R</i>)。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>球殼內部（<i>r</i> &lt; <i>R</i>）電場為 0；球殼外部（<i>r</i> ≥ <i>R</i>）電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup> = <i>Q</i>/(4<i>πε</i><sub>0</sub><i>r</i><sup>2</sup>)。對球外空間積分（d<i>V</i> = 4<i>πr</i><sup>2</sup> d<i>r</i>）：</p>
-      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[U = \int _{R}^{\infty } \frac{1}{2} \varepsilon _{0} (\frac{Q}{4\pi \varepsilon _{0}r^{2}})^{2} (4\pi r^{2} dr) = \frac{Q^{2}}{8\pi \varepsilon _{0}} \int _{R}^{\infty } \frac{dr}{r^{2}} = \frac{Q^{2}}{8\pi \varepsilon _{0}} [ -\frac{1}{r} ]_{R}^{\infty } = \frac{Q^{2}}{8\pi \varepsilon _{0}R} = \frac{kQ^{2}}{2R} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
@@ -5297,7 +5297,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 34 題</span><h3 class="prob-title">雷雨雲儲能可維持閃電的持續時間</h3></div>
       <p class="prob-q">典型的閃電會傳送電位差為 30 MV 之 30 C 的電荷，假設這樣的閃光從例題 23.4 的雷雨中每隔 5 s 發生一次，若電能沒有補充，則此雷雨大約可持續多久？</p>
       <p class="sol-step"><span class="sol-label">參考例題 23.4：</span>課本例題 23.4 算得雷雨雲總靜電能為 <i>U</i><sub>cloud</sub> = 140 GJ = 1.4 × 10<sup>11</sup> J。每次閃電消耗能量為：</p>
-      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \backslash text\{閃電次數\} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \backslash text\{次\} \backslash text\{持續時間\} t = 155.6 \times 5 s \approx 778 s \approx 13 \backslash text\{分鐘\}\]</div>
+      <div class="math-display">\[E_{flash} = q \Delta V = (30 C)(30 \times 10^{6} V) = 9.0 \times 10^{8} J = 0.90 GJ \text{閃電次數} N = \frac{1.4 \times 10^{11} J}{9.0 \times 10^{8} J} \approx 155.6 \text{次} \text{持續時間} t = 155.6 \times 5 s \approx 778 s \approx 13 \text{分鐘}\]</div>
       <p class="ans">答案：約 13 分鐘（約 780 s）</p>
     </article>
 
@@ -5305,14 +5305,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 35 題 [CH]</span><h3 class="prob-title">證明球形電容器之電容公式</h3></div>
       <p class="prob-q">球形電容器由半徑 <i>a</i> 之導體球與將其包圍之半徑為 <i>b</i> 的同心導體球殼所組成，證明其電容為 <i>C</i> = <i>ab</i> / [<i>k</i>(<i>b</i> − <i>a</i>)]。</p>
       <p class="sol-step"><span class="sol-label">證明：</span>設內球帶電 +<i>Q</i>、外殼內壁帶電 −<i>Q</i>。由高斯定律，兩球之間（<i>a</i> &lt; <i>r</i> &lt; <i>b</i>）的電場為 <i>E</i>(<i>r</i>) = <i>kQ</i>/<i>r</i><sup>2</sup>。計算兩導體間電位差：</p>
-      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \backslash text\{（得證）\}\]</div>
+      <div class="math-display">\[V = \int _{a}^{b} \frac{kQ}{r^{2}} dr = kQ [ -\frac{1}{r} ]_{a}^{b} = kQ (\frac{1}{a} - \frac{1}{b}) = \frac{kQ(b - a)}{ab} C = \frac{Q}{V} = \frac{ab}{k(b - a)} \text{（得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 36 題 [CH]</span><h3 class="prob-title">均勻帶電實心球內部靜電能佔總能量之比例</h3></div>
       <p class="prob-q">某實心球含有均勻的體電荷密度，求此結構的總靜電能有多少比例是在球的內部？</p>
       <p class="sol-step"><span class="sol-label">直接引用第 21 與 22 題結果：</span></p>
-      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \backslash text\{比例\} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
+      <div class="math-display">\[U_{in} = \frac{kQ^{2}}{10R} , U_{total} = U_{in} + U_{out} = \frac{kQ^{2}}{10R} + \frac{kQ^{2}}{2R} = \frac{3kQ^{2}}{5R} \text{比例} = \frac{U_{in}}{U_{total}} = \frac{1/10}{3/5} = \frac{1}{6} \approx 16.7\%\]</div>
       <p class="ans">答案：1/6（約 16.7%）</p>
     </article>
 
@@ -5380,7 +5380,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題</span><h3 class="prob-title">電壓加倍對所需電容的影響</h3></div>
       <p class="prob-q">如果電壓加倍在技術及經濟上可行，則所需的電容會如何變化？(a) 降到原來數值的 1/4 (b) 降到原來數值的 1/2 (c) 不變 (d) 加倍。</p>
-      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = ½<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
+      <p class="sol-step"><span class="sol-label">解析：</span>在總能量 <i>U</i> = \frac{1}{2}<i>CV</i><sup>2</sup> 固定不變的情況下，所需電容 <i>C</i> = 2<i>U</i>/<i>V</i><sup>2</sup> 與電壓的平方成反比（<i>C</i> ∝ 1/<i>V</i><sup>2</sup>）。當 <i>V</i> → 2<i>V</i> 時，所需電容降為原來的 1/2<sup>2</sup> = 1/4。</p>
       <p class="ans">答案：a. 降到原來數值的 1/4</p>
     </article>
 

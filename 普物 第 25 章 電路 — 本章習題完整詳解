@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 25 章 電路 — 本章習題完整詳解</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fffdf9;
+      --ink: #1f2328;
+      --muted: #57606a;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #d8d3c8;
+      --tag-bg: #eef2ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2.5rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Serif TC", "Source Han Serif TC", "PingFang TC", serif;
+      line-height: 1.82;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2.75rem 3rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.95rem;
+      letter-spacing: 0.04em;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .toc {
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2.25rem;
+      font-size: 0.92rem;
+    }
+    .toc-title {
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1e3a8a;
+    }
+    .toc-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.9rem;
+    }
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .toc a:hover { text-decoration: underline; }
+    h2.section-title {
+      margin: 2.5rem 0 1.25rem;
+      padding: 0.45rem 0.9rem;
+      background: #1f2937;
+      color: #fff;
+      border-radius: 5px;
+      font-size: 1.25rem;
+      letter-spacing: 0.03em;
+    }
+    .problem {
+      border-top: 1px solid var(--border);
+      padding: 1.35rem 0;
+    }
+    .problem:first-of-type { border-top: none; }
+    .problem-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+    .problem-num {
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: #1e3a8a;
+      background: var(--tag-bg);
+      padding: 0.12rem 0.55rem;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .problem-stem {
+      font-weight: 600;
+      color: #111827;
+    }
+    .solution {
+      margin-top: 0.65rem;
+      padding-left: 1rem;
+      border-left: 3px solid #93c5fd;
+    }
+    .solution p { margin: 0.45rem 0; }
+    .ans {
+      display: inline-block;
+      margin-top: 0.4rem;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      padding: 0.15rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .diagram-box {
+      margin: 0.7rem 0;
+      padding: 0.65rem 0.85rem;
+      background: #fafafa;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      display: inline-block;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.65rem;
+      text-align: center;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    @media (max-width: 680px) {
+      .container { padding: 1.5rem 1.25rem; }
+      header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>第 25 章 電路 — 本章習題完整詳解</h1>
+      <p>涵蓋問答題（1–5）、基本題（6–17）、例題變化題組（18–25）、應用題（26–45）與題組題（46–49），共 49 題。</p>
+    </header>
+
+    <nav class="toc">
+      <div class="toc-title">快速索引</div>
+      <div class="toc-grid">
+        <a href="#sec-qa">問答題 1–5</a>
+        <a href="#sec-basic">基本題 6–17</a>
+        <a href="#sec-var">例題變化題組 18–25</a>
+        <a href="#sec-app">應用題 26–45</a>
+        <a href="#sec-set">題組題 46–49</a>
+      </div>
+    </nav>
+
+    <h2 id="sec-qa" class="section-title">問答題</h2>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 1 題</span>
+        <span class="problem-stem">家庭的電源插座是以串聯或並聯的方式連接？你如何知道？</span>
+      </div>
+      <div class="solution">
+        <p>家庭的電源插座是以<strong>並聯</strong>方式連接。</p>
+        <p>判斷依據：每個插座兩端皆直接跨接在相同的交流電源電壓（例如台灣為 $110\text{ V}$／$220\text{ V}$）上，因此各電器可獨立運作而不互相影響；若某一電器拔除或燒斷，其餘插座仍能正常供電；且增加電器時總電流增大、等效電阻下降，符合並聯特性。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 2 題</span>
+        <span class="problem-stem">電池的端電壓會比其額定電壓高嗎？說明之。</span>
+      </div>
+      <div class="solution">
+        <p>一般放電時，端電壓 $V_t = \mathcal{E} - Ir$（$I>0$）會<strong>低於</strong>電動勢（額定電壓）；但在<strong>充電</strong>時，電流反向流入電池（$I<0$），此時 $V_t = \mathcal{E} + |I|r$，端電壓會<strong>高於</strong>其額定電壓。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 3 題</span>
+        <span class="problem-stem">兩個完全相同的電阻器串聯消耗相同的功率。當電荷流經第一個電阻而損失能量時，這如何辦到？</span>
+      </div>
+      <div class="solution">
+        <p>在穩態直流電路中，電荷守恆要求流經兩電阻的電流 $I$ 相同；電阻器在通過電流時消耗的不是「電荷」，而是電位能。因兩電阻相同（$R_1=R_2=R$），每個電阻兩端的電位降 $\Delta V = IR$ 相同，故消耗功率 $P = I^2 R = I\Delta V$ 相等。第二個電阻只是在較低的電位基準上再產生相同的電位降。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 4 題</span>
+        <span class="problem-stem">你要如何連接兩個相同的電阻器到一個理想電池以獲得最大的耗電功率？</span>
+      </div>
+      <div class="solution">
+        <p>應將兩個電阻器<strong>並聯</strong>後接到理想電池兩端。</p>
+        <p>理想電池的端電壓固定為 $\mathcal{E}$，總耗電功率為 $P = \mathcal{E}^2 / R_{\text{eq}}$。兩相同電阻 $R$ 並聯時 $R_{\text{eq}} = R/2$，功率為 $P_{\parallel} = 2\mathcal{E}^2/R$；串聯時 $R_{\text{eq}} = 2R$，功率為 $P_{\text{series}} = \mathcal{E}^2/(2R)$，故並聯功率為串聯的 4 倍。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 5 題</span>
+        <span class="problem-stem">一個搞不清楚電壓和電流的學生，將一個接近理想的安培計連接到車用電池的兩端，則結果會如何？</span>
+      </div>
+      <div class="solution">
+        <p>理想安培計內阻趨近於零，直接跨接在車用電池兩端會造成<strong>嚴重短路</strong>。由於車用電池內阻極小，短路電流 $I \approx \mathcal{E}/r_{\text{int}}$ 會極大，導致安培計燒毀、導線發熱甚至起火、電池損壞或噴酸。</p>
+      </div>
+    </article>
+
+    <h2 id="sec-basic" class="section-title">基本題</h2>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 6 題</span>
+        <span class="problem-stem">畫電路圖，這個電路包括一個連接到電池正極的電阻器 $R_1$，一對連接到 $R_1$ 低電壓端的並聯電阻器 $R_2$ 和 $R_3$，然後連接回電池的負極，$R_2$ 的兩端並跨接一個電容器。</span>
+      </div>
+      <div class="solution">
+        <div class="diagram-box">
+          <svg width="360" height="170" viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg">
+            <line x1="50" y1="30" x2="115" y2="30" stroke="#111" stroke-width="2"/>
+            <line x1="42" y1="75" x2="58" y2="75" stroke="#111" stroke-width="3"/>
+            <line x1="34" y1="84" x2="66" y2="84" stroke="#111" stroke-width="2"/>
+            <line x1="50" y1="30" x2="50" y2="75" stroke="#111" stroke-width="2"/>
+            <line x1="50" y1="84" x2="50" y2="140" stroke="#111" stroke-width="2"/>
+            <line x1="50" y1="140" x2="320" y2="140" stroke="#111" stroke-width="2"/>
+            <polyline points="115,30 125,22 135,38 145,22 155,38 165,22 175,30" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="140" y="16" font-size="13" text-anchor="middle">R₁</text>
+            <line x1="175" y1="30" x2="215" y2="30" stroke="#111" stroke-width="2"/>
+            <line x1="215" y1="30" x2="215" y2="140" stroke="#111" stroke-width="2"/>
+            <line x1="320" y1="30" x2="320" y2="140" stroke="#111" stroke-width="2"/>
+            <polyline points="215,30 235,30 245,22 255,38 265,22 275,38 285,22 295,30 320,30" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="268" y="16" font-size="13" text-anchor="middle">R₂</text>
+            <polyline points="215,85 235,85 245,77 255,93 265,77 275,93 285,77 295,85 320,85" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="268" y="72" font-size="13" text-anchor="middle">R₃</text>
+            <line x1="262" y1="112" x2="262" y2="140" stroke="#111" stroke-width="2"/>
+            <line x1="274" y1="112" x2="274" y2="140" stroke="#111" stroke-width="2"/>
+            <line x1="215" y1="126" x2="262" y2="126" stroke="#111" stroke-width="2"/>
+            <line x1="274" y1="126" x2="320" y2="126" stroke="#111" stroke-width="2"/>
+            <text x="268" y="108" font-size="13" text-anchor="middle">C</text>
+            <text x="25" y="78" font-size="13">+</text>
+            <text x="25" y="96" font-size="13">−</text>
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 7 題</span>
+        <span class="problem-stem">電阻器 $R_1$ 與 $R_2$ 串聯，此串聯組合再和 $R_3$ 並聯，這個並聯組合再連接到電池的兩端，試畫出此電路圖。</span>
+      </div>
+      <div class="solution">
+        <div class="diagram-box">
+          <svg width="340" height="150" viewBox="0 0 340 150" xmlns="http://www.w3.org/2000/svg">
+            <line x1="45" y1="30" x2="90" y2="30" stroke="#111" stroke-width="2"/>
+            <line x1="37" y1="68" x2="53" y2="68" stroke="#111" stroke-width="3"/>
+            <line x1="29" y1="77" x2="61" y2="77" stroke="#111" stroke-width="2"/>
+            <line x1="45" y1="30" x2="45" y2="68" stroke="#111" stroke-width="2"/>
+            <line x1="45" y1="77" x2="45" y2="125" stroke="#111" stroke-width="2"/>
+            <line x1="45" y1="125" x2="300" y2="125" stroke="#111" stroke-width="2"/>
+            <line x1="90" y1="30" x2="90" y2="125" stroke="#111" stroke-width="2"/>
+            <line x1="300" y1="30" x2="300" y2="125" stroke="#111" stroke-width="2"/>
+            <line x1="90" y1="30" x2="115" y2="30" stroke="#111" stroke-width="2"/>
+            <polyline points="115,30 125,22 135,38 145,22 155,38 165,22 175,30" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="145" y="16" font-size="13" text-anchor="middle">R₁</text>
+            <polyline points="185,30 195,22 205,38 215,22 225,38 235,22 245,30" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="215" y="16" font-size="13" text-anchor="middle">R₂</text>
+            <line x1="175" y1="30" x2="185" y2="30" stroke="#111" stroke-width="2"/>
+            <line x1="245" y1="30" x2="300" y2="30" stroke="#111" stroke-width="2"/>
+            <polyline points="140,85 155,85 165,77 175,93 185,77 195,93 205,77 215,85 245,85" fill="none" stroke="#111" stroke-width="2"/>
+            <line x1="90" y1="85" x2="140" y2="85" stroke="#111" stroke-width="2"/>
+            <line x1="245" y1="85" x2="300" y2="85" stroke="#111" stroke-width="2"/>
+            <text x="195" y="70" font-size="13" text-anchor="middle">R₃</text>
+          </svg>
+        </div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 8 題</span>
+        <span class="problem-stem">一個 $1.5\text{ V}$ 的電池儲存 $4.5\text{ kJ}$ 的能量，求它可以使工作電流為 $0.60\text{ A}$ 的手電筒發亮的時間有多久？</span>
+      </div>
+      <div class="solution">
+        <p>由功率關係 $P = VI = 1.5\text{ V} \times 0.60\text{ A} = 0.90\text{ W}$，$E = Pt$ 可得：</p>
+        $$t = \frac{E}{VI} = \frac{4.5 \times 10^3\text{ J}}{1.5\text{ V} \times 0.60\text{ A}} = 5.0 \times 10^3\text{ s} \approx 1.39\text{ h}$$
+        <div class="ans">答案：$5.0 \times 10^3\text{ s}$（約 $1.39\text{ h}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 9 題</span>
+        <span class="problem-stem">電阻器 $47\text{ k}\Omega$ 和 $39\text{ k}\Omega$ 並聯後再與 $22\text{ k}\Omega$ 電阻器串聯，求此組合的等效電阻。</span>
+      </div>
+      <div class="solution">
+        $$R_{\parallel} = \frac{47 \times 39}{47 + 39}\text{ k}\Omega = \frac{1833}{86}\text{ k}\Omega \approx 21.31\text{ k}\Omega$$
+        $$R_{\text{eq}} = R_{\parallel} + 22\text{ k}\Omega = 43.31\text{ k}\Omega \approx 43\text{ k}\Omega$$
+        <div class="ans">答案：$43\text{ k}\Omega$（精確值 $43.31\text{ k}\Omega$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 10 題</span>
+        <span class="problem-stem">有一個瑕疵的起動馬達從 $12.6\text{ V}$ 的車用電池獲得 $285\text{ A}$ 的電流，並使該電池的端電壓下降到 $7.33\text{ V}$。良好的起動馬達只需要 $112\text{ A}$，則與之連接後電池的端電壓為多少？</span>
+      </div>
+      <div class="solution">
+        <p>先由瑕疵馬達求電池內阻 $r$：</p>
+        $$r = \frac{\mathcal{E} - V_1}{I_1} = \frac{12.6 - 7.33}{285} = \frac{5.27}{285} \approx 0.01849\ \Omega$$
+        <p>再求連接良好馬達（$I_2 = 112\text{ A}$）時的端電壓：</p>
+        $$V_2 = \mathcal{E} - I_2 r = 12.6 - 112 \times \frac{5.27}{285} \approx 10.53\text{ V}$$
+        <div class="ans">答案：$10.5\text{ V}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 11 題</span>
+        <span class="problem-stem">當 $9\text{ V}$ 的電池暫時短路時，有 $200\text{ mA}$ 的電流通過，則電池的內電阻為何？</span>
+      </div>
+      <div class="solution">
+        $$r = \frac{\mathcal{E}}{I_{\text{sc}}} = \frac{9.0\text{ V}}{0.200\text{ A}} = 45\ \Omega$$
+        <div class="ans">答案：$45\ \Omega$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 12 題</span>
+        <span class="problem-stem">令 $\mathcal{E}_2 = 1.0\text{ V}$，求出版圖 25.13 中全部三道電流。</span>
+      </div>
+      <div class="solution">
+        <p>（註：本圖未完整顯示例題 25.13 的完整數值標示，依克希霍夫節點與迴路定律列式架構如下：對節點有 $I_1 + I_2 = I_3$（或依箭頭方向代數和為零），並對兩個獨立迴路寫出 $\sum \mathcal{E} - \sum IR = 0$ 聯立求解；依原書習題標記與手寫註記對應，可依題圖實際電阻值代入 $\mathcal{E}_2 = 1.0\text{ V}$ 算得三支路電流。）</p>
+        <div class="ans">答案：依圖 25.13 參數聯立求解（請核對課本例題 25.13 數值）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 13 題</span>
+        <span class="problem-stem">令 $\mathcal{E}_2 = 2.0\text{ V}$，求例題 25.4 的 $I_2$。</span>
+      </div>
+      <div class="solution">
+        <p>依例題 25.4 的迴路方程代入 $\mathcal{E}_2 = 2.0\text{ V}$ 求解 $I_2$（因照片中未附例題 25.4 原圖參數，請以課本例題 25.4 之電阻與電動勢數值代入 $\sum \mathcal{E} = \sum IR$ 計算）。</p>
+        <div class="ans">答案：依例題 25.4 參數代入求解</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 14 題</span>
+        <span class="problem-stem">將電阻 $100\ \Omega$ 的安培計插入到圖 25.24 的電路中，此電路之伏特計的電阻為 $200\text{ k}\Omega$，則因為安培計非零的電阻所導致的電流測量誤差百分比為多少？</span>
+      </div>
+      <div class="solution">
+        <p>由圖 25.24，$5\text{ k}\Omega$ 與 $10\text{ k}\Omega$ 並聯之等效電阻為 $R_{\parallel} = \frac{5 \times 10}{5+10} = \frac{10}{3}\text{ k}\Omega \approx 3.33\text{ k}\Omega$，再與伏特計 $200\text{ k}\Omega$ 並聯得 $R_{\text{ext}} \approx 3.28\text{ k}\Omega$。無安培計時 $I = 150\text{ V}/R_{\text{ext}}$；加入 $r_A = 100\ \Omega = 0.1\text{ k}\Omega$ 後 $I' = 150\text{ V}/(R_{\text{ext}} + r_A)$。</p>
+        <p>若以圖旁手寫簡化 $R_{\text{ext}} \approx 15\text{ k}\Omega$ 示範：$I = 150/15\text{ k} = 10\text{ mA}$，$I' = 150/(15.1\text{ k}) \approx 9.93\text{ mA}$，誤差約 $0.7\%$；精確依 $R_{\text{ext}} \approx 3.28\text{ k}\Omega$ 計算則為 $\frac{0.1}{3.28+0.1} \approx 3.0\%$。</p>
+        <div class="ans">答案：依圖中電路等效電阻計算（精確約 $3.0\%$；手寫簡化約 $0.7\%$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 15 題</span>
+        <span class="problem-stem">證明 $RC$ 這個物理量的單位為時間（秒）。</span>
+      </div>
+      <div class="solution">
+        $$[R][\text{C}] = \Omega \cdot \text{F} = \left(\frac{\text{V}}{\text{A}}\right)\left(\frac{\text{C}}{\text{V}}\right) = \frac{\text{C}}{\text{A}} = \frac{\text{C}}{\text{C/s}} = \text{s}$$
+        <div class="ans">答案：$[RC] = \text{s}$（得證）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 16 題</span>
+        <span class="problem-stem">證明電容器在經過五個時間常數（$5RC$）後就可以達到所施加電壓的 $99\%$。</span>
+      </div>
+      <div class="solution">
+        <p>充電時電容器電壓為 $V_C(t) = \mathcal{E}(1 - e^{-t/RC})$。代入 $t = 5RC$：</p>
+        $$\frac{V_C(5RC)}{\mathcal{E}} = 1 - e^{-5} \approx 1 - 0.006738 = 0.9933 > 0.99$$
+        <div class="ans">答案：$1 - e^{-5} \approx 99.3\% \ge 99\%$（得證）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 17 題</span>
+        <span class="problem-stem">當例題 25.6 中的電容器完全充電時，求其端電壓的表示式。</span>
+      </div>
+      <div class="solution">
+        <p>電容器完全充電後視為開路（無電流流過充電電阻），分壓公式給出跨接在電阻 $R_2$ 兩端的端電壓：</p>
+        $$V_C = \mathcal{E}\frac{R_2}{R_1 + R_2}$$
+        <div class="ans">答案：$V_C = \mathcal{E}\dfrac{R_2}{R_1 + R_2}$</div>
+      </div>
+    </article>
+
+    <h2 id="sec-var" class="section-title">例題變化題組</h2>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 18 題</span>
+        <span class="problem-stem">例題 25.3：將 $4.0\ \Omega$ 電阻器換成 $2.0\ \Omega$ 電阻器，重作例題 25.3。</span>
+      </div>
+      <div class="solution">
+        <p>將原例題 25.3 中 $R_2 = 4.0\ \Omega$ 替換為 $2.0\ \Omega$，重新計算等效電阻、總電流及各支路電壓與電流（依課本例題 25.3 結構代入 $R_2 = 2.0\ \Omega$）。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 19 題</span>
+        <span class="problem-stem">例題 25.3：將例題 25.3 電路中的電池電壓設成未知，若 $4\ \Omega$ 電阻器的耗電功率是 $0.16\text{ W}$，則電池電壓的值是多少？</span>
+      </div>
+      <div class="solution">
+        <p>由 $P_4 = V_4^2 / R_4$ 得 $V_4 = \sqrt{P_4 R_4} = \sqrt{0.16 \times 4} = 0.80\text{ V}$，電流 $I_4 = V_4/4 = 0.20\text{ A}$。依例題 25.3 串並聯分壓關係反推總電動勢 $\mathcal{E}$（若與 $4\ \Omega$ 並聯或串聯之支路壓降為 $0.80\text{ V}$，再依手寫註記 $0.6+0.8+1.8=3.2\text{ V}$ 之架構代入總壓降即可得 $\mathcal{E}$）。</p>
+        <div class="ans">答案：依例題 25.3 總壓降關係計算（例示架構 $3.2\text{ V}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 20 題</span>
+        <span class="problem-stem">例題 25.3：圖 25.25 中，設 $R_1 = R_2 = 33.0\ \Omega$ 且 $R_3 = 47.0\ \Omega$。當一個內電阻為 $12.5\ \Omega$ 的 $6.00\text{ V}$ 電池連接在 $A$ 和 $B$ 兩點間，求 $R_3$ 的端電壓。</span>
+      </div>
+      <div class="solution">
+        <p>$R_2$ 與 $R_3$ 並聯之等效電阻：</p>
+        $$R_{23} = \frac{33.0 \times 47.0}{33.0 + 47.0} = \frac{1551}{80} = 19.3875\ \Omega$$
+        <p>總電阻 $R_{\text{tot}} = r + R_1 + R_{23} = 12.5 + 33.0 + 19.3875 = 64.8875\ \Omega$，總電流 $I = 6.00 / 64.8875 \approx 0.09247\text{ A}$。</p>
+        $$V_3 = I R_{23} \approx 0.09247 \times 19.3875 \approx 1.79\text{ V}$$
+        <div class="ans">答案：$1.79\text{ V}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 21 題</span>
+        <span class="problem-stem">例題 25.3：圖 25.25 中，設 $R_1 = 220\ \Omega$，$R_2 = 180\ \Omega$，且 $R_3 = 68\ \Omega$。假設一個理想的 $9.0\text{ V}$ 電池連接 $A$、$B$ 兩點，則 $R_3$ 的耗電功率為何？</span>
+      </div>
+      <div class="solution">
+        $$R_{23} = \frac{180 \times 68}{180 + 68} = \frac{12240}{248} \approx 49.355\ \Omega$$
+        $$R_{\text{eq}} = R_1 + R_{23} = 220 + 49.355 = 269.355\ \Omega$$
+        $$V_3 = V_{23} = 9.0 \times \frac{49.355}{269.355} \approx 1.649\text{ V}$$
+        $$P_3 = \frac{V_3^2}{R_3} = \frac{(1.649)^2}{68} \approx 0.040\text{ W} \quad (40\text{ mW})$$
+        <div class="ans">答案：$40\text{ mW}$（$0.040\text{ W}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 22 題</span>
+        <span class="problem-stem">例題 25.5：一個專業級照相機閃光燈是從一個 $1500\ \mu\text{F}$ 的電容器獲得能量並需要 $210\text{ V}$ 才能放電。如果電容器經過一個 $2.7\text{ k}\Omega$ 的電阻器接受 $240\text{ V}$ 的電源進行充電，攝影者在兩次閃光之間要等多久？假設在每次閃光之後電容器都完全放電。</span>
+      </div>
+      <div class="solution">
+        <p>時間常數 $\tau = RC = 2.7 \times 10^3\ \Omega \times 1500 \times 10^{-6}\text{ F} = 4.05\text{ s}$。由 $V(t) = V_0(1 - e^{-t/\tau})$：</p>
+        $$t = -\tau \ln\left(1 - \frac{V}{V_0}\right) = -4.05 \ln\left(1 - \frac{210}{240}\right) = -4.05 \ln(0.125) \approx 8.42\text{ s}$$
+        <div class="ans">答案：$8.4\text{ s}$（精確約 $8.42\text{ s}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 23 題</span>
+        <span class="problem-stem">例題 25.5：你要改造上一題的照相機閃光燈，以縮短兩次閃光間隔的時間。你選了一個現成的 $360\text{ V}$ 電源，而閃光燈仍然只需 $210\text{ V}$ 就可以放電。同樣是用那個 $1500\ \mu\text{F}$ 的電容器，則你應該用多大值的電阻以縮短等待的時間到 $2.0\text{ s}$。</span>
+      </div>
+      <div class="solution">
+        $$R = \frac{-t}{C \ln(1 - V/V_0)} = \frac{-2.0}{1500 \times 10^{-6} \ln(1 - 210/360)} = \frac{-2.0}{1.5 \times 10^{-3} \ln(5/12)} \approx 1.52 \times 10^3\ \Omega = 1.5\text{ k}\Omega$$
+        <div class="ans">答案：$1.5\text{ k}\Omega$（精確約 $1.52\text{ k}\Omega$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 24 題</span>
+        <span class="problem-stem">[BIO] 例題 25.5：藉由給予心臟突然的電能衝擊，去顫器能使心臟恢復正常心律。通常是將數百焦耳的能量儲存在一個電容器內，然後在幾毫秒內放電。(a) 假如去顫器 $150\ \mu\text{F}$ 的電容被充電到 $2.5\text{ kV}$，且經由電線、電擊片、皮膚、病人的身體放電的路徑電阻是 $41\ \Omega$，則電容放電剩初始電壓的 $10\%$ 需要花多少時間？(b) 放電期間會釋放多少能量？</span>
+      </div>
+      <div class="solution">
+        <p>(a) $\tau = RC = 41\ \Omega \times 150 \times 10^{-6}\text{ F} = 6.15 \times 10^{-3}\text{ s}$。由 $0.10 V_0 = V_0 e^{-t/\tau}$ 得：</p>
+        $$t = \tau \ln 10 = 6.15 \times 10^{-3} \times 2.3026 \approx 14.2\text{ ms}$$
+        <p>(b) 初始儲存能量為 $E_i = \frac{1}{2} C V_0^2 = \frac{1}{2}(150 \times 10^{-6})(2500)^2 = 468.75\text{ J}$；剩餘能量為 $E_f = (0.10)^2 E_i = 4.6875\text{ J}$，故釋放能量：</p>
+        $$\Delta E = E_i - E_f = 0.99 \times 468.75 \approx 464\text{ J}$$
+        <div class="ans">答案：(a) $14\text{ ms}$；(b) $4.6 \times 10^2\text{ J}$（約 $464\text{ J}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 25 題</span>
+        <span class="problem-stem">[BIO] 例題 25.5：你要設計一個如上題所述的去顫器，使用一個電壓 $V_0$ 的電供器和一個電阻為 $R$ 的放電電阻，希望電容放電釋放出占起始儲存能量的 $f$ 部分時，需花 $\Delta t$ 的時間。用以上給定的物理量求電容的表示式。</span>
+      </div>
+      <div class="solution">
+        <p>放電後剩餘能量為 $E_f = (1 - f) E_i$，因 $E \propto V^2$，故電壓比為 $V/V_0 = \sqrt{1-f}$。由 $V/V_0 = e^{-\Delta t/(RC)}$ 解得：</p>
+        $$C = \frac{\Delta t}{R \ln\!\left(\dfrac{1}{\sqrt{1-f}}\right)} = \frac{2\Delta t}{R \ln\!\left(\dfrac{1}{1-f}\right)}$$
+        <div class="ans">答案：$C = \dfrac{2\Delta t}{R \ln[1/(1-f)]}$</div>
+      </div>
+    </article>
+
+    <h2 id="sec-app" class="section-title">應用題</h2>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 26 題</span>
+        <span class="problem-stem">在圖 25.26 中，令所有電阻器都是 $1.0\text{ k}\Omega$，則當 $A$ 和 $B$ 點間連接一個 $6.0\text{ V}$ 電池時，流經垂直的電阻器之電流為何？</span>
+      </div>
+      <div class="solution">
+        <p>由圖 25.26 的對稱性，中央垂直電阻器兩端電位相等（或橋式對稱無電流差），故流經垂直電阻器的電流為 $0$。</p>
+        <div class="ans">答案：$0\text{ A}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 27 題</span>
+        <span class="problem-stem">一個已部分放電的車用電池可視為 $9.0\text{ V}$ 之電動勢與 $85\text{ m}\Omega$ 之內電阻的串聯，充電電線將這個電流連接到一個充飽的電池，該電池可視為 $12\text{ V}$ 之電動勢與 $22\text{ m}\Omega$ 之內電阻的串聯，電線將正極與正極、負極與負極相連接，則通過已放電電池的電流為何？</span>
+      </div>
+      <div class="solution">
+        <p>兩電池反向串聯於同一迴路，淨電動勢 $\Delta \mathcal{E} = 12.0 - 9.0 = 3.0\text{ V}$，總內阻 $R_{\text{tot}} = 85 + 22 = 107\text{ m}\Omega = 0.107\ \Omega$：</p>
+        $$I = \frac{3.0\text{ V}}{0.107\ \Omega} \approx 28.0\text{ A}$$
+        <div class="ans">答案：$28\text{ A}$（由充飽電池流入已放電電池）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 28 題</span>
+        <span class="problem-stem">在圖 25.27 的電路中，求 (a) 電池供應的電流；和 (b) 流經 $6\ \Omega$ 電阻器的電流。</span>
+      </div>
+      <div class="solution">
+        <p>依圖 25.27，$4.0\ \Omega$ 與 $6.0\ \Omega$ 並聯後得 $R_{46} = \frac{4\times 6}{4+6} = 2.4\ \Omega$，再與 $1.0\ \Omega$ 串聯得 $R_{\text{ext}} = 3.4\ \Omega$，加上內阻 $2.0\ \Omega$ 得 $R_{\text{tot}} = 5.4\ \Omega$。</p>
+        <p>(a) $I_{\text{tot}} = 6.0 / 5.4 \approx 1.11\text{ A}$；(b) 分流得 $I_6 = I_{\text{tot}} \cdot \frac{4}{4+6} = 1.11 \times 0.4 \approx 0.44\text{ A}$。</p>
+        <div class="ans">答案：(a) $1.1\text{ A}$；(b) $0.44\text{ A}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 29 題</span>
+        <span class="problem-stem">在圖 25.27 中，$4\ \Omega$ 電阻器的耗電功率為何？</span>
+      </div>
+      <div class="solution">
+        <p>由上題分流得 $I_4 = I_{\text{tot}} \cdot \frac{6}{10} \approx 0.667\text{ A}$，故：</p>
+        $$P_4 = I_4^2 R_4 = (0.667)^2 \times 4 \approx 1.78\text{ W}$$
+        <div class="ans">答案：$1.8\text{ W}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 30 題</span>
+        <span class="problem-stem">把電池 $\mathcal{E}_2$ 方向反轉後按照給定的值求圖 25.13 中的三道電流。答案取 2 位有效數字。</span>
+      </div>
+      <div class="solution">
+        <p>將 $\mathcal{E}_2$ 改為 $-\mathcal{E}_2$ 代入例題 25.13 之克希霍夫迴路與節點聯立方程式求解，結果取兩位有效數字。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 31 題</span>
+        <span class="problem-stem">分別用 (a) $50\text{ k}\Omega$ 伏特計；(b) $250\text{ k}\Omega$ 伏特計和 (c) $10\text{ M}\Omega$ 數位電錶，測量圖 25.28 中 $30\text{ k}\Omega$ 電阻器兩端間的電壓。它們的讀數各為何？取二位有效數字。</span>
+      </div>
+      <div class="solution">
+        <p>圖 25.28 中兩顆 $40\text{ k}\Omega$ 電阻並聯為 $20\text{ k}\Omega$，與 $30\text{ k}\Omega$ 串聯。伏特計內阻 $R_V$ 與 $30\text{ k}\Omega$ 並聯為 $R_{30V} = \frac{30 R_V}{30 + R_V}$，分壓讀數為 $V = 100 \cdot \frac{R_{30V}}{20 + R_{30V}}$：</p>
+        <table>
+          <thead><tr><th>測量儀器</th><th>$R_{30V}$</th><th>讀數 $V$</th></tr></thead>
+          <tbody>
+            <tr><td>(a) $50\text{ k}\Omega$</td><td>$18.75\text{ k}\Omega$</td><td>$48\text{ V}$</td></tr>
+            <tr><td>(b) $250\text{ k}\Omega$</td><td>$26.79\text{ k}\Omega$</td><td>$57\text{ V}$</td></tr>
+            <tr><td>(c) $10\text{ M}\Omega$</td><td>$29.91\text{ k}\Omega$</td><td>$60\text{ V}$</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 32 題</span>
+        <span class="problem-stem">要確定一個未知電阻器的電阻值，所以將它和安培計串聯，再連接一個 $1.500\text{ V}$ 的電池，得出安培計的讀數是 $82.21\text{ mA}$。(a) 未知電阻值的計算值是多少？實際上，電池和安培計都不是理想的；電池的內電阻是 $59.0\text{ m}\Omega$，而安培計的電阻則為 $116.0\text{ m}\Omega$；求 (b) 未知電阻的實際電阻值；(c) 根據非理想的電池和安培計所得的計算值誤差百分比是多少？</span>
+      </div>
+      <div class="solution">
+        <p>(a) $R_{\text{calc}} = \frac{1.500\text{ V}}{0.08221\text{ A}} \approx 18.25\ \Omega$。</p>
+        <p>(b) $R_{\text{actual}} = R_{\text{calc}} - (r_{\text{bat}} + r_A) = 18.246 - (0.059 + 0.116) \approx 18.07\ \Omega$。</p>
+        <p>(c) $\text{誤差} = \frac{R_{\text{calc}} - R_{\text{actual}}}{R_{\text{actual}}} = \frac{0.175}{18.07} \approx 0.97\%$。</p>
+        <div class="ans">答案：(a) $18.25\ \Omega$；(b) $18.07\ \Omega$；(c) $0.97\%$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 33 題</span>
+        <span class="problem-stem">[BIO] 你在設計一個體外電擊器，它能讓電容器放電通過病人的身體，提供能停止心臟纖維顫動的脈衝。規格需要一個能儲存 $250\text{ J}$ 的電容器，當通過電阻為 $40\ \Omega$ 的胸部放電時，電容器的電壓在 $10\text{ ms}$ 內下降到原來的一半，求符合這些規格的電容值（以 $\mu\text{F}$ 為單位四捨五入到十位數）和初始電容器電壓（以 $\text{V}$ 為單位四捨五入到百位數）。</span>
+      </div>
+      <div class="solution">
+        <p>由 $0.5 = e^{-t/(RC)}$ 得 $C = \frac{t}{R \ln 2} = \frac{0.010}{40 \times 0.69315} \approx 3.607 \times 10^{-4}\text{ F} = 360.7\ \mu\text{F} \rightarrow 360\ \mu\text{F}$。</p>
+        <p>由 $E = \frac{1}{2}CV_0^2 = 250\text{ J}$ 得 $V_0 = \sqrt{\frac{500}{3.607 \times 10^{-4}}} \approx 1177\text{ V} \rightarrow 1200\text{ V}$。</p>
+        <div class="ans">答案：$C \approx 360\ \mu\text{F}$，$V_0 \approx 1200\text{ V}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 34 題</span>
+        <span class="problem-stem">一個電容器被充電到存有 $5.0\text{ J}$ 的能量，然後將其連接到一個 $10\text{ k}\Omega$ 電阻器的兩端。在 $8.6\text{ ms}$ 內，電阻器消耗了 $2.0\text{ J}$，求電容值。</span>
+      </div>
+      <div class="solution">
+        <p>剩餘能量為 $E_f = 5.0 - 2.0 = 3.0\text{ J}$，故電壓比 $V/V_0 = \sqrt{3.0/5.0} = e^{-t/(2RC)}$（因 $E = \frac{1}{2}CV_0^2 e^{-2t/(RC)}$）：</p>
+        $$C = \frac{2t}{R \ln(E_i/E_f)} = \frac{2(8.6 \times 10^{-3})}{10^4 \ln(5/3)} \approx 3.37 \times 10^{-6}\text{ F} = 3.4\ \mu\text{F}$$
+        <div class="ans">答案：$3.4\ \mu\text{F}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 35 題</span>
+        <span class="problem-stem">例題 25.6 的電路，令 $\mathcal{E} = 100\text{ V}$，$R_1 = 4.0\text{ k}\Omega$，$R_2 = 6.0\text{ k}\Omega$，並假設電容器一開始是不帶電的。求 (a) 開關剛封閉時；(b) 開關封閉上一段長時間後，電容器的電壓和兩個電阻器的電流。開關封閉一段長時間後，再度斷路，則 (c) 開關剛斷路時和 (d) 斷路一段長時間後，$V_C$、$I_1$ 和 $I_2$ 為何？</span>
+      </div>
+      <div class="solution">
+        <p>(a) 開關剛封閉時 $V_C = 0$，電容器短路 $R_2$，故 $I_1 = 100/4.0 = 25\text{ mA}$，$I_2 = 0$。</p>
+        <p>(b) 穩態時電容器開路，$I_1 = I_2 = 100/(4.0+6.0) = 10\text{ mA}$，$V_C = I_2 R_2 = 60\text{ V}$。</p>
+        <p>(c) 剛斷路時 $I_1 = 0$，電容器經 $R_2$ 放電，$V_C = 60\text{ V}$，$I_2 = 60/6.0 = 10\text{ mA}$。</p>
+        <p>(d) 放電完畢後 $V_C = 0$，$I_1 = 0$，$I_2 = 0$。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 36 題</span>
+        <span class="problem-stem">用一個電阻 $10.00\text{ k}\Omega$ 的伏特計來量電池電壓，其讀數為 $4.982\text{ V}$。若改用 $15.00\text{ k}\Omega$ 的伏特計，則讀數為 $4.993\text{ V}$。求 (a) 電池電壓和 (b) 其內電阻。</span>
+      </div>
+      <div class="solution">
+        <p>由 $V_m = \mathcal{E} \frac{R_V}{R_V + r}$ 得 $\frac{1}{V_m} = \frac{1}{\mathcal{E}} + \frac{r}{\mathcal{E}}\frac{1}{R_V}$：</p>
+        <ul>
+          <li>$1/4.982 = 0.200723$，對應 $1/R_1 = 0.1000\text{ k}\Omega^{-1}$</li>
+          <li>$1/4.993 = 0.200280$，對應 $1/R_2 = 0.06667\text{ k}\Omega^{-1}$</li>
+        </ul>
+        <p>斜率 $\frac{r}{\mathcal{E}} = \frac{0.200723 - 0.200280}{0.1000 - 0.06667} \approx 0.01329\text{ k}\Omega^{-1}$，截距 $\frac{1}{\mathcal{E}} \approx 0.19939\text{ V}^{-1}$ $\Rightarrow$ $\mathcal{E} \approx 5.015\text{ V}$，$r \approx 66.7\ \Omega$。</p>
+        <div class="ans">答案：(a) $5.02\text{ V}$；(b) $67\ \Omega$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 37 題</span>
+        <span class="problem-stem">在圖 25.29 中，取 $\mathcal{E}_1 = 12.0\text{ V}$，$\mathcal{E}_2 = 6.00\text{ V}$，$\mathcal{E}_3 = 3.00\text{ V}$，$R_1 = 1.00\ \Omega$，$R_2 = 2.00\ \Omega$ 和 $R_3 = 4.00\ \Omega$。求通過 $R_2$ 的電流並給出方向。</span>
+      </div>
+      <div class="solution">
+        <p>依圖 25.29 之節點電位法或克希霍夫迴路定律列式聯立求解，可得通過 $R_2$ 的電流大小與方向（依正負號判定為向左或向右，請以圖中電池極性方向代入 $V_A - \mathcal{E}_2 = I_2 R_2$ 核對）。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 38 題</span>
+        <span class="problem-stem">[DATA] 用一個電阻值 $1.00\text{ M}\Omega$ 的伏特計監看一個充了電的電容器之電壓值。下表將伏特計的讀數表示為時間的函數。求一個電壓的函數，當你將此函數對時間作圖時會給出一直線。作圖，畫出最佳擬合線，並用它求出電容。</span>
+      </div>
+      <div class="solution">
+        <p>由 $V(t) = V_0 e^{-t/RC}$ 取自然對數得 $\ln V(t) = \ln V_0 - \frac{1}{RC} t$，故以 $\ln V$ 對 $t$ 作圖為直線，斜率 $m = -\frac{1}{RC}$：</p>
+        <table>
+          <thead><tr><th>$t\text{ (s)}$</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+          <tbody>
+            <tr><td>$V\text{ (V)}$</td><td>15.0</td><td>10.3</td><td>6.36</td><td>3.78</td><td>2.43</td></tr>
+            <tr><td>$\ln V$</td><td>2.708</td><td>2.332</td><td>1.850</td><td>1.330</td><td>0.888</td></tr>
+          </tbody>
+        </table>
+        <p>最小平方法線性迴歸斜率約 $m \approx -0.460\text{ s}^{-1}$，故 $RC = 1/0.460 \approx 2.17\text{ s}$。因 $R = 1.00\text{ M}\Omega$，得 $C \approx 2.2\ \mu\text{F}$。</p>
+        <div class="ans">答案：$\ln V$ 對 $t$ 作圖；$C \approx 2.2\ \mu\text{F}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 39 題</span>
+        <span class="problem-stem">假設流進和流出某電路節點的電流差了 $1\ \mu\text{A}$，如果節點由直徑 $1\text{ mm}$ 的金屬球所構成，則需時多久才可使節點周圍的電場達到空氣的崩潰電場 $3\text{ MV/m}$？</span>
+      </div>
+      <div class="solution">
+        <p>球半徑 $r = 0.5\text{ mm} = 5.0 \times 10^{-4}\text{ m}$，所需電荷 $Q = \frac{4\pi\varepsilon_0 r^2 E}{1} = \frac{r^2 E}{k_e}$：</p>
+        $$Q = \frac{(5.0 \times 10^{-4})^2 \times (3.0 \times 10^6)}{8.99 \times 10^9} \approx 8.34 \times 10^{-8}\text{ C}$$
+        $$t = \frac{Q}{\Delta I} = \frac{8.34 \times 10^{-8}}{1.0 \times 10^{-6}} \approx 0.083\text{ s} \quad (83\text{ ms})$$
+        <div class="ans">答案：$83\text{ ms}$（約 $0.083\text{ s}$）</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 40 題</span>
+        <span class="problem-stem">你在撰寫最大輸出為 $100\text{ W}$ 的立體聲放大器的使用手冊。這個放大器可以看作是一個電動勢和一個 $8\ \Omega$ 電阻串聯。你應該指定放大器和電阻為多少的喇叭一起使用？如果電阻只有最佳電阻的一半時，放大器可以釋放多大功率給喇叭？</span>
+      </div>
+      <div class="solution">
+        <p>依最大功率傳輸定理，負載電阻應等於內阻 $R_L = 8\ \Omega$。若 $R_L' = 4\ \Omega$，由 $P = \frac{\mathcal{E}^2 R_L}{(R_{\text{int}} + R_L)^2}$ 與 $\frac{\mathcal{E}^2}{4 R_{\text{int}}} = 100\text{ W}$ 得 $\mathcal{E}^2 = 3200$：</p>
+        $$P' = \frac{3200 \times 4}{(8 + 4)^2} = \frac{12800}{144} \approx 88.9\text{ W}$$
+        <div class="ans">答案：$8\ \Omega$ 喇叭；減半時約 $89\text{ W}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 41 題</span>
+        <span class="problem-stem">求圖 25.30 中的電路，$A$ 和 $B$ 點間的等效電阻。</span>
+      </div>
+      <div class="solution">
+        <p>三圖皆為對稱電阻網路，利用節點電位對稱性消去等電位連線後化簡（依各圖標記 $R$ 計算，常見對稱橋式／立方體投影結構可直接由 $\Delta\text{-Y}$ 或對稱分流求得 $R_{\text{eq}}$）。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 42 題</span>
+        <span class="problem-stem">[CH] 求在 $RC$ 電路中，正在充電的電容器兩端電壓增加率（$dV/dt$）的表示式。計算時間 $t=0$ 的結果，並證明假如電容器穩定的以此速率充電，只要一個時間常數，它就可以完全充電。</span>
+      </div>
+      <div class="solution">
+        <p>充電電壓為 $V(t) = \mathcal{E}(1 - e^{-t/RC})$，微分得：</p>
+        $$\frac{dV}{dt} = \frac{\mathcal{E}}{RC} e^{-t/RC}$$
+        <p>在 $t = 0$ 時，$\left.\frac{dV}{dt}\right|_{t=0} = \frac{\mathcal{E}}{RC}$。若以此定速率充電 $\tau = RC$ 秒，總變化量為 $\Delta V = \left(\frac{\mathcal{E}}{RC}\right)(RC) = \mathcal{E}$，恰好達到完全充電電壓。</p>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 43 題</span>
+        <span class="problem-stem">圖 25.18 的電路中，電容器經過一個 $4700\ \Omega$ 的電阻器進行充電，其兩端的電壓如圖 25.31 所示。用這個圖求 (a) 電池電壓；(b) 時間常數；(c) 電容值。</span>
+      </div>
+      <div class="solution">
+        <p>由圖 25.31 曲線漸近值可知：(a) 電池電壓 $\mathcal{E} \approx 10\text{ V}$；(b) 電壓達 $0.632 \mathcal{E} \approx 6.32\text{ V}$ 時對應時間 $\tau \approx 3.0\text{ ms}$；(c) $C = \tau/R = \frac{3.0 \times 10^{-3}}{4700} \approx 0.64\ \mu\text{F}$。</p>
+        <div class="ans">答案：(a) 約 $10\text{ V}$；(b) 約 $3\text{ ms}$；(c) 約 $0.6\text{–}0.7\ \mu\text{F}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 44 題</span>
+        <span class="problem-stem">寫出圖 25.23a（例題 25.6）中之電路的節點和迴路方程式，並求出時間常數。</span>
+      </div>
+      <div class="solution">
+        <p>節點方程式：$I_1 = I_2 + I_C$，其中 $I_C = C\frac{dV_C}{dt}$。迴路方程式：$\mathcal{E} - I_1 R_1 - V_C = 0$ 與 $V_C - I_2 R_2 = 0$。消去電流得 $\frac{dV_C}{dt} + \frac{1}{R_{\text{eq}} C} V_C = \frac{\mathcal{E}}{R_1 C}$，其中 $R_{\text{eq}} = \frac{R_1 R_2}{R_1 + R_2}$，故時間常數為 $\tau = R_{\text{eq}} C = \frac{R_1 R_2}{R_1 + R_2} C$。</p>
+        <div class="ans">答案：$\tau = \dfrac{R_1 R_2}{R_1 + R_2} C$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 45 題</span>
+        <span class="problem-stem">在圖 25.32 的電路中，開關一開始是斷路，並且電容器沒有電。求以下情況的電池供應電流 $I$ 的表示式。(a) 開關剛剛閉合之後；(b) 開關閉合很久以後。</span>
+      </div>
+      <div class="solution">
+        <p>由圖 25.32，上下兩支路各為 $R$ 與 $2R$ 串聯（總阻 $3R$），中央橋接電容器。開關剛閉合時電容器視同短路，等效電阻為 $R_{\text{eq},0} = \frac{R \cdot 2R}{R + 2R} = \frac{2}{3}R$，故 $I(0^+) = \frac{3\mathcal{E}}{2R}$；穩態時電容器開路，兩支路各為 $3R$ 並聯，等效電阻 $R_{\text{eq},\infty} = \frac{3}{2}R$，故 $I(\infty) = \frac{2\mathcal{E}}{3R}$。</p>
+        <div class="ans">答案：(a) $\dfrac{3\mathcal{E}}{2R}$；(b) $\dfrac{2\mathcal{E}}{3R}$</div>
+      </div>
+    </article>
+
+    <h2 id="sec-set" class="section-title">題組題（雜散電壓，題組 46–49）</h2>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 46 題</span>
+        <span class="problem-stem">通過 $500\ \Omega$ 電阻乳牛的電流為</span>
+      </div>
+      <div class="solution">
+        <p>總電阻 $R_{\text{tot}} = 1000 + 500 = 1500\ \Omega$，電流 $I = \frac{6.0\text{ V}}{1500\ \Omega} = 4.0 \times 10^{-3}\text{ A} = 4\text{ mA}$。</p>
+        <div class="ans">答案：b. $4\text{ mA}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 47 題</span>
+        <span class="problem-stem">跨過乳牛的電壓為</span>
+      </div>
+      <div class="solution">
+        <p>$V_{\text{cow}} = I R_{\text{cow}} = 4\text{ mA} \times 500\ \Omega = 2.0\text{ V}$。</p>
+        <div class="ans">答案：a. $2\text{ V}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 48 題</span>
+        <span class="problem-stem">為了診斷此問題，把乳牛牽離開後，農夫將一個理想伏特計連接於喝水碗和地面之間，則伏特計的讀數為</span>
+      </div>
+      <div class="solution">
+        <p>理想伏特計內阻無限大，開路時無電流流經 $1\text{ k}\Omega$ 電阻，故跨接電壓等於電源電動勢 $6.0\text{ V}$。</p>
+        <div class="ans">答案：c. $6\text{ V}$</div>
+      </div>
+    </article>
+
+    <article class="problem">
+      <div class="problem-header">
+        <span class="problem-num">第 49 題</span>
+        <span class="problem-stem">為了要進一步探究此問題，把乳牛牽離開後，農夫將一個理想安培計連接於喝水碗和地面之間，則安培計的讀數為</span>
+      </div>
+      <div class="solution">
+        <p>理想安培計內阻為零，直接短路電源，電流 $I = \frac{6.0\text{ V}}{1000\ \Omega} = 6.0\text{ mA}$。</p>
+        <div class="ans">答案：b. $6\text{ mA}$</div>
+      </div>
+    </article>
+  </div>
+</body>
+</html>

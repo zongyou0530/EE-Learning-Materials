@@ -69,3 +69,24 @@ mjx-container[display="true"]{
     text-align:left!important;
   }
 }
+
+/* Print-safe textbook equations */
+
+@media print{
+  .math-display,.formula-block,.equation,.formula-box{
+    overflow:visible!important;
+    background:#fff!important;
+    color:#000!important;
+    font-size:10.5pt!important;
+    padding:7pt 4pt!important;
+    margin:8pt 0!important;
+    break-inside:avoid!important;
+    page-break-inside:avoid!important;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  mjx-container[display="true"]{
+    max-width:100%!important;
+    overflow:visible!important;
+  }
+}

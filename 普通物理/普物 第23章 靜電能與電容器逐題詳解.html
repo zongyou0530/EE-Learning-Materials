@@ -311,17 +311,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 \(u_E=\frac{1}{2}\varepsilon_0E^2\geq 0\)。由於電場強度的平方 \(E^2\) 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 \(\int \frac{1}{2}\varepsilon_0E^2\,dV\)，必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -330,7 +330,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -338,14 +338,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -876,17 +876,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -895,7 +895,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -903,14 +903,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -1452,17 +1452,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -1471,7 +1471,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -1479,14 +1479,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -2016,17 +2016,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -2035,7 +2035,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -2043,14 +2043,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -2581,17 +2581,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -2600,7 +2600,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -2608,14 +2608,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -3157,17 +3157,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -3176,7 +3176,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -3184,14 +3184,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -3728,17 +3728,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -3747,7 +3747,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -3755,14 +3755,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -4293,17 +4293,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -4312,7 +4312,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -4320,14 +4320,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>
@@ -4869,17 +4869,17 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 1 題</span><h3 class="prob-title">將兩正點電荷移近至距離 d 所需之功</h3></div>
       <p class="prob-q">兩正點電荷相隔無限遠，是否可能用有限的功把它們移到彼此相距很小的距離 <i>d</i>？</p>
-      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 <i>q</i><sub>1</sub>、<i>q</i><sub>2</sub> 從無窮遠處移至相距 <i>d</i>（<i>d</i> &gt; 0）處，所需外力作功等於系統靜電位能的增加量：</p>
+      <p class="sol-step"><span class="sol-label">觀念解析：</span>將兩正點電荷 \(q_1\)、\(q_2\) 從無窮遠處移至相距 \(d\)（\(d>0\)）處，所需外力作功等於系統靜電位能的增加量：</p>
       <div class="math-display">\[W = \Delta U = \frac{k q_{1} q_{2}}{d}\]</div>
       <p class="sol-step">雖然當 <i>d</i> 很小時 <i>W</i> 會變得非常大，但只要 <i>d</i> 為任何非零的有限距離（<i>d</i> &gt; 0），該作功就是一個有限的數值。只有當 <i>d</i> → 0（兩點電荷完全重合）時，所需的功才會趨近無窮大。</p>
-      <p class="ans">答案：可以。只要距離 <i>d</i> &gt; 0 為有限值（不論多小），所需的功 <i>W</i> = <i>kq</i><sub>1</sub><i>q</i><sub>2</sub>/<i>d</i> 即為有限值。</p>
+      <p class="ans">答案：可以。只要距離 \(d>0\) 為有限值（不論多小），所需的功 \(W=\frac{kq_1q_2}{d}\) 即為有限值。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 2 題</span><h3 class="prob-title">電偶極電場內的總能量是否為零</h3></div>
       <p class="prob-q">電偶極由等量但電性相反的電荷所組成，儲存在其電場內的總能量為零嗎？為什麼？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>儲存在電場中的能量密度為 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> ≥ 0。由於電場強度的平方 <i>E</i><sup>2</sup> 在空間中處處非負（且電偶極周圍空間電場不為零），將能量密度對全空間積分 ∫ \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> d<i>V</i> 必然嚴格大於零。</p>
-      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，<i>U</i><sub>int</sub> = −<i>kq</i><sup>2</sup>/<i>d</i> &lt; 0，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
+      <p class="sol-step"><span class="sol-label">補充說明：</span>若從「將 +<i>q</i> 與 −<i>q</i> 從無窮遠移至相距 <i>d</i>」的交互作用位能來看，\(U_{\mathrm{int}}=-\frac{kq^2}{d}<0\)，這是因為沒計入兩點電荷自身的無限大自能；而實際空間電場本身蘊含的能量密度 \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 永遠是正值，總能量不為零。</p>
       <p class="ans">答案：不為零（為正值）。因為電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 恆大於或等於零，且電偶極周圍存在非零電場，積分全空間後的總能量必大於零。</p>
     </article>
 
@@ -4888,7 +4888,7 @@ window.MathJax = {
       <p class="prob-q">疊加原理是否適用於電場能量密度？也就是當某點的電場強度加倍時，其能量密度是否也加倍？</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>疊加原理僅適用於<strong>線性</strong>物理量（如電場 <b><i>E</i></b> = <b><i>E</i></b><sub>1</sub> + <b><i>E</i></b><sub>2</sub> 與電位 <i>V</i> = <i>V</i><sub>1</sub> + <i>V</i><sub>2</sub>）。電場能量密度 <i>u</i><sub><i>E</i></sub> = \(\frac{1}{2}\)<i>ε</i><sub>0</sub><i>E</i><sup>2</sup> 與電場強度的<strong>平方</strong>成正比，是非線性關係：</p>
       <div class="math-display">\[u_{E, total} = \frac{1}{2}\varepsilon _{0} |\mathbf{E}_{1} + \mathbf{E}_{2}|^{2} = \frac{1}{2}\varepsilon _{0}E_{1}^{2} + \frac{1}{2}\varepsilon _{0}E_{2}^{2} + \varepsilon _{0}(\mathbf{E}_{1} \cdot \mathbf{E}_{2}) \ne u_{E,1} + u_{E,2}\]</div>
-      <p class="sol-step">當電場強度加倍（<i>E</i> → 2<i>E</i>）時，能量密度會變為原來的 2<sup>2</sup> = <strong>4 倍</strong>，而非 2 倍。</p>
+      <p class="sol-step">當電場強度加倍（\(E\to2E\)）時，能量密度會變為原來的 \(2^2=4\) 倍，而非 2 倍。</p>
       <p class="ans">答案：不適用。能量密度與電場平方成正比（<i>u</i><sub><i>E</i></sub> ∝ <i>E</i><sup>2</sup>），當電場加倍時，能量密度變為 4 倍。</p>
     </article>
 
@@ -4896,14 +4896,14 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 4 題</span><h3 class="prob-title">電容是否代表最大電荷容納量</h3></div>
       <p class="prob-q">電容是否代表電容器所能容納的最大電荷，就像水桶的容積代表水桶能容納的最大水量嗎？解釋之。</p>
       <p class="sol-step"><span class="sol-label">觀念解析：</span>水桶容積是固定上限，但理想電容器的電容 <i>C</i> = <i>Q</i>/<i>V</i> 是「<strong>每單位電壓所能儲存的電荷量</strong>」，只要不斷提高外加電壓 <i>V</i>，電荷 <i>Q</i> = <i>CV</i> 理論上可持續增加。</p>
-      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 <i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>，而非單由 <i>C</i> 決定。</p>
-      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（<i>Q</i><sub>max</sub> = <i>C V</i><sub>max</sub>）。</p>
+      <p class="sol-step"><span class="sol-label">實際限制：</span>真實電容器的最大儲電量取決於其「最大工作電壓（崩潰電壓）<i>V</i><sub>max</sub>」，即板間介電質發生介電崩潰的臨界電場，因此最大電荷為 \(Q_{\max}=CV_{\max}\)，而非單由 <i>C</i> 決定。</p>
+      <p class="ans">答案：不是。電容 <i>C</i> = <i>Q</i>/<i>V</i> 代表單位電壓所能儲存的電量；最大儲電量還取決於介電質的崩潰電壓（\(Q_{\max}=CV_{\max}\)）。</p>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 5 題</span><h3 class="prob-title">相同能量下兩倍電容之電壓比較</h3></div>
       <p class="prob-q">兩電容器有相等能量，但其中一個電容為另一個的兩倍。試比較它們的電壓？</p>
-      <p class="sol-step"><span class="sol-label">公式推導：</span>由 <i>U</i> = \(\frac{1}{2}\) <i>C</i><sub>1</sub> <i>V</i><sub>1</sub><sup>2</sup> = \(\frac{1}{2}\) <i>C</i><sub>2</sub> <i>V</i><sub>2</sub><sup>2</sup>，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
+      <p class="sol-step"><span class="sol-label">公式推導：</span>由 \(U=\frac{1}{2}C_1V_1^2=\frac{1}{2}C_2V_2^2\)，已知 <i>C</i><sub>1</sub> = 2<i>C</i><sub>2</sub>：</p>
       <div class="math-display">\[2C_{2} V_{1}^{2} = C_{2} V_{2}^{2} \Rightarrow V_{1} = \frac{V_{2}}{\sqrt{2}} \approx 0.707 V_{2}\]</div>
       <p class="ans">答案：電容為兩倍者的電壓較小，為另一電容器電壓的 1/√2 倍（約 0.707 倍）。</p>
     </article>

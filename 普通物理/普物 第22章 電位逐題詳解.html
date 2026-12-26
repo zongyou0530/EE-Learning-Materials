@@ -673,10 +673,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -775,9 +775,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -796,7 +796,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -909,18 +909,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -1391,10 +1391,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -1493,9 +1493,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -1514,7 +1514,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -1627,18 +1627,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -2120,10 +2120,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -2222,9 +2222,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -2243,7 +2243,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -2356,18 +2356,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -2837,10 +2837,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -2939,9 +2939,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -2960,7 +2960,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -3073,18 +3073,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -3555,10 +3555,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -3657,9 +3657,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -3678,7 +3678,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -3791,18 +3791,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -4284,10 +4284,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -4386,9 +4386,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -4407,7 +4407,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -4520,18 +4520,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -5008,10 +5008,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -5110,9 +5110,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -5131,7 +5131,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -5244,18 +5244,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -5726,10 +5726,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -5828,9 +5828,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -5849,7 +5849,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -5962,18 +5962,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -6455,10 +6455,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -6557,9 +6557,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -6578,7 +6578,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -6691,18 +6691,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -7183,10 +7183,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -7285,9 +7285,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -7306,7 +7306,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -7419,18 +7419,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -7901,10 +7901,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -8003,9 +8003,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -8024,7 +8024,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -8137,18 +8137,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -8630,10 +8630,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -8732,9 +8732,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -8753,7 +8753,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -8866,18 +8866,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -9347,10 +9347,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -9449,9 +9449,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -9470,7 +9470,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -9583,18 +9583,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -10065,10 +10065,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -10167,9 +10167,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -10188,7 +10188,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -10301,18 +10301,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -10794,10 +10794,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -10896,9 +10896,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -10917,7 +10917,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -11030,18 +11030,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -11518,10 +11518,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -11620,9 +11620,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -11641,7 +11641,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -11754,18 +11754,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -12236,10 +12236,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -12338,9 +12338,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -12359,7 +12359,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -12472,18 +12472,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -12965,10 +12965,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -13067,9 +13067,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -13088,7 +13088,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -13201,18 +13201,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -13694,10 +13694,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -13796,9 +13796,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -13817,7 +13817,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -13930,18 +13930,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -14412,10 +14412,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -14514,9 +14514,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -14535,7 +14535,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -14648,18 +14648,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -15141,10 +15141,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -15243,9 +15243,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -15264,7 +15264,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -15377,18 +15377,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -15858,10 +15858,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -15960,9 +15960,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -15981,7 +15981,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -16094,18 +16094,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -16576,10 +16576,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -16678,9 +16678,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -16699,7 +16699,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -16812,18 +16812,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -17305,10 +17305,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -17407,9 +17407,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -17428,7 +17428,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -17541,18 +17541,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -18029,10 +18029,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -18131,9 +18131,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -18152,7 +18152,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -18265,18 +18265,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -18747,10 +18747,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -18849,9 +18849,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -18870,7 +18870,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -18983,18 +18983,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -19476,10 +19476,10 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 29 題</span><h3 class="prob-title">薄球殼中心電位與 2R 處電位之關係</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 <i>V</i><sub>2<i>R</i></sub>，則中心電位是多少？</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，<i>V</i><sub>2<i>R</i></sub> = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
+      <p class="prob-q">半徑為 <i>R</i> 的薄球殼帶有均勻分布在其表面的正電荷 <i>Q</i>。如果距殼中心 2<i>R</i> 的電位（相對於無限大）為 \(V_{2R}\)，則中心電位是多少？</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>球殼外部（<i>r</i> ≥ <i>R</i>）電位為 <i>V</i>(<i>r</i>) = <i>kQ</i>/<i>r</i>，故在 <i>r</i> = 2<i>R</i> 處，\(V_{2R}\) = <i>kQ</i> / (2<i>R</i>)。而球殼內部電場為零，中心電位等於表面電位：</p>
       <div class="math-display">\[V(0) = V(R) = \frac{kQ}{R} = 2 \times (\frac{kQ}{2R}) = 2V_{2R}\]</div>
-      <p class="ans">答案：2<i>V</i><sub>2<i>R</i></sub></p>
+      <p class="ans">答案：2\(V_{2R}\)</p>
     </article>
 
     <article class="prob">
@@ -19578,9 +19578,9 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 37 題</span><h3 class="prob-title">徑向線性電位對應之電場大小與方向</h3></div>
       <p class="prob-q">在某區域內的電位為 <i>V</i> = −\(V_{0}\) (<i>r</i>/<i>R</i>)，其中 \(V_{0}\) 和 <i>R</i> 為常數，<i>r</i> 為與原點的徑向距離，求此區域內電場之大小與方向的關係式。</p>
-      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 <b><i>r</i></b><sub>unit</sub>：</p>
+      <p class="sol-step"><span class="sol-label">推導：</span>因電位僅為徑向距離 <i>r</i> 的函數，電場必沿徑向 \(\mathbf{r}_{\mathrm{unit}}\)：</p>
       <div class="math-display">\[\mathbf{E} = -\frac{dV}{dr} \mathbf{r}_{unit} = -\frac{d}{dr} (-V_{0} \frac{r}{R}) \mathbf{r}_{unit} = \frac{V_{0}}{R} \mathbf{r}_{unit}\]</div>
-      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +<b><i>r</i></b><sub>unit</sub> 方向，若 \(V_{0}\) &gt; 0）。</p>
+      <p class="ans">答案：電場大小為定值 \(V_{0}\) / <i>R</i>，方向為徑向向外（沿 +\(\mathbf{r}_{\mathrm{unit}}\) 方向，若 \(V_{0}\) &gt; 0）。</p>
     </article>
 
     <article class="prob">
@@ -19599,7 +19599,7 @@ window.MathJax = {
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 39 題 [CH]</span><h3 class="prob-title">非均勻帶電球體表面與中心的電位差</h3></div>
-      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) (<i>r</i>/<i>R</i>)<sup>2</sup> <b><i>r</i></b><sub>unit</sub>，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
+      <p class="prob-q">半徑為 <i>R</i> 的球帶有不均勻但呈球狀對稱的體電荷密度，其在球體內所產生的電場為 <b><i>E</i></b> = \(E_{0}\) \((r/R)^{2}\) \(\mathbf{r}_{\mathrm{unit}}\)，其中 \(E_{0}\) 為常數，試計算球體表面和中心之間的電位差。</p>
       <div class="math-display">\[V(R) - V(0) = -\int _{0}^{R} E_{0} (\frac{r}{R})^{2} dr = -\frac{E_{0}}{R^{2}} [ \frac{r^{3}}{3} ]_{0}^{R} = -\frac{E_{0} R}{3}\]</div>
       <p class="sol-step">中心電位較表面高出 \(E_{0}\)<i>R</i>/3，即 |Δ<i>V</i>| = \(E_{0}\)<i>R</i>/3（或 <i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i>/3）。</p>
       <p class="ans">答案：<i>V</i>(<i>R</i>) − <i>V</i>(0) = −\(E_{0}\)<i>R</i> / 3（電位差大小為 \(E_{0}\)<i>R</i> / 3）</p>
@@ -19712,18 +19712,18 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = \(\int_{0}^{a}\) \(σ_{0}\)(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) \(πσ_{0}\)\(a^{2}\)。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+\(u^{2}\)) ≈ 1 + \(\frac{1}{2}\)\(u^{2}\)、ln(1 + <i>u</i> + \(\frac{1}{2}\)\(u^{2}\)) ≈ <i>u</i> − \(u^{3}\)/6 與 <i>u</i>(1 + \(u^{2}\))<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)\(u^{3}\)：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 45 題 [CH]</span><h3 class="prob-title">非均勻線電荷軸線上的電位與遠場驗證</h3></div>
-      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) (<i>x</i>/<i>L</i>)<sup>2</sup>，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
+      <p class="prob-q">某線電荷沿著 <i>x</i> 軸從 −<i>L</i>/2 延伸到 <i>L</i>/2，其線電荷密度為 <i>λ</i> = \(λ_{0}\) \((x/L)^{2}\)，且 \(λ_{0}\) 為常數。(a) 求 <i>x</i> 軸上 <i>x</i> &gt; <i>L</i>/2 時的電位關係式；(b) 驗證當 <i>x</i> ≫ <i>L</i> 時此結果是否會簡化成所預期的結果。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位：</span>取線上座標 <i>x</i>' ∈ [−<i>L</i>/2, <i>L</i>/2]，至場點 <i>x</i> 的距離為 (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + \(x^{2}\) / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> \(λ_{0}\)(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = \(\int_{−L/2}^{L/2}\) \(λ_{0}\)\((x'/L)^{2}\) d<i>x</i>' = \(λ_{0}\)<i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)\(u^{3}\)：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 

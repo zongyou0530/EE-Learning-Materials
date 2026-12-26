@@ -18,34 +18,41 @@ article,.problem,.prob,.question-card,.problem-card,.qcard,.card{border-color:va
 @media(max-width:640px){body{font-size:15px!important}main,.container{max-width:100%}article,.problem,.prob,.question-card,.problem-card,.qcard,.card{padding:15px!important}table{display:block;overflow-x:auto;white-space:normal}h1{font-size:clamp(27px,8vw,36px)}}
 @media print{body{background:#fff!important}a{color:inherit}article,.problem,.prob,.question-card,.problem-card,.qcard,.card{box-shadow:none!important;break-inside:avoid}}
 
-/* Unified textbook-style mathematics */
-.eq,.formula-block,.math-display{
+
+/* Textbook mathematics system — match the CH22–23 formula reference */
+.eq,.formula-block,.math-display,.equation,.formula-box{
   font-family:"Cambria Math","STIX Two Math","Latin Modern Math","Noto Serif TC",serif!important;
   font-size:1.08rem!important;
-  line-height:1.9!important;
+  line-height:1.95!important;
   letter-spacing:0!important;
-  color:#182b3a!important;
+  color:#172b3a!important;
   text-align:center!important;
+  white-space:normal!important;
   overflow-x:auto!important;
   overflow-y:hidden!important;
-  white-space:normal!important;
-  padding:16px 18px!important;
-  margin:18px 0 22px!important;
+  padding:15px 18px!important;
+  margin:17px 0 21px!important;
   border:1px solid #dce3e7!important;
   border-left:1px solid #dce3e7!important;
-  border-radius:5px!important;
+  border-radius:4px!important;
   background:#f7f9fa!important;
   -webkit-overflow-scrolling:touch;
 }
 .eq .frac,.formula-block .frac{
   font-size:1em!important;
   line-height:1.15!important;
+  margin:0 .16em!important;
 }
-.eq sup,.eq sub,.formula-block sup,.formula-block sub{
-  line-height:0;
+.eq .frac .num,.formula-block .frac .num{
+  border-bottom:1px solid currentColor!important;
+  padding:0 .18em .08em!important;
 }
+.eq .frac .den,.formula-block .frac .den{
+  padding:.08em .18em 0!important;
+}
+.eq sup,.eq sub,.formula-block sup,.formula-block sub{line-height:0}
 mjx-container{
-  color:#182b3a!important;
+  color:#172b3a!important;
   max-width:100%;
 }
 mjx-container[display="true"]{
@@ -55,16 +62,10 @@ mjx-container[display="true"]{
   overflow-y:hidden!important;
   padding:2px 0 6px;
 }
-mjx-container:not([display="true"]){
-  margin:0 .08em;
-}
-.math-display{
-  text-align:center!important;
-}
 @media(max-width:640px){
-  .eq,.formula-block,.math-display{
+  .eq,.formula-block,.math-display,.equation,.formula-box{
     font-size:1rem!important;
-    padding:13px 12px!important;
+    padding:12px 11px!important;
     text-align:left!important;
   }
 }

@@ -160,7 +160,21 @@
       header h1 { font-size: 1.5rem; }
     }
   </style>
-<link rel="stylesheet" href="../assets/study-design.css"></head>
+<link rel="stylesheet" href="../assets/study-design.css"><script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\\\(', '\\\\)']],
+    displayMath: [['\\\\[', '\\\\]']],
+    processEscapes: true
+  },
+  options: {
+    skipHtmlTags: ['script','noscript','style','textarea','pre','code']
+  },
+  chtml: { scale: 1.02 }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
 <body>
   <div class="container">
     <header>

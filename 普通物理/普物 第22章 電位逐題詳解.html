@@ -422,7 +422,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -658,7 +658,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -683,7 +683,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -905,11 +905,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -920,7 +920,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -1140,7 +1140,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -1376,7 +1376,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -1401,7 +1401,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -1623,11 +1623,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -1638,7 +1638,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -1869,7 +1869,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -2105,7 +2105,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -2130,7 +2130,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -2352,11 +2352,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -2367,7 +2367,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -2586,7 +2586,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -2822,7 +2822,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -2847,7 +2847,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -3069,11 +3069,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -3084,7 +3084,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -3304,7 +3304,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -3540,7 +3540,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -3565,7 +3565,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -3787,11 +3787,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -3802,7 +3802,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -4033,7 +4033,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -4269,7 +4269,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -4294,7 +4294,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -4516,11 +4516,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -4531,7 +4531,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -4757,7 +4757,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -4993,7 +4993,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -5018,7 +5018,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -5240,11 +5240,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -5255,7 +5255,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -5475,7 +5475,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -5711,7 +5711,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -5736,7 +5736,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -5958,11 +5958,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -5973,7 +5973,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 
@@ -6204,7 +6204,7 @@ window.MathJax = {
       <p class="sol-step"><span class="sol-label">已知條件：</span>半徑 <i>R</i> = 3.5 cm / 2 = 1.75 cm = 0.0175 m，電荷 <i>Q</i> = 0.86 μC = 8.6 × 10<sup>−7</sup> C。</p>
       <p class="sol-step"><span class="sol-label">(a) 金屬球表面的電位：</span></p>
       <div class="math-display">\[V = \frac{kQ}{R} = \frac{(8.99 \times 10^{9} N\cdot m^{2}/C^{2})(8.6 \times 10^{-7} C)}{0.0175 m} = 4.418 \times 10^{5} V \approx 442 kV\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \frac{1}{2}<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠處的質子速率：</span>由能量守恆定律，質子於球面（動能 0，電位能 <i>eV</i>）移動至無窮遠處（電位能 0，動能 \(\frac{1}{2}\)<i>m</i><sub>p</sub><i>v</i><sup>2</sup>）：</p>
       <div class="math-display">\[\frac{1}{2} m_{p} v^{2} = e V \Rightarrow v = \sqrt{2eV / m_{p}} = \sqrt{ 2 \times (1.602 \times 10^{-19} C) \times (4.418 \times 10^{5} V) / (1.673 \times 10^{-27} kg) } = 9.20 \times 10^{6} m/s\]</div>
       <p class="ans">答案：(a) 442 kV（或 4.4 × 10<sup>5</sup> V）；(b) 9.2 × 10<sup>6</sup> m/s</p>
     </article>
@@ -6440,7 +6440,7 @@ window.MathJax = {
     <article class="prob">
       <div class="prob-head"><span class="prob-num">第 27 題</span><h3 class="prob-title">由加速後速率比較計算第二物體之電荷</h3></div>
       <p class="prob-q">有一質量為 5.0 g 的物體帶有 3.8 μC 的電量，它從靜止受電場加速通過一個電位差 <i>V</i> 時其速率為 <i>v</i>。如果質量為 2.0 g 的物體在同樣的條件下加速可得兩倍的速率，則此物體所攜帶的電荷為何？</p>
-      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\frac{1}{2} <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
+      <p class="sol-step"><span class="sol-label">能量守恆關係：</span>\(\frac{1}{2}\) <i>m v</i><sup>2</sup> = <i>q V</i>。因為兩者通過相同電位差 <i>V</i>，故 <i>q</i> ∝ <i>m v</i><sup>2</sup>。</p>
       <div class="math-display">\[\frac{q_{2}}{q_{1}} = \frac{m_{2} v_{2}^{2}}{m_{1} v_{1}^{2}} = (\frac{2.0 g}{5.0 g}) \times (2)^{2} = 0.4 \times 4 = 1.6 q_{2} = 1.6 \times 3.8 \mu C = 6.08 \mu C \approx 6.1 \mu C\]</div>
       <p class="ans">答案：6.1 μC</p>
     </article>
@@ -6465,7 +6465,7 @@ window.MathJax = {
       <div class="prob-head"><span class="prob-num">第 30 題</span><h3 class="prob-title">由線性電場 <b><i>E</i></b> = ax <b><i>i</i></b> 求電位函數</h3></div>
       <p class="prob-q">某電場為 <b><i>E</i></b> = <i>ax <b><i>i</i></b></i>，其中 <i>a</i> 為常數，且在 <i>x</i> = 0 處 <i>V</i> = 0，求出其電位為何？以位置的函數表示之。</p>
       <div class="math-display">\[V(x) - V(0) = -\int _{0}^{x} (ax' \mathbf{i}) \cdot (dx' \mathbf{i}) = -a [ \frac{1}{2}x'^{2} ]_{0}^{x} = -\frac{1}{2} ax^{2}\]</div>
-      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\frac{1}{2} <i>ax</i><sup>2</sup></p>
+      <p class="ans">答案：<i>V</i>(<i>x</i>) = −\(\frac{1}{2}\) <i>ax</i><sup>2</sup></p>
     </article>
 
     <article class="prob">
@@ -6687,11 +6687,11 @@ window.MathJax = {
       <p class="prob-q">半徑為 <i>a</i> 的圓盤帶有不均勻的表面電荷密度 <i>σ</i> = <i>σ</i><sub>0</sub> (<i>r</i>/<i>a</i>)，其中 <i>σ</i><sub>0</sub> 為常數。(a) 求圓盤中心軸上任一點 <i>x</i> 的電位；(b) 求中心軸上電場；(c) 證明當 <i>x</i> ≫ <i>a</i> 時簡化為點電荷電場。</p>
       <p class="sol-step"><span class="sol-label">(a) 積分求電位（設 <i>x</i> &gt; 0，一般情況以 |<i>x</i>| 代入）：</span>微圓環電荷 d<i>q</i> = <i>σ</i>(<i>r</i>) (2<i>πr</i> d<i>r</i>) = (2<i>πσ</i><sub>0</sub>/<i>a</i>) <i>r</i><sup>2</sup> d<i>r</i>。</p>
       <div class="math-display">\[V(x) = \frac{2\pi kσ_{0}}{a} \int _{0}^{a} \frac{r^{2} dr}{\sqrt{r^{2} + x^{2}}}\]</div>
-      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \frac{1}{2}<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \frac{1}{2}<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
+      <p class="sol-step">查積分表 ∫ <i>r</i><sup>2</sup> / √(<i>r</i><sup>2</sup> + <i>x</i><sup>2</sup>) d<i>r</i> = \(\frac{1}{2}\)<i>r</i>√(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>) − \(\frac{1}{2}\)<i>x</i><sup>2</sup> ln(<i>r</i> + √(<i>r</i><sup>2</sup>+<i>x</i><sup>2</sup>))，代入上下限 0 與 <i>a</i>：</p>
       <div class="math-display">\[V(x) = \frac{\pi kσ_{0}}{a} [ a\sqrt{a^{2} + x^{2}} - x^{2} ln(\frac{a + \sqrt{a^{2} + x^{2}}}{|x|}) ]\]</div>
       <p class="sol-step"><span class="sol-label">(b) 對 <i>x</i> 取負導數求軸上電場（對 <i>x</i> &gt; 0）：</span></p>
       <div class="math-display">\[E_{x} = -\frac{dV}{dx} = \frac{2\pi kσ_{0}}{a} [ x ln(\frac{a + \sqrt{a^{2} + x^{2}}}{x}) - \frac{ax}{\sqrt{a^{2} + x^{2}}} ]\]</div>
-      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \frac{2}{3} <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \frac{1}{2}<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \frac{1}{2}<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \frac{1}{2}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(c) 遠場極限（<i>x</i> ≫ <i>a</i>）：</span>先求總電荷 <i>Q</i> = ∫<sub>0</sub><sup><i>a</i></sup> <i>σ</i><sub>0</sub>(<i>r</i>/<i>a</i>)(2<i>πr</i> d<i>r</i>) = \(\frac{2}{3}\) <i>πσ</i><sub>0</sub><i>a</i><sup>2</sup>。令 <i>u</i> = <i>a</i>/<i>x</i> ≪ 1，利用 √(1+<i>u</i><sup>2</sup>) ≈ 1 + \(\frac{1}{2}\)<i>u</i><sup>2</sup>、ln(1 + <i>u</i> + \(\frac{1}{2}\)<i>u</i><sup>2</sup>) ≈ <i>u</i> − <i>u</i><sup>3</sup>/6 與 <i>u</i>(1 + <i>u</i><sup>2</sup>)<sup>−1/2</sup> ≈ <i>u</i> − \(\frac{1}{2}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[E_{x} \approx \frac{2\pi kσ_{0}x}{a} [ (u - \frac{u^{3}}{6}) - (u - \frac{u^{3}}{2}) ] = \frac{2\pi kσ_{0}x}{a} \cdot \frac{a^{3}}{3x^{3}} = \frac{k (\frac{2}{3}\pi σ_{0}a^{2})}{x^{2}} = \frac{kQ}{x^{2}} \text{（簡化為點電荷電場，得證）}\]</div>
     </article>
 
@@ -6702,7 +6702,7 @@ window.MathJax = {
       <div class="math-display">\[V(x) = \int _{-L/2}^{L/2} \frac{k λ_{0} (x'/L)^{2}}{x - x'} dx'\]</div>
       <p class="sol-step">令多項式除法 <i>x</i>'<sup>2</sup> / (<i>x</i> − <i>x</i>') = −<i>x</i>' − <i>x</i> + <i>x</i><sup>2</sup> / (<i>x</i> − <i>x</i>')：</p>
       <div class="math-display">\[V(x) = \frac{kλ_{0}}{L^{2}} [ -\frac{1}{2}x'^{2} - x x' - x^{2} ln(x - x') ]_{-L/2}^{L/2} = \frac{kλ_{0}}{L^{2}} [ -x L + x^{2} ln(\frac{2x + L}{2x - L}) ]\]</div>
-      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \frac{2}{3}<i>u</i><sup>3</sup>：</p>
+      <p class="sol-step"><span class="sol-label">(b) 遠場極限（<i>x</i> ≫ <i>L</i>）：</span>先算總電荷 <i>Q</i> = ∫<sub>−<i>L</i>/2</sub><sup><i>L</i>/2</sup> <i>λ</i><sub>0</sub>(<i>x</i>'/<i>L</i>)<sup>2</sup> d<i>x</i>' = <i>λ</i><sub>0</sub><i>L</i>/12。令 <i>u</i> = <i>L</i>/(2<i>x</i>) ≪ 1，展開 ln[(1+<i>u</i>)/(1−<i>u</i>)] ≈ 2<i>u</i> + \(\frac{2}{3}\)<i>u</i><sup>3</sup>：</p>
       <div class="math-display">\[V(x) \approx \frac{kλ_{0}}{L^{2}} [ -xL + x^{2} (2\cdot \frac{L}{2x} + \frac{2}{3}\cdot \frac{L^{3}}{8x^{3}}) ] = \frac{kλ_{0}}{L^{2}} \cdot \frac{L^{3}}{12x} = \frac{k(λ_{0}L/12)}{x} = \frac{kQ}{x} \text{（確實簡化為點電荷電位）}\]</div>
     </article>
 

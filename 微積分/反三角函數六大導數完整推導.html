@@ -5,9 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="反三角函數六大導數完整推導與象限判斷">
 <title>反三角函數｜六大導數完整推導</title>
+<link rel="stylesheet" href="../assets/study-design.css">
 <style>
-:root{color-scheme:dark;--bg:#090e18;--panel:#121d2d;--line:#2a3b53;--text:#edf3fc;--muted:#a2b1c5;--blue:#91c2ff;--cyan:#79e0dc;--gold:#f2ca80;--green:#91e2b2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a2b48,transparent 38%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.85}.wrap{width:min(920px,92%);margin:auto}header{padding:55px 0 30px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--cyan);letter-spacing:3px;font-size:12px;font-weight:800}h1{font-size:clamp(30px,7vw,46px);line-height:1.3;margin:14px 0}.muted{color:var(--muted)}nav{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0}nav a{color:var(--blue);text-decoration:none;border:1px solid var(--line);padding:5px 11px;border-radius:8px;font-size:13px}section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(17px,4vw,26px);margin:20px 0;scroll-margin-top:12px}h2{font-size:22px;margin:0 0 14px}h3{color:var(--blue);font-size:16px;margin-top:23px}.step{margin:19px 0}.step b{color:var(--cyan)}.formula{background:#091321;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:11px 0;text-align:center;overflow-wrap:anywhere;font-family:"Times New Roman",serif;font-size:clamp(16px,4vw,20px);line-height:1.8}.result{background:#142b25;border:1px solid #376b53;border-radius:12px;padding:15px;margin-top:20px}.result small{display:block;color:var(--green);font-weight:800;letter-spacing:2px}.result .formula{border:0;background:transparent;font-weight:bold;font-size:20px}.note{background:#292318;border-left:3px solid var(--gold);padding:12px 15px;margin:15px 0;border-radius:5px}.info{background:#14243a;border-left:3px solid var(--blue);padding:12px 15px;margin:15px 0}table{width:100%;border-collapse:collapse;font-size:14px;margin-top:14px}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--cyan)}details{background:#0c1625;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}summary{cursor:pointer;color:var(--blue);font-weight:bold}footer{text-align:center;color:var(--muted);padding:30px 0;font-size:12px}@media(max-width:560px){table{font-size:12px}td,th{padding:8px 5px}nav{gap:6px}nav a{font-size:12px}}@media print{body{background:white;color:#111}section{background:white;border-color:#bbb;break-inside:avoid}.formula{background:#f4f4f4;color:#111}.muted{color:#444}nav{display:none}}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto;padding:34px 0 70px}
+header{padding:58px 0 38px;border-bottom:1px solid var(--line);text-align:left}
+.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.35;margin:14px 0;color:var(--ink);letter-spacing:.025em}
+.muted{color:var(--muted)}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0 8px}
+nav a{color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--paper);padding:5px 11px;border-radius:3px;font-size:13px;transition:background .2s,border-color .2s}
+nav a:hover{background:var(--accent-soft);border-color:var(--accent)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:clamp(18px,4vw,28px);margin:22px 0;scroll-margin-top:16px;box-shadow:0 2px 8px rgba(0,0,0,.025)}
+h2{font-size:22px;color:var(--ink);margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+h3{color:var(--accent);font-size:16px;margin-top:24px}
+.step{margin:20px 0}
+.step b{color:var(--accent)}
+.formula{background:#f2f3ef;border:1px solid var(--line);border-radius:4px;padding:13px 15px;margin:12px 0;text-align:center;overflow-x:auto;font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-size:clamp(16px,3.8vw,20px);line-height:1.9;color:#172b3a;-webkit-overflow-scrolling:touch}
+.result{background:var(--accent-soft);border:1px solid #d4e1de;border-left:4px solid var(--accent);border-radius:3px;padding:16px;margin-top:20px}
+.result small{display:block;color:var(--accent);font-weight:700;letter-spacing:.15em}
+.result .formula{background:transparent;border:0;padding:8px 0;margin:5px 0;font-weight:700;color:var(--ink);font-size:clamp(18px,4vw,22px)}
+.note{background:#f7f1e8;border-left:3px solid var(--warm);padding:12px 15px;margin:15px 0;border-radius:0 3px 3px 0}
+.info{background:#f1f5f5;border-left:3px solid var(--accent);padding:12px 15px;margin:15px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:14px}
+td,th{text-align:left;padding:10px 9px;border:1px solid var(--line);vertical-align:top}
+th{color:var(--accent);background:var(--accent-soft)}
+details{background:#fffefa;border:1px solid var(--line);border-radius:4px;padding:13px 15px;margin:10px 0}
+summary{cursor:pointer;color:var(--accent);font-weight:700}
+footer{text-align:center;color:var(--muted);padding:28px 0;font-size:12px;border-top:1px solid var(--line);margin-top:38px;letter-spacing:.04em}
+@media(max-width:600px){.wrap{width:calc(100% - 26px);padding:22px 0 48px}header{padding:38px 0 26px}nav{gap:6px}nav a{font-size:12px;padding:5px 8px}table{font-size:12px}td,th{padding:8px 6px}section{padding:17px 14px}.formula{text-align:left;padding:11px 10px}}
+@media print{nav{display:none}body{background:#fff!important}section{box-shadow:none;break-inside:avoid}.formula{background:#f4f4f4!important}}
 </style>
 </head>
 <body><div class="wrap">

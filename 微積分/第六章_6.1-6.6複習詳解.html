@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="微積分第六章 6.1–6.6 觀念、是非題與複習習題完整詳解。">
+<title>第六章 6.1–6.6｜微積分｜EE Learning Materials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/study-design.css">
+<script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\\\(','\\\\)']],displayMath:[['\\\\[','\\\\]']],processEscapes:true},chtml:{matchFontHeight:false},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+:root{--chapter-accent:#315f70}
+.page{width:min(960px,calc(100% - 36px));margin:auto;padding:26px 0 90px}
+.topline{display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:13px;color:var(--muted)}
+.topline a{text-decoration:none}
+.hero{padding:54px 0 32px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.2em;color:var(--accent);font-family:Arial,sans-serif}
+h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
+.lead{color:var(--muted);margin:0}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid var(--line);padding:5px 10px;font-size:12px;color:var(--muted);border-radius:99px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tools button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 14px;border-radius:4px;font:inherit;font-size:13px;cursor:pointer}
+.tools button:hover{border-color:var(--accent);color:var(--accent)}
+.legend{background:var(--accent-soft);padding:13px 16px;margin:22px 0;border-left:3px solid var(--accent);font-size:14px}
+#content{background:var(--paper);border:1px solid var(--line);padding:clamp(18px,4vw,42px);margin-top:22px}
+#content h2{font-size:25px;margin:42px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+#content h3{font-size:20px;margin:34px 0 15px}
+#content h4{font-size:17px;margin:28px 0 12px}
+#content h4:has(+p){margin-bottom:12px}
+#content p,#content li{line-height:2}
+#content li{padding-left:2px;margin:4px 0}
+#content blockquote{margin:20px 0;padding:14px 18px;background:#f2f4f1;border-left:3px solid var(--warm);color:#4d5558}
+#content hr{border:0;border-top:1px solid var(--line);margin:34px 0}
+#content strong{font-weight:700}
+#content h4:contains("⭐"){color:var(--accent)}
+.star{color:#b27a28}
+#content h4{scroll-margin-top:18px}
+#content mjx-container[display="true"]{margin:1.1em 0!important}
+.footer{margin-top:28px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:640px){.page{width:calc(100% - 22px);padding-top:18px}.hero{padding-top:38px}#content{padding:16px 14px}#content h2{font-size:22px}#content h3{font-size:19px}#content h4{font-size:16px}}
+@media print{.topline,.tools{display:none}.page{width:100%;padding:0}#content{border:0;padding:0}}
+</style>
+</head>
+<body>
+<main class="page">
+<nav class="topline"><a href="./index.html">← 微積分章節索引</a><a href="../index.html">EE Learning Materials</a></nav>
+<header class="hero">
+<div class="eyebrow">CALCULUS · CHAPTER 06 · 6.1—6.6</div>
+<h1>第六章複習詳解</h1>
+<p class="lead">反函數、指數與對數、自然成長、反三角函數、微分與積分應用</p>
+<div class="meta"><span class="pill">觀念問題</span><span class="pill">是非題</span><span class="pill">複習習題</span><span class="pill">逐步推導</span></div>
+</header>
+<div class="legend"><strong>⭐ 考前優先題</strong>：優先掌握常考觀念、關鍵公式與可延伸成多種題型的計算方法。其餘題目仍建議完整練習。</div>
+<div class="tools"><button onclick="document.querySelectorAll('#content h2,#content h3,#content h4').forEach(x=>x.hidden=false)">顯示全部內容</button><button onclick="window.print()">列印／另存 PDF</button><button onclick="window.scrollTo({top:0,behavior:'smooth'})">回到頂端 ↑</button></div>
+<article id="content">教材載入中…</article>
+<p class="footer">EE Learning Materials · Calculus · Chapter 06</p>
+</main>
+<script id="markdown-source" type="text/plain">> **資料完整性提醒**：原始內容中，複習習題第 1 題所需的函數圖形未附上；第 29 題兩處區間文字也有缺漏（平均值計算使用 \([1,5]\)，但極值題原文區間空白）。本頁保留原始資料，不自行補造圖形或題目條件。
+
+以下為中文課本第 6 章複習（第 341–343 頁）中，屬於 **6.1～6.6 範圍**的**觀念問題（Concept Check）**、**是非題（True-False Quiz）**與**複習習題（Exercises）**完整詳解，全程保留精確值（\(\ln\)、\(e\)、分數與 \(\tan^{-1}\)）並逐步推導。
+
+---
+
+### 一、 觀念問題（Concept Check）
+
+*（已排除第 4 題雙曲函數、第 5(h)–(m) 題雙曲導數，以及第 8–9 題羅必達法則與不定型。）*
+
+#### ⭐ **第 1 題（6.1 反函數）**
+* **(a) 什麼是一對一函數？如何使用圖形來判斷函數是不是一對一？**
+  * **定義**：若一個函數 \(f\) 永遠不會重複取到相同的函數值，也就是對任意 \(x_1 \neq x_2\)，恆有 \(f(x_1) \neq f(x_2)\)，則稱 \(f\) 為一對一函數（每個輸出值至多只有一個對應的輸入值）。
+  * **圖形判斷（水平線判別法）**：若且唯若**沒有任何一條水平線與函數的圖形相交超過一點**（至多只交於一點），該函數就是一對一函數。
+
+* **(b) 如果函數 \(f\) 是一對一函數，如何定義它的反函數 \(f^{-1}\)？如何由 \(f\) 的圖形得到 \(f^{-1}\) 的圖形？**
+  * **定義**：設 \(f\) 的定義域為 \(A\)、值域為 \(B\)，則其反函數 \(f^{-1}\) 的定義域為 \(B\)、值域為 \(A\)，且對所有 \(y \in B\) 滿足：
+    \[f^{-1}(y) = x \iff f(x) = y\]
+  * **圖形關係**：將 \(f\) 的圖形以直線 **\(y = x\)** 為對稱軸作對稱反射（反映射），即可得到 \(f^{-1}\) 的圖形。
+
+* **(c) 如果 \(f\) 是一對一函數且 \(f'(f^{-1}(a)) \neq 0\)，寫出 \((f^{-1})'(a)\) 的一個公式。**
+  \[(f^{-1})'(a) = \frac{1}{f'(f^{-1}(a))}\]
+
+---
+
+#### ⭐ **第 2 題（6.2–6.4 指數與對數函數）**
+* **(a) 自然指數 \(f(x) = e^x\) 的定義域和值域為何？**
+  * **定義域**：\(\mathbb{R}\)（即 \((-\infty, \infty)\)）。
+  * **值域**：\((0, \infty)\)。
+
+* **(b) 自然對數 \(g(x) = \ln x\) 的定義域和值域為何？**
+  * **定義域**：\((0, \infty)\)。
+  * **值域**：\(\mathbb{R}\)（即 \((-\infty, \infty)\)）。
+
+* **(c) 函數 \(f(x) = e^x\) 和 \(g(x) = \ln x\) 之間有何關聯？**
+  它們**互為反函數**，滿足消去方程式：\(\ln(e^x) = x\)（對所有實數 \(x\) 成立），以及 \(e^{\ln x} = x\)（對 \(x > 0\) 成立）。
+
+* **(d) 這兩個函數的圖形之間有何關聯？在同一個坐標系中描繪它們的圖形。**
+  * **圖形關聯**：\(y = e^x\) 與 \(y = \ln x\) 的圖形對稱於直線 **\(y = x\)**。
+  * **描繪重點**：
+    * \(y = e^x\) 通過 \((0, 1)\) 與 \((1, e)\)，由左至右遞增且凹口向上，以 \(x\) 軸（\(y = 0\)）為水平漸近線（\(x \to -\infty\) 時趨近於 \(0\)）。
+    * \(y = \ln x\) 通過 \((1, 0)\) 與 \((e, 1)\)，在 \((0, \infty)\) 上遞增且凹口向下，以 \(y\) 軸（\(x = 0\)）為垂直漸近線（\(x \to 0^+\) 時趨近於 \(-\infty\)）。
+
+* **(e) 如果 \(b\) 是正數且 \(b \neq 1\)，試寫下一個以 \(\ln x\) 表示 \(\log_b x\) 的算式。**
+  由換底公式可得：
+  \[\log_b x = \frac{\ln x}{\ln b}\]
+
+---
+
+#### **第 3 題（6.6 反三角函數）**
+* **(a) 如何定義反正弦函數 \(f(x) = \sin^{-1} x\)？它的定義域和值域為何？**
+  * **定義**：它是將 \(\sin x\) 限制在 \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) 上所得的反函數，即：
+    \[\sin^{-1} x = y \iff \sin y = x \quad \text{且} \quad -\frac{\pi}{2} \le y \le \frac{\pi}{2}\]
+  * **定義域**：\([-1, 1]\)；**值域**：\(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)。
+
+* **(b) 如何定義反餘弦函數 \(f(x) = \cos^{-1} x\)？它的定義域和值域為何？**
+  * **定義**：它是將 \(\cos x\) 限制在 \([0, \pi]\) 上所得的反函數，即：
+    \[\cos^{-1} x = y \iff \cos y = x \quad \text{且} \quad 0 \le y \le \pi\]
+  * **定義域**：\([-1, 1]\)；**值域**：\([0, \pi]\)。
+
+* **(c) 如何定義反正切函數 \(f(x) = \tan^{-1} x\)？它的定義域和值域為何？試描繪它的圖形。**
+  * **定義**：它是將 \(\tan x\) 限制在開區間 \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) 上所得的反函數，即：
+    \[\tan^{-1} x = y \iff \tan y = x \quad \text{且} \quad -\frac{\pi}{2} < y < \frac{\pi}{2}\]
+  * **定義域**：\(\mathbb{R}\)（即 \((-\infty, \infty)\)）；**值域**：\(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)。
+  * **描繪重點**：圖形過原點 \((0, 0)\) 且在 \(\mathbb{R}\) 上嚴格遞增，在 \(x < 0\) 時凹口向上、在 \(x > 0\) 時凹口向下，並有兩條水平漸近線 **\(y = \frac{\pi}{2}\)**（當 \(x \to \infty\)）與 **\(y = -\frac{\pi}{2}\)**（當 \(x \to -\infty\)）。
+
+---
+
+#### ⭐ **第 5 題（6.2–6.4、6.6 導數公式）**
+* **(a)** \(\frac{d}{dx}(e^x) = e^x\)
+* **(b)** \(\frac{d}{dx}(b^x) = b^x \ln b\)
+* **(c)** \(\frac{d}{dx}(\ln x) = \frac{1}{x}\)（\(x > 0\)）
+* **(d)** \(\frac{d}{dx}(\log_b x) = \frac{1}{x \ln b}\)（\(x > 0\)）
+* **(e)** \(\frac{d}{dx}(\sin^{-1} x) = \frac{1}{\sqrt{1 - x^2}}\)（\(-1 < x < 1\)）
+* **(f)** \(\frac{d}{dx}(\cos^{-1} x) = -\frac{1}{\sqrt{1 - x^2}}\)（\(-1 < x < 1\)）
+* **(g)** \(\frac{d}{dx}(\tan^{-1} x) = \frac{1}{1 + x^2}\)
+
+---
+
+#### **第 6 題（6.2–6.4 自然數 \(e\)）**
+* **(a) 如何定義 \(e\) 這個數？**
+  \(e\) 是滿足 **\(\ln e = 1\)** 的唯一正實數。
+* **(b) 將 \(e\) 寫成極限的形式。**
+  \[e = \lim_{n \to \infty}\left(1 + \frac{1}{n}\right)^n \qquad \left(\text{或 } e = \lim_{x \to 0}(1 + x)^{1/x}\right)\]
+* **(c) 為什麼自然指數 \(y = e^x\) 在微積分中比其他的指數函數 \(y = b^x\) 更為常用？**
+  因為 \(e^x\) 的導數就是它自己（\(\frac{d}{dx}(e^x) = e^x\)），而其他底數 \(b^x\) 的導數必須多乘一個常數因子 \(\ln b\)（\(\frac{d}{dx}(b^x) = b^x \ln b\)），因此以 \(e\) 為底能讓微分與積分運算最為簡潔。
+* **(d) 為什麼自然對數 \(y = \ln x\) 在微積分中比其他的對數函數 \(y = \log_b x\) 更為常用？**
+  因為 \(\ln x\) 的導數是單純的 \(\frac{1}{x}\)（沒有額外常數），而 \(\log_b x\) 的導數分母多了一個 \(\ln b\)（\(\frac{1}{x\ln b}\)），運算上較為繁瑣。
+
+---
+
+#### ⭐ **第 7 題（6.5 自然成長法則）**
+* **(a) 寫出描述自然成長法則的微分方程式。**
+  \[\frac{dy}{dt} = ky\]
+  其中 \(y(t)\) 為時間 \(t\) 的數量，\(k\) 為常數（\(k > 0\) 為成長，\(k < 0\) 為衰減）。
+* **(b) 在什麼情況下，這個微分方程式可以作為人口成長的模型？**
+  在**理想狀態**下——即生存空間無限制、資源（食物與養分）充足、且沒有天敵或疾病侵害時，族群的成長速率才會正比於當時的數量。
+* **(c) 這個微分方程式的解為何？**
+  \[y(t) = y(0)e^{kt}\]
+  其中 \(y(0)\) 為時間 \(t = 0\) 時的初始值。
+
+---
+
+### 二、 是非題（第 1–7 題）
+
+1. **若 \(f\) 是一對一且定義域為 \(\mathbb{R}\)，則 \(f^{-1}(f(6)) = 6\)。**
+   * **解答：正確（True）**。
+   * **原因**：因為 \(6\) 在 \(f\) 的定義域 \(\mathbb{R}\) 內，且 \(f\) 為一對一函數，根據反函數的消去性質，對所有定義域內的 \(x\) 恆有 \(f^{-1}(f(x)) = x\)，故 \(f^{-1}(f(6)) = 6\) 成立。
+
+2. **函數 \(f(x) = \cos x\)，\(-\pi/2 \le x \le \pi/2\)，是一對一。**
+   * **解答：錯誤（False）**。
+   * **反例**：取 \(x_1 = -\frac{\pi}{2}\) 與 \(x_2 = \frac{\pi}{2}\)，雖然 \(x_1 \neq x_2\)，但 \(\cos\left(-\frac{\pi}{2}\right) = 0 = \cos\left(\frac{\pi}{2}\right)\)，無法通過水平線判別法。（\(\cos x\) 必須限制在 \([0, \pi]\) 才會是一對一。）
+
+3. **若 \(0 \le a < b\)，則 \(\ln a < \ln b\)。**
+   * **解答：錯誤（False）**。
+   * **反例**：條件包含了 **\(a = 0\)**。當 \(a = 0\) 時，\(\ln 0\) 是**沒有定義**的（\(\ln x\) 僅定義於 \(x > 0\)），因此不等式無法成立。（必須改為 \(0 < a < b\) 才正確。）
+
+4. ⭐ **若 \(a > 0\) 且 \(b > 0\)，則 \(\ln(a + b) = \ln a + \ln b\)。**
+   * **解答：錯誤（False）**。
+   * **原因與反例**：對數律是「真數相乘變相加」，即 \(\ln(ab) = \ln a + \ln b\)。取 \(a = 1, b = 1\) 驗證：左邊 \(\ln(1 + 1) = \ln 2 \neq 0\)，右邊 \(\ln 1 + \ln 1 = 0 + 0 = 0\)，兩邊不相等。
+
+5. ⭐ **\(\frac{d}{dx}(10^x) = x 10^{x-1}\)。**
+   * **解答：錯誤（False）**。
+   * **原因**：題目誤用了冪次律 \(\frac{d}{dx}(x^n) = nx^{n-1}\)。\(10^x\) 是指數函數（變數在次方），正確微分公式為：
+     \[\frac{d}{dx}(10^x) = 10^x \ln 10\]
+
+6. **\(\frac{d}{dx}(\ln 10) = \frac{1}{10}\)。**
+   * **解答：錯誤（False）**。
+   * **原因**：\(\ln 10\) 不含變數 \(x\)，它是一個**常數**，常數的導數為 **\(0\)**。
+
+7. **\(y = e^{3x}\) 的反函數是 \(y = \frac{1}{3}\ln x\)。**
+   * **解答：正確（True）**。
+   * **推導**：
+     1. 從 \(y = e^{3x}\) 兩邊取 \(\ln\) 得：\(\ln y = 3x\)。
+     2. 兩邊同除以 \(3\)：\(x = \frac{1}{3}\ln y\)。
+     3. 將 \(x\) 與 \(y\) 互換，即得反函數 **\(y = \frac{1}{3}\ln x\)**。
+
+---
+
+### 三、 複習習題（6.1–6.6 範圍）
+
+#### **1. 6.1 反函數與其導數（第 1–2 題）**
+
+* **第 1 題**：下圖是函數是否為一對一？為什麼？
+  * **解答**：使用**水平線判別法**判斷——若存在任何一條水平線與圖形相交於**兩個或兩個以上的點**，則該函數**不是**一對一；若每一條水平線至多只與圖形相交於一點，則為一對一。
+
+* ⭐ **第 2 題**：若 \(f\) 是一對一，\(f(7) = 3\) 且 \(f'(7) = 8\)，試求：(a) \(f^{-1}(3)\)；及 (b) \((f^{-1})'(3)\)。
+  * **(a)** 因為 \(f(7) = 3\)，由反函數定義（輸入與輸出對調）得：
+    \[f^{-1}(3) = \mathbf{7}\]
+  * **(b)** 套用反函數導數公式 \((f^{-1})'(a) = \frac{1}{f'(f^{-1}(a))}\)：
+    \[(f^{-1})'(3) = \frac{1}{f'(f^{-1}(3))} = \frac{1}{f'(7)} = \mathbf{\frac{1}{8}}\]
+
+---
+
+#### **2. 6.2–6.6 解方程式（第 3–5 題）**
+
+* **第 3 題**：\(e^{2x} = 3\)
+  1. 兩邊同時取 \(\ln\)：\(\ln(e^{2x}) = \ln 3 \implies 2x = \ln 3\)
+  2. 兩邊同除以 \(2\)：
+     \[x = \mathbf{\frac{1}{2}\ln 3}\]
+
+* **第 4 題**：\(\tan^{-1}(3x^2) = \frac{\pi}{4}\)
+  1. 兩邊同時取 \(\tan\)：
+     \[\tan\big(\tan^{-1}(3x^2)\big) = \tan\left(\frac{\pi}{4}\right)\]
+  2. 左邊消去，右邊 \(\tan\left(\frac{\pi}{4}\right) = 1\)：
+     \[3x^2 = 1\]
+  3. 兩邊同除以 \(3\) 再開根號：
+     \[x^2 = \frac{1}{3} \implies x = \mathbf{\pm\frac{1}{\sqrt{3}}}\]
+
+* ⭐ **第 5 題**：\(\ln x - 1 = \ln(5 + x) - 4\)
+  1. 把對數項都移到左邊、常數項移到右邊：
+     \[\ln x - \ln(5 + x) = -4 + 1 = -3\]
+  2. 左邊用對數律合併成單一對數：
+     \[\ln\left(\frac{x}{5 + x}\right) = -3\]
+  3. 兩邊同時取指數 \(e^{(\cdot)}\) 把 \(\ln\) 消掉：
+     \[\frac{x}{5 + x} = e^{-3}\]
+  4. 兩邊同乘以 \((5 + x)\) 並展開：
+     \[x = (5 + x)e^{-3} = 5e^{-3} + xe^{-3}\]
+  5. 把含 \(x\) 的項移到左邊並提出 \(x\)：
+     \[x - xe^{-3} = 5e^{-3} \implies x(1 - e^{-3}) = 5e^{-3}\]
+  6. 兩邊同除以 \((1 - e^{-3})\)（分子分母可同乘 \(e^3\) 化簡）：
+     \[x = \frac{5e^{-3}}{1 - e^{-3}} = \mathbf{\frac{5}{e^3 - 1}}\]
+     *(檢驗真數條件：因 \(e^3 > 1\)，故 \(x > 0\) 且 \(5 + x > 0\)，合乎定義域。)*
+
+---
+
+#### **3. 6.2–6.6 微分、高階導數與切線（第 6–10、13–15 題）**
+
+* **第 6 題**：\(f(t) = t^2 \ln t\)
+  * 套用**乘法律**（前微後不微 ＋ 前不微後微）：
+    \[f'(t) = (2t)\ln t + t^2\left(\frac{1}{t}\right) = \mathbf{2t\ln t + t} = \mathbf{t(2\ln t + 1)}\]
+
+* **第 7 題**：\(y = \ln(\sec^2 x)\)
+  * 先用對數律改寫為 \(y = 2\ln|\sec x|\)，再套用連鎖律：
+    \[y' = 2 \cdot \frac{1}{\sec x} \cdot \frac{d}{dx}(\sec x) = 2 \cdot \frac{1}{\sec x} \cdot (\sec x \tan x) = \mathbf{2\tan x}\]
+
+* ⭐ **第 8 題**：\(y = \frac{e^{1/x}}{x^2}\)
+  1. 套用**除法律**（分母為 \((x^2)^2 = x^4\)），其中 \(\frac{d}{dx}(e^{1/x}) = e^{1/x}\cdot\left(-\frac{1}{x^2}\right)\)：
+     \[y' = \frac{x^2 \cdot e^{1/x}\left(-\frac{1}{x^2}\right) - e^{1/x} \cdot (2x)}{x^4}\]
+  2. 第一項的 \(x^2\) 約掉，提出負號與 \(e^{1/x}\)：
+     \[y' = \frac{-e^{1/x} - 2xe^{1/x}}{x^4} = \mathbf{-\frac{e^{1/x}(1 + 2x)}{x^4}}\]
+
+* **第 9 題**：\(y = 3^{x \ln x}\)
+  1. 套用一般指數微分公式 \(\frac{d}{dx}(b^u) = b^u(\ln b)\frac{du}{dx}\)（這裡 \(b = 3,\; u = x\ln x\)）：
+     \[y' = 3^{x \ln x}(\ln 3) \cdot \frac{d}{dx}(x \ln x)\]
+  2. 用乘法律算 \(\frac{d}{dx}(x\ln x) = (1)\ln x + x\left(\frac{1}{x}\right) = \ln x + 1\)：
+     \[y' = \mathbf{3^{x \ln x}(\ln 3)(\ln x + 1)}\]
+
+* ⭐ **第 10 題**：\(y = x \tan^{-1} x - \frac{1}{2}\ln(1 + x^2)\)
+  1. 第一項用乘法律，第二項用連鎖律（\(\frac{d}{dx}\ln u = \frac{u'}{u}\)）：
+     \[y' = \left[(1)\tan^{-1} x + x \cdot \frac{1}{1 + x^2}\right] - \frac{1}{2} \cdot \frac{2x}{1 + x^2}\]
+  2. 後兩項剛好一正一負完全抵消：
+     \[y' = \tan^{-1} x + \frac{x}{1 + x^2} - \frac{x}{1 + x^2} = \mathbf{\tan^{-1} x}\]
+
+* **第 13 題**：若 \(f(x) = 2^x\)，試求 \(f^{(n)}(x)\)。
+  1. 計算前幾階導數找規律：
+     * \(f'(x) = 2^x \ln 2\)
+     * \(f''(x) = (2^x \ln 2)\ln 2 = 2^x (\ln 2)^2\)
+     * \(f'''(x) = 2^x (\ln 2)^3\)
+  2. 每次微分就多乘一個常數 \(\ln 2\)，故第 \(n\) 階導數為：
+     \[f^{(n)}(x) = \mathbf{2^x (\ln 2)^n}\]
+
+* **第 14 題**：試問曲線 \(y = [\ln(x + 4)]^2\) 在哪點有水平切線？
+  1. 水平切線代表斜率 \(y' = 0\)。先用連鎖律求 \(y'\)：
+     \[y' = 2\ln(x + 4) \cdot \frac{1}{x + 4} = \frac{2\ln(x + 4)}{x + 4}\]
+  2. 令 \(y' = 0\)（分子為 \(0\)）：
+     \[2\ln(x + 4) = 0 \implies \ln(x + 4) = 0\]
+  3. 兩邊取指數得 \(x + 4 = e^0 = 1 \implies x = -3\)。
+  4. 代回原函數求 \(y\) 坐標：\(y = [\ln(-3 + 4)]^2 = (\ln 1)^2 = 0\)。
+  * 故有水平切線的點為 **\((-3, 0)\)**。
+
+* ⭐ **第 15 題**：
+  * **(a)** 求曲線 \(y = e^x\) 與直線 \(x - 4y = 1\) 平行的切線方程式：
+    1. 把直線改寫為斜截式：\(4y = x - 1 \implies y = \frac{1}{4}x - \frac{1}{4}\)，斜率為 \(\frac{1}{4}\)。
+    2. 曲線 \(y = e^x\) 的導數為 \(y' = e^x\)。令斜率相等：
+       \[e^x = \frac{1}{4} \implies x = \ln\left(\frac{1}{4}\right) = -\ln 4\]
+    3. 切點為 \(\left(-\ln 4,\; \frac{1}{4}\right)\)，套用點斜式：
+       \[y - \frac{1}{4} = \frac{1}{4}(x + \ln 4) \implies \mathbf{y = \frac{1}{4}x + \frac{1 + \ln 4}{4}}\]
+  * **(b)** 求曲線 \(y = e^x\) 通過原點 \((0, 0)\) 的切線方程式：
+    1. 原點不在曲線上，故先設切點為 \((a, e^a)\)，該點切線斜率為 \(m = e^a\)。
+    2. 寫出切線方程式：\(y - e^a = e^a(x - a)\)。
+    3. 因為切線通過原點 \((0, 0)\)，代入 \(x = 0, y = 0\)：
+       \[0 - e^a = e^a(0 - a) \implies -e^a = -a e^a\]
+    4. 因為 \(e^a > 0\) 永遠不為 \(0\)，兩邊同除以 \(-e^a\) 得 **\(a = 1\)**。
+    5. 切點為 \((1, e)\)、斜率為 \(e\)，切線方程式為：
+       \[y - e = e(x - 1) \implies \mathbf{y = ex}\]
+
+---
+
+#### **4. 6.2–6.3 曲線描繪（第 20–21 題）**
+
+* **第 20 題**：\(y = e^x \sin x\)，\(-\pi \le x \le \pi\)
+  1. **定義域與截距**：定義域為 \([-\pi, \pi]\)。令 \(y = 0 \implies \sin x = 0\)，得 \(x\) 截距 \((-\pi, 0), (0, 0), (\pi, 0)\)；\(y\) 截距為 \((0, 0)\)。
+  2. **遞增與遞減（一階導數）**：
+     \[y' = e^x\sin x + e^x\cos x = e^x(\sin x + \cos x)\]
+     在 \([-\pi, \pi]\) 內令 \(y' = 0 \implies \tan x = -1 \implies x = -\frac{\pi}{4},\; \frac{3\pi}{4}\)：
+     * 在 \(\left(-\pi, -\frac{\pi}{4}\right)\) 與 \(\left(\frac{3\pi}{4}, \pi\right)\) 上 \(y' < 0\)（**遞減**）。
+     * 在 \(\left(-\frac{\pi}{4}, \frac{3\pi}{4}\right)\) 上 \(y' > 0\)（**遞增**）。
+     * **局部極小值**：\(f\left(-\frac{\pi}{4}\right) = -\frac{\sqrt{2}}{2}e^{-\pi/4}\)；**局部極大值**：\(f\left(\frac{3\pi}{4}\right) = \frac{\sqrt{2}}{2}e^{3\pi/4}\)。
+  3. **凹凸性與反曲點（二階導數）**：
+     \[y'' = e^x(\sin x + \cos x) + e^x(\cos x - \sin x) = 2e^x\cos x\]
+     在 \((-\pi, \pi)\) 內令 \(y'' = 0 \implies \cos x = 0 \implies x = -\frac{\pi}{2},\; \frac{\pi}{2}\)：
+     * 在 \(\left(-\pi, -\frac{\pi}{2}\right)\) 與 \(\left(\frac{\pi}{2}, \pi\right)\) 上 \(y'' < 0\)（**凹口向下**）。
+     * 在 \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) 上 \(y'' > 0\)（**凹口向上**）。
+     * **反曲點**：\(\left(-\frac{\pi}{2}, -e^{-\pi/2}\right)\) 與 \(\left(\frac{\pi}{2}, e^{\pi/2}\right)\)。
+
+* ⭐ **第 21 題**：\(y = x \ln x\)
+  1. **定義域與截距**：由 \(\ln x\) 知定義域為 **\((0, \infty)\)**。無 \(y\) 截距；令 \(y = 0 \implies \ln x = 0 \implies x = 1\)，故 \(x\) 截距為 \((1, 0)\)。
+  2. **漸近線**：\(\lim_{x \to 0^+} x\ln x = 0\)、\(\lim_{x \to \infty} x\ln x = \infty\)，無漸近線。
+  3. **遞增與遞減（一階導數）**：
+     \[y' = (1)\ln x + x\left(\frac{1}{x}\right) = \ln x + 1\]
+     令 \(y' = 0 \implies \ln x = -1 \implies x = e^{-1} = \frac{1}{e}\)：
+     * 在 \(\left(0, \frac{1}{e}\right)\) 上 \(y' < 0\)（**遞減**）；在 \(\left(\frac{1}{e}, \infty\right)\) 上 \(y' > 0\)（**遞增**）。
+     * **絕對極小值**：\(f\left(\frac{1}{e}\right) = \frac{1}{e}\ln\left(\frac{1}{e}\right) = \mathbf{-\frac{1}{e}}\)。
+  4. **凹凸性**：\(y'' = \frac{1}{x} > 0\)（對所有 \(x > 0\) 成立），全區間**凹口向上**，無反曲點。
+
+---
+
+#### **5. 6.5 指數成長與衰減（第 22 題）**
+
+* ⭐ **第 22 題**：一培養皿在開始有 \(200\) 個細菌。細菌的繁殖速率和它的數量成正比，在半小時（\(0.5\) 小時）後個數增加到 \(360\) 個細菌。
+  * **(a) \(t\) 小時後的細菌個數**：
+    1. 由自然成長法則設 \(P(t) = 200 e^{kt}\)，代入 \(P(0.5) = 360\)：
+       \[200 e^{0.5k} = 360 \implies e^{0.5k} = \frac{360}{200} = \frac{9}{5}\]
+    2. 兩邊取 \(\ln\) 再乘以 \(2\)：
+       \[0.5k = \ln\left(\frac{9}{5}\right) \implies k = 2\ln\left(\frac{9}{5}\right)\]
+    3. 故公式為：
+       \[P(t) = \mathbf{200 e^{2\ln\left(\frac{9}{5}\right)t}} \quad \left(\text{亦可寫成 } \mathbf{200\left(\frac{9}{5}\right)^{2t}}\right)\]
+  * **(b) \(4\) 小時後的細菌個數**：
+    代入 \(t = 4\)：
+    \[P(4) = 200\left(\frac{9}{5}\right)^{2(4)} = \mathbf{200\left(\frac{9}{5}\right)^8 \text{ 個}}\]
+  * **(c) \(4\) 小時後細菌的成長率**：
+    套用 \(P'(4) = k \cdot P(4)\)：
+    \[P'(4) = 2\ln\left(\frac{9}{5}\right) \cdot 200\left(\frac{9}{5}\right)^8 = \mathbf{400\left(\frac{9}{5}\right)^8 \ln\left(\frac{9}{5}\right) \text{ 個/小時}}\]
+  * **(d) 多少時間後細菌才會達到 \(10,000\) 個？**
+    1. 令 \(P(t) = 10,000\)：
+       \[200 e^{2\ln\left(\frac{9}{5}\right)t} = 10,000 \implies e^{2\ln\left(\frac{9}{5}\right)t} = 50\]
+    2. 兩邊取 \(\ln\) 再除以 \(2\ln\left(\frac{9}{5}\right)\)：
+       \[t = \mathbf{\frac{\ln 50}{2\ln\left(\frac{9}{5}\right)} \text{ 小時}}\]
+
+---
+
+#### **6. 6.2–6.6 積分與其應用（第 23–30 題）**
+
+* ⭐ **第 23 題**：\(\int_0^1 y e^{-2y^2} \, dy\)
+  1. 令 \(u = -2y^2\)，則 \(du = -4y\,dy \implies y\,dy = -\frac{1}{4}du\)。
+  2. 更換上下限：\(y = 0 \implies u = 0\)；\(y = 1 \implies u = -2\)。
+  3. 代換積分：
+     \[\int_0^{-2} e^u \left(-\frac{1}{4}du\right) = \frac{1}{4}\int_{-2}^0 e^u \, du = \frac{1}{4}\Big[e^u\Big]_{-2}^0 = \mathbf{\frac{1}{4}\left(1 - e^{-2}\right)}\]
+
+* ⭐ **第 24 題**：\(\int_0^1 \frac{e^x}{1 + e^{2x}} \, dx\)
+  1. 把分母的 \(e^{2x}\) 看成 \((e^x)^2\)，令 \(u = e^x\)，則 \(du = e^x\,dx\)。
+  2. 更換上下限：\(x = 0 \implies u = e^0 = 1\)；\(x = 1 \implies u = e^1 = e\)。
+  3. 代換並套用 \(\tan^{-1}\) 積分公式：
+     \[\int_1^e \frac{1}{1 + u^2} \, du = \Big[\tan^{-1} u\Big]_1^e = \tan^{-1} e - \tan^{-1} 1 = \mathbf{\tan^{-1} e - \frac{\pi}{4}}\]
+
+* **第 25 題**：\(\int \frac{e^{\sqrt{x}}}{\sqrt{x}} \, dx\)
+  1. 令 \(u = \sqrt{x}\)，則 \(du = \frac{1}{2\sqrt{x}}\,dx \implies \frac{dx}{\sqrt{x}} = 2\,du\)。
+  2. 代換積分：
+     \[\int e^u (2\,du) = 2\int e^u \, du = 2e^u + C = \mathbf{2e^{\sqrt{x}} + C}\]
+
+* ⭐ **第 26 題**：\(\int \frac{x + 1}{x^2 + 2x} \, dx\)
+  1. 令 \(u = x^2 + 2x\)，則 \(du = (2x + 2)\,dx = 2(x + 1)\,dx \implies (x + 1)\,dx = \frac{1}{2}du\)。
+  2. 代換積分：
+     \[\frac{1}{2}\int \frac{du}{u} = \frac{1}{2}\ln|u| + C = \mathbf{\frac{1}{2}\ln|x^2 + 2x| + C}\]
+
+* **第 27 題**：\(\int_{-2}^{-1} \frac{z^2 + 1}{z} \, dz\)
+  1. 先把分母拆開：\(\frac{z^2 + 1}{z} = z + \frac{1}{z}\)。
+  2. 逐項積分（記得 \(\int \frac{1}{z}dz = \ln|z|\)，負數範圍絕對值不可漏掉）：
+     \[\int_{-2}^{-1} \left(z + \frac{1}{z}\right) dz = \left[\frac{z^2}{2} + \ln|z|\right]_{-2}^{-1} = \left(\frac{(-1)^2}{2} + \ln|-1|\right) - \left(\frac{(-2)^2}{2} + \ln|-2|\right)\]
+     \[= \left(\frac{1}{2} + \ln 1\right) - (2 + \ln 2) = \frac{1}{2} - 2 - \ln 2 = \mathbf{-\frac{3}{2} - \ln 2}\]
+
+* ⭐ **第 28 題**：若 \(f(x) = \int_1^{\sqrt{x}} \frac{e^s}{s} \, ds\)，試求 \(f'(x)\)。
+  * 套用**微積分基本定理第一部分**與**連鎖律**（把上限 \(\sqrt{x}\) 代入被積函數的 \(s\)，再乘上上限的導數）：
+    \[f'(x) = \frac{e^{\sqrt{x}}}{\sqrt{x}} \cdot \frac{d}{dx}(\sqrt{x}) = \frac{e^{\sqrt{x}}}{\sqrt{x}} \cdot \frac{1}{2\sqrt{x}} = \mathbf{\frac{e^{\sqrt{x}}}{2x}}\]
+
+* **第 29 題**：\(f(x) = \frac{\ln x}{x}\) 在區間 \(\)
+  * **(a) 平均值**：
+    1. 套用平均值公式 \(f_{\text{ave}} = \frac{1}{5 - 1}\int_1^5 \frac{\ln x}{x}\,dx = \frac{1}{4}\int_1^5 \frac{\ln x}{x}\,dx\)。
+    2. 令 \(u = \ln x\)，則 \(du = \frac{1}{x}dx\)；上下限：\(x = 1 \implies u = 0\)，\(x = 5 \implies u = \ln 5\)。
+    3. 計算積分：
+       \[f_{\text{ave}} = \frac{1}{4}\int_0^{\ln 5} u\,du = \frac{1}{4}\left[\frac{u^2}{2}\right]_0^{\ln 5} = \mathbf{\frac{(\ln 5)^2}{8}}\]
+  * **(b) 絕對極大值和絕對極小值**：
+    1. 求一階導數：
+       \[f'(x) = \frac{x\left(\frac{1}{x}\right) - (\ln x)(1)}{x^2} = \frac{1 - \ln x}{x^2}\]
+    2. 令 \(f'(x) = 0 \implies 1 - \ln x = 0 \implies x = e\)（\(e \approx 2.718\)，落在 \(\) 內）。
+    3. 因為在 \((1, e)\) 上 \(f'(x) > 0\)（遞增），在 \((e, 5)\) 上 \(f'(x) < 0\)（遞減），故 \(x = e\) 為區間內唯一極大值點；再比較兩端點 \(f(1) = \frac{\ln 1}{1} = 0\) 與 \(f(5) = \frac{\ln 5}{5} > 0\)。
+    * 故**絕對極大值**為 **\(\frac{1}{e}\)**（發生在 \(x = e\)），**絕對極小值**為 **\(0\)**（發生在 \(x = 1\)）。
+
+* ⭐ **第 30 題**：求曲線 \(y = \frac{1}{1 + x^4}\) 下方由 \(x = 0\) 到 \(x = 1\) 的區域繞著 \(y\) 軸旋轉所得到的實體體積。
+  1. 繞 \(y\) 軸旋轉，使用**圓柱殼法** \(V = \int_a^b 2\pi x \cdot f(x) \, dx\)：
+     \[V = \int_0^1 2\pi x \cdot \frac{1}{1 + x^4} \, dx\]
+  2. 注意分母 \(x^4 = (x^2)^2\)，令 \(u = x^2\)，則 \(du = 2x\,dx\)。
+  3. 更換上下限：\(x = 0 \implies u = 0\)；\(x = 1 \implies u = 1\)。
+  4. 代換並套用 \(\tan^{-1}\) 積分公式：
+     \[V = \pi\int_0^1 \frac{du}{1 + u^2} = \pi\Big[\tan^{-1} u\Big]_0^1 = \pi\left(\tan^{-1} 1 - \tan^{-1} 0\right) = \pi\left(\frac{\pi}{4} - 0\right) = \mathbf{\frac{\pi^2}{4}}\]
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const source=document.getElementById('markdown-source').textContent;
+ const target=document.getElementById('content');
+ if(window.marked){marked.setOptions({gfm:true,breaks:false});target.innerHTML=marked.parse(source);}
+ else {target.textContent=source;}
+ const markStars=()=>{target.querySelectorAll('h4').forEach(h=>{if(h.textContent.includes('⭐'))h.classList.add('star');});};
+ markStars();
+ if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([target]);
+});
+</script>
+</body></html>

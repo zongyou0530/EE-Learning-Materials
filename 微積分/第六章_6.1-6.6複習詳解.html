@@ -111,9 +111,9 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 
 #### **第 3 題（6.6 反三角函數）**
 * **(a) 如何定義反正弦函數 \(f(x) = \sin^{-1} x\)？它的定義域和值域為何？**
-  * **定義**：它是將 \(\sin x\) 限制在 \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) 上所得的反函數，即：
+  * **定義**：它是將 \(\sin x\) 限制在 \(\bigl[-\frac{\pi}{2}, \frac{\pi}{2}\bigr]\) 上所得的反函數，即：
     \[\sin^{-1} x = y \iff \sin y = x \quad \text{且} \quad -\frac{\pi}{2} \le y \le \frac{\pi}{2}\]
-  * **定義域**：\([-1, 1]\)；**值域**：\(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)。
+  * **定義域**：\([-1, 1]\)；**值域**：\(\bigl[-\frac{\pi}{2}, \frac{\pi}{2}\bigr]\)。
 
 * **(b) 如何定義反餘弦函數 \(f(x) = \cos^{-1} x\)？它的定義域和值域為何？**
   * **定義**：它是將 \(\cos x\) 限制在 \([0, \pi]\) 上所得的反函數，即：
@@ -121,9 +121,9 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   * **定義域**：\([-1, 1]\)；**值域**：\([0, \pi]\)。
 
 * **(c) 如何定義反正切函數 \(f(x) = \tan^{-1} x\)？它的定義域和值域為何？試描繪它的圖形。**
-  * **定義**：它是將 \(\tan x\) 限制在開區間 \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) 上所得的反函數，即：
+  * **定義**：它是將 \(\tan x\) 限制在開區間 \(\bigl(-\frac{\pi}{2}, \frac{\pi}{2}\bigr)\) 上所得的反函數，即：
     \[\tan^{-1} x = y \iff \tan y = x \quad \text{且} \quad -\frac{\pi}{2} < y < \frac{\pi}{2}\]
-  * **定義域**：\(\mathbb{R}\)（即 \((-\infty, \infty)\)）；**值域**：\(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)。
+  * **定義域**：\(\mathbb{R}\)（即 \((-\infty, \infty)\)）；**值域**：\(\bigl(-\frac{\pi}{2}, \frac{\pi}{2}\bigr)\)。
   * **描繪重點**：圖形過原點 \((0, 0)\) 且在 \(\mathbb{R}\) 上嚴格遞增，在 \(x < 0\) 時凹口向上、在 \(x > 0\) 時凹口向下，並有兩條水平漸近線 **\(y = \frac{\pi}{2}\)**（當 \(x \to \infty\)）與 **\(y = -\frac{\pi}{2}\)**（當 \(x \to -\infty\)）。
 
 ---
@@ -143,7 +143,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 * **(a) 如何定義 \(e\) 這個數？**
   \(e\) 是滿足 **\(\ln e = 1\)** 的唯一正實數。
 * **(b) 將 \(e\) 寫成極限的形式。**
-  \[e = \lim_{n \to \infty}\left(1 + \frac{1}{n}\right)^n \qquad \left(\text{或 } e = \lim_{x \to 0}(1 + x)^{1/x}\right)\]
+  \[e = \lim_{n \to \infty}\bigl(1 + \frac{1}{n}\bigr)^n \qquad \bigl(\text{或 } e = \lim_{x \to 0}(1 + x)^{1/x}\bigr)\]
 * **(c) 為什麼自然指數 \(y = e^x\) 在微積分中比其他的指數函數 \(y = b^x\) 更為常用？**
   因為 \(e^x\) 的導數就是它自己（\(\frac{d}{dx}(e^x) = e^x\)），而其他底數 \(b^x\) 的導數必須多乘一個常數因子 \(\ln b\)（\(\frac{d}{dx}(b^x) = b^x \ln b\)），因此以 \(e\) 為底能讓微分與積分運算最為簡潔。
 * **(d) 為什麼自然對數 \(y = \ln x\) 在微積分中比其他的對數函數 \(y = \log_b x\) 更為常用？**
@@ -171,7 +171,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 
 2. **函數 \(f(x) = \cos x\)，\(-\pi/2 \le x \le \pi/2\)，是一對一。**
    * **解答：錯誤（False）**。
-   * **反例**：取 \(x_1 = -\frac{\pi}{2}\) 與 \(x_2 = \frac{\pi}{2}\)，雖然 \(x_1 \neq x_2\)，但 \(\cos\left(-\frac{\pi}{2}\right) = 0 = \cos\left(\frac{\pi}{2}\right)\)，無法通過水平線判別法。（\(\cos x\) 必須限制在 \([0, \pi]\) 才會是一對一。）
+   * **反例**：取 \(x_1 = -\frac{\pi}{2}\) 與 \(x_2 = \frac{\pi}{2}\)，雖然 \(x_1 \neq x_2\)，但 \(\cos\bigl(-\frac{\pi}{2}\bigr) = 0 = \cos\bigl(\frac{\pi}{2}\bigr)\)，無法通過水平線判別法。（\(\cos x\) 必須限制在 \([0, \pi]\) 才會是一對一。）
 
 3. **若 \(0 \le a < b\)，則 \(\ln a < \ln b\)。**
    * **解答：錯誤（False）**。
@@ -223,8 +223,8 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 
 * **第 4 題**：\(\tan^{-1}(3x^2) = \frac{\pi}{4}\)
   1. 兩邊同時取 \(\tan\)：
-     \[\tan\big(\tan^{-1}(3x^2)\big) = \tan\left(\frac{\pi}{4}\right)\]
-  2. 左邊消去，右邊 \(\tan\left(\frac{\pi}{4}\right) = 1\)：
+     \[\tan\big(\tan^{-1}(3x^2)\big) = \tan\bigl(\frac{\pi}{4}\bigr)\]
+  2. 左邊消去，右邊 \(\tan\bigl(\frac{\pi}{4}\bigr) = 1\)：
      \[3x^2 = 1\]
   3. 兩邊同除以 \(3\) 再開根號：
      \[x^2 = \frac{1}{3} \implies x = \mathbf{\pm\frac{1}{\sqrt{3}}}\]
@@ -233,7 +233,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   1. 把對數項都移到左邊、常數項移到右邊：
      \[\ln x - \ln(5 + x) = -4 + 1 = -3\]
   2. 左邊用對數律合併成單一對數：
-     \[\ln\left(\frac{x}{5 + x}\right) = -3\]
+     \[\ln\bigl(\frac{x}{5 + x}\bigr) = -3\]
   3. 兩邊同時取指數 \(e^{(\cdot)}\) 把 \(\ln\) 消掉：
      \[\frac{x}{5 + x} = e^{-3}\]
   4. 兩邊同乘以 \((5 + x)\) 並展開：
@@ -250,27 +250,27 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 
 * **第 6 題**：\(f(t) = t^2 \ln t\)
   * 套用**乘法律**（前微後不微 ＋ 前不微後微）：
-    \[f'(t) = (2t)\ln t + t^2\left(\frac{1}{t}\right) = \mathbf{2t\ln t + t} = \mathbf{t(2\ln t + 1)}\]
+    \[f'(t) = (2t)\ln t + t^2\bigl(\frac{1}{t}\bigr) = \mathbf{2t\ln t + t} = \mathbf{t(2\ln t + 1)}\]
 
 * **第 7 題**：\(y = \ln(\sec^2 x)\)
   * 先用對數律改寫為 \(y = 2\ln|\sec x|\)，再套用連鎖律：
     \[y' = 2 \cdot \frac{1}{\sec x} \cdot \frac{d}{dx}(\sec x) = 2 \cdot \frac{1}{\sec x} \cdot (\sec x \tan x) = \mathbf{2\tan x}\]
 
 * ⭐ **第 8 題**：\(y = \frac{e^{1/x}}{x^2}\)
-  1. 套用**除法律**（分母為 \((x^2)^2 = x^4\)），其中 \(\frac{d}{dx}(e^{1/x}) = e^{1/x}\cdot\left(-\frac{1}{x^2}\right)\)：
-     \[y' = \frac{x^2 \cdot e^{1/x}\left(-\frac{1}{x^2}\right) - e^{1/x} \cdot (2x)}{x^4}\]
+  1. 套用**除法律**（分母為 \((x^2)^2 = x^4\)），其中 \(\frac{d}{dx}(e^{1/x}) = e^{1/x}\cdot\bigl(-\frac{1}{x^2}\bigr)\)：
+     \[y' = \frac{x^2 \cdot e^{1/x}\bigl(-\frac{1}{x^2}\bigr) - e^{1/x} \cdot (2x)}{x^4}\]
   2. 第一項的 \(x^2\) 約掉，提出負號與 \(e^{1/x}\)：
      \[y' = \frac{-e^{1/x} - 2xe^{1/x}}{x^4} = \mathbf{-\frac{e^{1/x}(1 + 2x)}{x^4}}\]
 
 * **第 9 題**：\(y = 3^{x \ln x}\)
   1. 套用一般指數微分公式 \(\frac{d}{dx}(b^u) = b^u(\ln b)\frac{du}{dx}\)（這裡 \(b = 3,\; u = x\ln x\)）：
      \[y' = 3^{x \ln x}(\ln 3) \cdot \frac{d}{dx}(x \ln x)\]
-  2. 用乘法律算 \(\frac{d}{dx}(x\ln x) = (1)\ln x + x\left(\frac{1}{x}\right) = \ln x + 1\)：
+  2. 用乘法律算 \(\frac{d}{dx}(x\ln x) = (1)\ln x + x\bigl(\frac{1}{x}\bigr) = \ln x + 1\)：
      \[y' = \mathbf{3^{x \ln x}(\ln 3)(\ln x + 1)}\]
 
 * ⭐ **第 10 題**：\(y = x \tan^{-1} x - \frac{1}{2}\ln(1 + x^2)\)
   1. 第一項用乘法律，第二項用連鎖律（\(\frac{d}{dx}\ln u = \frac{u'}{u}\)）：
-     \[y' = \left[(1)\tan^{-1} x + x \cdot \frac{1}{1 + x^2}\right] - \frac{1}{2} \cdot \frac{2x}{1 + x^2}\]
+     \[y' = \bigl[(1)\tan^{-1} x + x \cdot \frac{1}{1 + x^2}\bigr] - \frac{1}{2} \cdot \frac{2x}{1 + x^2}\]
   2. 後兩項剛好一正一負完全抵消：
      \[y' = \tan^{-1} x + \frac{x}{1 + x^2} - \frac{x}{1 + x^2} = \mathbf{\tan^{-1} x}\]
 
@@ -295,8 +295,8 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   * **(a)** 求曲線 \(y = e^x\) 與直線 \(x - 4y = 1\) 平行的切線方程式：
     1. 把直線改寫為斜截式：\(4y = x - 1 \implies y = \frac{1}{4}x - \frac{1}{4}\)，斜率為 \(\frac{1}{4}\)。
     2. 曲線 \(y = e^x\) 的導數為 \(y' = e^x\)。令斜率相等：
-       \[e^x = \frac{1}{4} \implies x = \ln\left(\frac{1}{4}\right) = -\ln 4\]
-    3. 切點為 \(\left(-\ln 4,\; \frac{1}{4}\right)\)，套用點斜式：
+       \[e^x = \frac{1}{4} \implies x = \ln\bigl(\frac{1}{4}\bigr) = -\ln 4\]
+    3. 切點為 \(\bigl(-\ln 4,\; \frac{1}{4}\bigr)\)，套用點斜式：
        \[y - \frac{1}{4} = \frac{1}{4}(x + \ln 4) \implies \mathbf{y = \frac{1}{4}x + \frac{1 + \ln 4}{4}}\]
   * **(b)** 求曲線 \(y = e^x\) 通過原點 \((0, 0)\) 的切線方程式：
     1. 原點不在曲線上，故先設切點為 \((a, e^a)\)，該點切線斜率為 \(m = e^a\)。
@@ -316,24 +316,24 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   2. **遞增與遞減（一階導數）**：
      \[y' = e^x\sin x + e^x\cos x = e^x(\sin x + \cos x)\]
      在 \([-\pi, \pi]\) 內令 \(y' = 0 \implies \tan x = -1 \implies x = -\frac{\pi}{4},\; \frac{3\pi}{4}\)：
-     * 在 \(\left(-\pi, -\frac{\pi}{4}\right)\) 與 \(\left(\frac{3\pi}{4}, \pi\right)\) 上 \(y' < 0\)（**遞減**）。
-     * 在 \(\left(-\frac{\pi}{4}, \frac{3\pi}{4}\right)\) 上 \(y' > 0\)（**遞增**）。
-     * **局部極小值**：\(f\left(-\frac{\pi}{4}\right) = -\frac{\sqrt{2}}{2}e^{-\pi/4}\)；**局部極大值**：\(f\left(\frac{3\pi}{4}\right) = \frac{\sqrt{2}}{2}e^{3\pi/4}\)。
+     * 在 \(\bigl(-\pi, -\frac{\pi}{4}\bigr)\) 與 \(\bigl(\frac{3\pi}{4}, \pi\bigr)\) 上 \(y' < 0\)（**遞減**）。
+     * 在 \(\bigl(-\frac{\pi}{4}, \frac{3\pi}{4}\bigr)\) 上 \(y' > 0\)（**遞增**）。
+     * **局部極小值**：\(f\bigl(-\frac{\pi}{4}\bigr) = -\frac{\sqrt{2}}{2}e^{-\pi/4}\)；**局部極大值**：\(f\bigl(\frac{3\pi}{4}\bigr) = \frac{\sqrt{2}}{2}e^{3\pi/4}\)。
   3. **凹凸性與反曲點（二階導數）**：
      \[y'' = e^x(\sin x + \cos x) + e^x(\cos x - \sin x) = 2e^x\cos x\]
      在 \((-\pi, \pi)\) 內令 \(y'' = 0 \implies \cos x = 0 \implies x = -\frac{\pi}{2},\; \frac{\pi}{2}\)：
-     * 在 \(\left(-\pi, -\frac{\pi}{2}\right)\) 與 \(\left(\frac{\pi}{2}, \pi\right)\) 上 \(y'' < 0\)（**凹口向下**）。
-     * 在 \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) 上 \(y'' > 0\)（**凹口向上**）。
-     * **反曲點**：\(\left(-\frac{\pi}{2}, -e^{-\pi/2}\right)\) 與 \(\left(\frac{\pi}{2}, e^{\pi/2}\right)\)。
+     * 在 \(\bigl(-\pi, -\frac{\pi}{2}\bigr)\) 與 \(\bigl(\frac{\pi}{2}, \pi\bigr)\) 上 \(y'' < 0\)（**凹口向下**）。
+     * 在 \(\bigl(-\frac{\pi}{2}, \frac{\pi}{2}\bigr)\) 上 \(y'' > 0\)（**凹口向上**）。
+     * **反曲點**：\(\bigl(-\frac{\pi}{2}, -e^{-\pi/2}\bigr)\) 與 \(\bigl(\frac{\pi}{2}, e^{\pi/2}\bigr)\)。
 
 * ⭐ **第 21 題**：\(y = x \ln x\)
   1. **定義域與截距**：由 \(\ln x\) 知定義域為 **\((0, \infty)\)**。無 \(y\) 截距；令 \(y = 0 \implies \ln x = 0 \implies x = 1\)，故 \(x\) 截距為 \((1, 0)\)。
   2. **漸近線**：\(\lim_{x \to 0^+} x\ln x = 0\)、\(\lim_{x \to \infty} x\ln x = \infty\)，無漸近線。
   3. **遞增與遞減（一階導數）**：
-     \[y' = (1)\ln x + x\left(\frac{1}{x}\right) = \ln x + 1\]
+     \[y' = (1)\ln x + x\bigl(\frac{1}{x}\bigr) = \ln x + 1\]
      令 \(y' = 0 \implies \ln x = -1 \implies x = e^{-1} = \frac{1}{e}\)：
-     * 在 \(\left(0, \frac{1}{e}\right)\) 上 \(y' < 0\)（**遞減**）；在 \(\left(\frac{1}{e}, \infty\right)\) 上 \(y' > 0\)（**遞增**）。
-     * **絕對極小值**：\(f\left(\frac{1}{e}\right) = \frac{1}{e}\ln\left(\frac{1}{e}\right) = \mathbf{-\frac{1}{e}}\)。
+     * 在 \(\bigl(0, \frac{1}{e}\bigr)\) 上 \(y' < 0\)（**遞減**）；在 \(\bigl(\frac{1}{e}, \infty\bigr)\) 上 \(y' > 0\)（**遞增**）。
+     * **絕對極小值**：\(f\bigl(\frac{1}{e}\bigr) = \frac{1}{e}\ln\bigl(\frac{1}{e}\bigr) = \mathbf{-\frac{1}{e}}\)。
   4. **凹凸性**：\(y'' = \frac{1}{x} > 0\)（對所有 \(x > 0\) 成立），全區間**凹口向上**，無反曲點。
 
 ---
@@ -345,20 +345,20 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
     1. 由自然成長法則設 \(P(t) = 200 e^{kt}\)，代入 \(P(0.5) = 360\)：
        \[200 e^{0.5k} = 360 \implies e^{0.5k} = \frac{360}{200} = \frac{9}{5}\]
     2. 兩邊取 \(\ln\) 再乘以 \(2\)：
-       \[0.5k = \ln\left(\frac{9}{5}\right) \implies k = 2\ln\left(\frac{9}{5}\right)\]
+       \[0.5k = \ln\bigl(\frac{9}{5}\bigr) \implies k = 2\ln\bigl(\frac{9}{5}\bigr)\]
     3. 故公式為：
-       \[P(t) = \mathbf{200 e^{2\ln\left(\frac{9}{5}\right)t}} \quad \left(\text{亦可寫成 } \mathbf{200\left(\frac{9}{5}\right)^{2t}}\right)\]
+       \[P(t) = \mathbf{200 e^{2\ln\bigl(\frac{9}{5}\bigr)t}} \quad \bigl(\text{亦可寫成 } \mathbf{200\bigl(\frac{9}{5}\bigr)^{2t}}\bigr)\]
   * **(b) \(4\) 小時後的細菌個數**：
     代入 \(t = 4\)：
-    \[P(4) = 200\left(\frac{9}{5}\right)^{2(4)} = \mathbf{200\left(\frac{9}{5}\right)^8 \text{ 個}}\]
+    \[P(4) = 200\bigl(\frac{9}{5}\bigr)^{2(4)} = \mathbf{200\bigl(\frac{9}{5}\bigr)^8 \text{ 個}}\]
   * **(c) \(4\) 小時後細菌的成長率**：
     套用 \(P'(4) = k \cdot P(4)\)：
-    \[P'(4) = 2\ln\left(\frac{9}{5}\right) \cdot 200\left(\frac{9}{5}\right)^8 = \mathbf{400\left(\frac{9}{5}\right)^8 \ln\left(\frac{9}{5}\right) \text{ 個/小時}}\]
+    \[P'(4) = 2\ln\bigl(\frac{9}{5}\bigr) \cdot 200\bigl(\frac{9}{5}\bigr)^8 = \mathbf{400\bigl(\frac{9}{5}\bigr)^8 \ln\bigl(\frac{9}{5}\bigr) \text{ 個/小時}}\]
   * **(d) 多少時間後細菌才會達到 \(10,000\) 個？**
     1. 令 \(P(t) = 10,000\)：
-       \[200 e^{2\ln\left(\frac{9}{5}\right)t} = 10,000 \implies e^{2\ln\left(\frac{9}{5}\right)t} = 50\]
-    2. 兩邊取 \(\ln\) 再除以 \(2\ln\left(\frac{9}{5}\right)\)：
-       \[t = \mathbf{\frac{\ln 50}{2\ln\left(\frac{9}{5}\right)} \text{ 小時}}\]
+       \[200 e^{2\ln\bigl(\frac{9}{5}\bigr)t} = 10,000 \implies e^{2\ln\bigl(\frac{9}{5}\bigr)t} = 50\]
+    2. 兩邊取 \(\ln\) 再除以 \(2\ln\bigl(\frac{9}{5}\bigr)\)：
+       \[t = \mathbf{\frac{\ln 50}{2\ln\bigl(\frac{9}{5}\bigr)} \text{ 小時}}\]
 
 ---
 
@@ -368,7 +368,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   1. 令 \(u = -2y^2\)，則 \(du = -4y\,dy \implies y\,dy = -\frac{1}{4}du\)。
   2. 更換上下限：\(y = 0 \implies u = 0\)；\(y = 1 \implies u = -2\)。
   3. 代換積分：
-     \[\int_0^{-2} e^u \left(-\frac{1}{4}du\right) = \frac{1}{4}\int_{-2}^0 e^u \, du = \frac{1}{4}\Big[e^u\Big]_{-2}^0 = \mathbf{\frac{1}{4}\left(1 - e^{-2}\right)}\]
+     \[\int_0^{-2} e^u \bigl(-\frac{1}{4}du\bigr) = \frac{1}{4}\int_{-2}^0 e^u \, du = \frac{1}{4}\Big[e^u\Big]_{-2}^0 = \mathbf{\frac{1}{4}\bigl(1 - e^{-2}\bigr)}\]
 
 * ⭐ **第 24 題**：\(\int_0^1 \frac{e^x}{1 + e^{2x}} \, dx\)
   1. 把分母的 \(e^{2x}\) 看成 \((e^x)^2\)，令 \(u = e^x\)，則 \(du = e^x\,dx\)。
@@ -389,8 +389,8 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
 * **第 27 題**：\(\int_{-2}^{-1} \frac{z^2 + 1}{z} \, dz\)
   1. 先把分母拆開：\(\frac{z^2 + 1}{z} = z + \frac{1}{z}\)。
   2. 逐項積分（記得 \(\int \frac{1}{z}dz = \ln|z|\)，負數範圍絕對值不可漏掉）：
-     \[\int_{-2}^{-1} \left(z + \frac{1}{z}\right) dz = \left[\frac{z^2}{2} + \ln|z|\right]_{-2}^{-1} = \left(\frac{(-1)^2}{2} + \ln|-1|\right) - \left(\frac{(-2)^2}{2} + \ln|-2|\right)\]
-     \[= \left(\frac{1}{2} + \ln 1\right) - (2 + \ln 2) = \frac{1}{2} - 2 - \ln 2 = \mathbf{-\frac{3}{2} - \ln 2}\]
+     \[\int_{-2}^{-1} \bigl(z + \frac{1}{z}\bigr) dz = \bigl[\frac{z^2}{2} + \ln|z|\bigr]_{-2}^{-1} = \bigl(\frac{(-1)^2}{2} + \ln|-1|\bigr) - \bigl(\frac{(-2)^2}{2} + \ln|-2|\bigr)\]
+     \[= \bigl(\frac{1}{2} + \ln 1\bigr) - (2 + \ln 2) = \frac{1}{2} - 2 - \ln 2 = \mathbf{-\frac{3}{2} - \ln 2}\]
 
 * ⭐ **第 28 題**：若 \(f(x) = \int_1^{\sqrt{x}} \frac{e^s}{s} \, ds\)，試求 \(f'(x)\)。
   * 套用**微積分基本定理第一部分**與**連鎖律**（把上限 \(\sqrt{x}\) 代入被積函數的 \(s\)，再乘上上限的導數）：
@@ -401,10 +401,10 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
     1. 套用平均值公式 \(f_{\text{ave}} = \frac{1}{5 - 1}\int_1^5 \frac{\ln x}{x}\,dx = \frac{1}{4}\int_1^5 \frac{\ln x}{x}\,dx\)。
     2. 令 \(u = \ln x\)，則 \(du = \frac{1}{x}dx\)；上下限：\(x = 1 \implies u = 0\)，\(x = 5 \implies u = \ln 5\)。
     3. 計算積分：
-       \[f_{\text{ave}} = \frac{1}{4}\int_0^{\ln 5} u\,du = \frac{1}{4}\left[\frac{u^2}{2}\right]_0^{\ln 5} = \mathbf{\frac{(\ln 5)^2}{8}}\]
+       \[f_{\text{ave}} = \frac{1}{4}\int_0^{\ln 5} u\,du = \frac{1}{4}\bigl[\frac{u^2}{2}\bigr]_0^{\ln 5} = \mathbf{\frac{(\ln 5)^2}{8}}\]
   * **(b) 絕對極大值和絕對極小值**：
     1. 求一階導數：
-       \[f'(x) = \frac{x\left(\frac{1}{x}\right) - (\ln x)(1)}{x^2} = \frac{1 - \ln x}{x^2}\]
+       \[f'(x) = \frac{x\bigl(\frac{1}{x}\bigr) - (\ln x)(1)}{x^2} = \frac{1 - \ln x}{x^2}\]
     2. 令 \(f'(x) = 0 \implies 1 - \ln x = 0 \implies x = e\)（\(e \approx 2.718\)，落在 \(\) 內）。
     3. 因為在 \((1, e)\) 上 \(f'(x) > 0\)（遞增），在 \((e, 5)\) 上 \(f'(x) < 0\)（遞減），故 \(x = e\) 為區間內唯一極大值點；再比較兩端點 \(f(1) = \frac{\ln 1}{1} = 0\) 與 \(f(5) = \frac{\ln 5}{5} > 0\)。
     * 故**絕對極大值**為 **\(\frac{1}{e}\)**（發生在 \(x = e\)），**絕對極小值**為 **\(0\)**（發生在 \(x = 1\)）。
@@ -415,7 +415,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   2. 注意分母 \(x^4 = (x^2)^2\)，令 \(u = x^2\)，則 \(du = 2x\,dx\)。
   3. 更換上下限：\(x = 0 \implies u = 0\)；\(x = 1 \implies u = 1\)。
   4. 代換並套用 \(\tan^{-1}\) 積分公式：
-     \[V = \pi\int_0^1 \frac{du}{1 + u^2} = \pi\Big[\tan^{-1} u\Big]_0^1 = \pi\left(\tan^{-1} 1 - \tan^{-1} 0\right) = \pi\left(\frac{\pi}{4} - 0\right) = \mathbf{\frac{\pi^2}{4}}\]
+     \[V = \pi\int_0^1 \frac{du}{1 + u^2} = \pi\Big[\tan^{-1} u\Big]_0^1 = \pi\bigl(\tan^{-1} 1 - \tan^{-1} 0\bigr) = \pi\bigl(\frac{\pi}{4} - 0\bigr) = \mathbf{\frac{\pi^2}{4}}\]
 </script>
 <script>
 document.addEventListener('DOMContentLoaded', async () => {

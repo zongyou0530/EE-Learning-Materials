@@ -396,7 +396,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   * 套用**微積分基本定理第一部分**與**連鎖律**（把上限 \(\sqrt{x}\) 代入被積函數的 \(s\)，再乘上上限的導數）：
     \[f'(x) = \frac{e^{\sqrt{x}}}{\sqrt{x}} \cdot \frac{d}{dx}(\sqrt{x}) = \frac{e^{\sqrt{x}}}{\sqrt{x}} \cdot \frac{1}{2\sqrt{x}} = \mathbf{\frac{e^{\sqrt{x}}}{2x}}\]
 
-* **第 29 題**：\(f(x) = \frac{\ln x}{x}\) 在區間 \(\)
+* **第 29 題**：\(f(x) = \frac{\ln x}{x}\) 在原題所給區間（區間端點於目前資料中缺漏；以下依 (a) 題明確使用的 \([1,5]\) 計算）
   * **(a) 平均值**：
     1. 套用平均值公式 \(f_{\text{ave}} = \frac{1}{5 - 1}\int_1^5 \frac{\ln x}{x}\,dx = \frac{1}{4}\int_1^5 \frac{\ln x}{x}\,dx\)。
     2. 令 \(u = \ln x\)，則 \(du = \frac{1}{x}dx\)；上下限：\(x = 1 \implies u = 0\)，\(x = 5 \implies u = \ln 5\)。
@@ -405,7 +405,7 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
   * **(b) 絕對極大值和絕對極小值**：
     1. 求一階導數：
        \[f'(x) = \frac{x\bigl(\frac{1}{x}\bigr) - (\ln x)(1)}{x^2} = \frac{1 - \ln x}{x^2}\]
-    2. 令 \(f'(x) = 0 \implies 1 - \ln x = 0 \implies x = e\)（\(e \approx 2.718\)，落在 \(\) 內）。
+    2. 令 \(f'(x) = 0 \implies 1 - \ln x = 0 \implies x = e\)（\(e \approx 2.718\)，落在依 (a) 題採用的區間 \([1,5]\) 內）。
     3. 因為在 \((1, e)\) 上 \(f'(x) > 0\)（遞增），在 \((e, 5)\) 上 \(f'(x) < 0\)（遞減），故 \(x = e\) 為區間內唯一極大值點；再比較兩端點 \(f(1) = \frac{\ln 1}{1} = 0\) 與 \(f(5) = \frac{\ln 5}{5} > 0\)。
     * 故**絕對極大值**為 **\(\frac{1}{e}\)**（發生在 \(x = e\)），**絕對極小值**為 **\(0\)**（發生在 \(x = 1\)）。
 

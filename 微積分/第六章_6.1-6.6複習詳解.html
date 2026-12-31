@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../assets/study-design.css">
 <script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <script>
-window.MathJax={tex:{inlineMath:[['\\\\(','\\\\)']],displayMath:[['\\\\[','\\\\]']],processEscapes:true},chtml:{matchFontHeight:false},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+window.MathJax={tex:{inlineMath:[['\(','\)']],displayMath:[['\[','\]']],processEscapes:true},chtml:{matchFontHeight:false},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 <style>
@@ -418,14 +418,36 @@ h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px}
      \[V = \pi\int_0^1 \frac{du}{1 + u^2} = \pi\Big[\tan^{-1} u\Big]_0^1 = \pi\left(\tan^{-1} 1 - \tan^{-1} 0\right) = \pi\left(\frac{\pi}{4} - 0\right) = \mathbf{\frac{\pi^2}{4}}\]
 </script>
 <script>
-document.addEventListener('DOMContentLoaded',()=>{
+document.addEventListener('DOMContentLoaded', async () => {
  const source=document.getElementById('markdown-source').textContent;
  const target=document.getElementById('content');
- if(window.marked){marked.setOptions({gfm:true,breaks:false});target.innerHTML=marked.parse(source);}
- else {target.textContent=source;}
- const markStars=()=>{target.querySelectorAll('h4').forEach(h=>{if(h.textContent.includes('⭐'))h.classList.add('star');});};
- markStars();
- if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([target]);
+
+ // 先保護 LaTeX，避免 Markdown 把數學分隔符中的反斜線當成跳脫字元。
+ const math=[];
+ const protectedSource=source.replace(/\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)/g, formula => {
+   const token='MATHJAXPLACEHOLDER'+math.length+'X';
+   math.push(formula);
+   return token;
+ });
+
+ if(window.marked){
+   marked.setOptions({gfm:true,breaks:false});
+   let html=marked.parse(protectedSource);
+   html=html.replace(/MATHJAXPLACEHOLDER(\d+)X/g,(_,index)=>math[Number(index)]);
+   target.innerHTML=html;
+ } else {
+   target.textContent=source;
+ }
+
+ target.querySelectorAll('h4').forEach(h=>{
+   if(h.textContent.includes('⭐'))h.classList.add('star');
+ });
+
+ // 等待 MathJax 完成啟動後，再排版剛插入的內容。
+ if(window.MathJax){
+   await MathJax.startup.promise;
+   await MathJax.typesetPromise([target]);
+ }
 });
 </script>
 </body></html>

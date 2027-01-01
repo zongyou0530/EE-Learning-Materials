@@ -57,6 +57,13 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
 @media(max-width:640px){.hero{padding-top:36px}.hero,.toolbar,main,footer{width:calc(100% - 28px)}.card{padding:16px}.chapter-head{align-items:start;flex-direction:column;gap:3px}.metrics{gap:18px}}
 @media print{body{background:#fff}.toolbar,.intro details,footer{display:none}.card{box-shadow:none;break-inside:avoid}.chapter{break-before:auto}.card details{display:none}}
+
+.chapter-source{margin-top:1.2rem;border:1px solid #d8d2c8;border-radius:14px;background:#fff;padding:1rem}
+.chapter-source>summary{cursor:pointer;font-weight:700;color:#284b63;padding:.4rem 0}
+.chapter-source .source-note{font-size:.9rem;color:#5c6470;margin:.7rem 0}
+.chapter-source a{color:#245d83;text-decoration:underline}
+.chapter-source iframe{display:block;width:100%;height: min(82vh, 1050px);min-height:680px;border:1px solid #ddd;border-radius:10px;background:#faf9f6;margin-top:.8rem}
+@media(max-width:640px){.chapter-source iframe{height:78vh;min-height:560px}}
 </style>
 </head>
 <body>
@@ -64,7 +71,7 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
   <div class="hero">
     <div class="eyebrow">EE Learning Materials · Physics Challenge Set</div>
     <h1>普通物理<br>進階精選 50 題</h1>
-    <p class="lead">第 22 章至第 25.2 節｜以多步推導、模型建立、反向求解與跨觀念整合為篩選標準。這不是入門練習，而是用來檢查你是否真正掌握電磁學基礎的挑戰題庫。每題附解題方向，並連結回原章完整逐題詳解，方便核對推導與答案。</p>
+    <p class="lead">第 22 章至第 25.2 節｜以多步推導、模型建立、反向求解與跨觀念整合為篩選標準。這不是入門練習，而是用來檢查你是否真正掌握電磁學基礎的挑戰題庫。每題附解題方向；各章另可直接展開原始完整逐題詳解，包含推導、數值代入、單位換算與答案。</p>
     <div class="metrics">
       <div class="metric"><strong>50</strong><span>精選題目</span></div>
       <div class="metric"><strong>4</strong><span>章節單元</span></div>
@@ -167,6 +174,12 @@ function render(){
    el.innerHTML='<div class="card-top"><span class="num">CH.'+x.c+' / '+num+'</span><span class="tag">進階挑戰</span></div><h3>'+x.t+'</h3><p class="prompt">'+x.p+'</p><div class="focus"><b>核心考點：</b>'+x.f+'</div><details><summary>解題切入點</summary><div class="hint">'+x.h+'</div></details><details class="full-solution"><summary>原章完整逐題詳解（含推導與答案）</summary><div class="hint">這題所依據的原始教材詳解收錄於第 '+x.c+' 章完整解答。開啟原章頁面後，請依題目主題尋找對應題目；原文包含公式推導、數值代入及答案。<p><a href="'+sourceUrl+'" target="_blank" rel="noopener">開啟第 '+x.c+' 章完整詳解 ↗</a></p></div></details>';
    section.appendChild(el);
   });
+  const sourceFiles={"22":"普物 第22章 電位逐題詳解.html","23":"普物 第23章 靜電能與電容器逐題詳解.html","24":"普物 第24章 電流逐題詳解.html","25":"普物 第25章 (期末考範圍)電路逐題詳解.html"};
+  const sourceTitles={"22":"第 22 章｜電位完整逐題詳解","23":"第 23 章｜靜電能與電容器完整逐題詳解","24":"第 24 章｜電流完整逐題詳解","25":"第 25 章｜電路 25.1–25.2 完整逐題詳解"};
+  const sourceUrl=encodeURI(sourceFiles[ch.c]);
+  const full=document.createElement('details');full.className='chapter-source';
+  full.innerHTML='<summary>展開本章完整逐題詳解（原教材全部推導與答案）</summary><p class="source-note">以下直接載入原章逐題詳解，保留原題的完整推導、數值代入、單位與答案。若內嵌頁面未載入，可使用下方連結另開。</p><p><a href="'+sourceUrl+'" target="_blank" rel="noopener">另開 '+sourceTitles[ch.c]+' ↗</a></p><iframe title="'+sourceTitles[ch.c]+'" src="'+sourceUrl+'" loading="lazy"></iframe>';
+  section.appendChild(full);
   root.appendChild(section);
  });
  document.getElementById('empty').style.display=visible?'none':'block';

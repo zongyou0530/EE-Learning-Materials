@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
 window.MathJax = {
-  tex: { inlineMath: [['\\\\(','\\\\)'],['$','$']], displayMath: [['\\\\[','\\\\]'],['$$','$$']], processEscapes: true },
+  tex: { inlineMath: [['\(','\)'],['$','$']], displayMath: [['\[','\]'],['$$','$$']], processEscapes: true },
   options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] },
   chtml: { scale: 1.05 }
 };
@@ -64,7 +64,7 @@ mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
   <div class="hero">
     <div class="eyebrow">EE Learning Materials · Physics Challenge Set</div>
     <h1>普通物理<br>進階精選 50 題</h1>
-    <p class="lead">第 22 章至第 25.2 節｜以多步推導、模型建立、反向求解與跨觀念整合為篩選標準。這不是入門練習，而是用來檢查你是否真正掌握電磁學基礎的挑戰題庫。</p>
+    <p class="lead">第 22 章至第 25.2 節｜以多步推導、模型建立、反向求解與跨觀念整合為篩選標準。這不是入門練習，而是用來檢查你是否真正掌握電磁學基礎的挑戰題庫。每題附解題方向，並連結回原章完整逐題詳解，方便核對推導與答案。</p>
     <div class="metrics">
       <div class="metric"><strong>50</strong><span>精選題目</span></div>
       <div class="metric"><strong>4</strong><span>章節單元</span></div>
@@ -162,7 +162,9 @@ function render(){
   items.forEach(x=>{
    const el=document.createElement('article');el.className='card';
    const num=String(x.n).padStart(2,'0');
-   el.innerHTML='<div class="card-top"><span class="num">CH.'+x.c+' / '+num+'</span><span class="tag">進階挑戰</span></div><h3>'+x.t+'</h3><p class="prompt">'+x.p+'</p><div class="focus"><b>核心考點：</b>'+x.f+'</div><details><summary>解題切入點</summary><div class="hint">'+x.h+'</div></details>';
+   const sourceLinks={"22":"普物 第22章 電位逐題詳解.html","23":"普物 第23章 靜電能與電容器逐題詳解.html","24":"普物 第24章 電流逐題詳解.html","25":"普物 第25章 (期末考範圍)電路逐題詳解.html"};
+   const sourceUrl=encodeURI(sourceLinks[x.c]);
+   el.innerHTML='<div class="card-top"><span class="num">CH.'+x.c+' / '+num+'</span><span class="tag">進階挑戰</span></div><h3>'+x.t+'</h3><p class="prompt">'+x.p+'</p><div class="focus"><b>核心考點：</b>'+x.f+'</div><details><summary>解題切入點</summary><div class="hint">'+x.h+'</div></details><details class="full-solution"><summary>原章完整逐題詳解（含推導與答案）</summary><div class="hint">這題所依據的原始教材詳解收錄於第 '+x.c+' 章完整解答。開啟原章頁面後，請依題目主題尋找對應題目；原文包含公式推導、數值代入及答案。<p><a href="'+sourceUrl+'" target="_blank" rel="noopener">開啟第 '+x.c+' 章完整詳解 ↗</a></p></div></details>';
    section.appendChild(el);
   });
   root.appendChild(section);
